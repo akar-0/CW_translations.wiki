@@ -5,4 +5,3 @@ https://www.codewars.com/kata/514a6336889283a3d2000001/translations (needs updat
 
 **please review and approve OwO**
 
-https://www.codewars.com/kumite/619a2c989bdbde003b3f728f?sel=619a2c989bdbde003b3f728f
