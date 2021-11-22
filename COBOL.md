@@ -4,3 +4,4 @@
 * https://www.codewars.com/kumite/619ab7929d1550004bb34395?sel=619ab7929d1550004bb34395 Highest power of 2 that evenly divides a number (8 kyu)
 * https://www.codewars.com/kumite/619bea9271a53d003cab5688?sel=619bea9271a53d003cab5688 Count the Digit (7 kyu)
 * https://www.codewars.com/kumite/619bfc08b28f36004ace11ec?sel=619bfc08b28f36004ace11ec Friends (8 kyu)
+* https://www.codewars.com/kumite/619c0463750450000efc901c?sel=619c0463750450000efc901c 7 kyu Boiled Eggs
