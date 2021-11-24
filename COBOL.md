@@ -4,3 +4,4 @@
 * https://www.codewars.com/kumite/619e739de256070048fbb7e7?sel=619e739de256070048fbb7e7 "SIngle digit"
 *  https://www.codewars.com/kumite/619e87d4decb52000841e237?sel=619e87d4decb52000841e237 "Previous multiple of three"
 * https://www.codewars.com/kumite/619ea534d0ff91004f9eb26d?sel=619ea534d0ff91004f9eb26d "Simple bead counts"
+* https://www.codewars.com/kata/526c7363236867513f0005ca/discuss/php Leap years
