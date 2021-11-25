@@ -3,3 +3,4 @@
 * https://www.codewars.com/kumite/619f225ad0ff910021a5ab2a?sel=619f225ad0ff910021a5ab2a "Powers of i"
 * https://www.codewars.com/kumite/619f3a12decb52002256aa8e?sel=619f3a12decb52002256aa8e "Simple Fun #274: Diplomas"
 * https://www.codewars.com/kumite/619f4925d0ff91005bb57486?sel=619f4925d0ff91005bb57486 Reverse the bits in an integer
+* https://www.codewars.com/kumite/619f501adecb52000b5c702b?sel=619f501adecb52000b5c702b "Suitcase packing"
