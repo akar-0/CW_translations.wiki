@@ -3,3 +3,4 @@
 *  https://www.codewars.com/kumite/61a063183411ca0027842227?sel=61a063183411ca0027842227 "Reverse a number"
 * https://www.codewars.com/kumite/61a06c67d0ff91003ee83596?sel=61a06c67d0ff91003ee83596 "Strange principal"
 * https://www.codewars.com/kumite/61a07103d0ff910007e60481?sel=61a07103d0ff910007e60481  coprime validator
+* https://www.codewars.com/kumite/61a0765c3411ca0027853b96?sel=61a0765c3411ca0027853b96 "Area of an annulus"
