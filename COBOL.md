@@ -1,5 +1,3 @@
 * https://www.codewars.com/kumite/61839453045228004160c306?sel=619a0d35f1b386004bb1d6dc fusc 2
 *  https://www.codewars.com/kumite/619e2c4ce5532c001f83fc4e?sel=619e2c4ce5532c001f83fc4e Automorphic Number (Special Numbers Series #6)
-* https://www.codewars.com/kumite/61a07103d0ff910007e60481?sel=61a07103d0ff910007e60481  coprime validator
 * https://www.codewars.com/kumite/61a0765c3411ca0027853b96?sel=61a0765c3411ca0027853b96 "Area of an annulus"
-* https://www.codewars.com/kata/586e4c61aa0428f04e000069 Get decimal part of the given number
