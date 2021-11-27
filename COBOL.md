@@ -3,4 +3,3 @@
 * https://www.codewars.com/kumite/61a0765c3411ca0027853b96?sel=61a0765c3411ca0027853b96 "Area of an annulus"
 * https://www.codewars.com/kumite/61a2003c17976b0056bc3106?sel=61a2003c17976b0056bc3106 "Sort the byte"
 * https://www.codewars.com/kumite/61a25d573411ca0027ce5877?sel=61a25d573411ca0027ce5877 "Multiples and Digit Sums"
-* https://www.codewars.com/kumite/61a262373411ca001acf6e4d?sel=61a262373411ca001acf6e4d "Pronic numbers"
