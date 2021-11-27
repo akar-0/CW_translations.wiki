@@ -3,3 +3,4 @@
 * https://www.codewars.com/kumite/61a0765c3411ca0027853b96?sel=61a0765c3411ca0027853b96 "Area of an annulus"
 * https://www.codewars.com/kumite/61a2003c17976b0056bc3106?sel=61a2003c17976b0056bc3106 "Sort the byte"
 * https://www.codewars.com/kumite/61a25d573411ca0027ce5877?sel=61a25d573411ca0027ce5877 "Multiples and Digit Sums"
+* https://www.codewars.com/kumite/61a27642d0ff91004f38e4b8?sel=61a27642d0ff91004f38e4b8 "Basics 08: Find next higher number with same Bits (1's)"
