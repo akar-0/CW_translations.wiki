@@ -3,5 +3,4 @@
 * typescript https://www.codewars.com/kumite/5e83793836b2840010891f9b?sel=61a2c308d0ff91005b49f36c
 * Color choice  https://www.codewars.com/kumite/61a3cd16ecf24a000e40418c?sel=61a3cd16ecf24a000e40418c
 * breaking well https://www.codewars.com/kumite/61a3b826ecf24a00493ca43d?sel=61a3b826ecf24a00493ca43d
-* "Feynman's square question"  https://www.codewars.com/kumite/61a3ddf2e450320008601ce0?sel=61a3ddf2e450320008601ce0
 * "Upside down numbers" https://www.codewars.com/kumite/61a3ec29ecf24a00234d5532?sel=61a3ec29ecf24a00234d5532
