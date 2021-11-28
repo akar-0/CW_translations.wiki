@@ -1,4 +1,4 @@
-* https://www.codewars.com/kumite/61839453045228004160c306?sel=619a0d35f1b386004bb1d6dc fusc 2
+* https://www.codewars.com/kumite/619a0d35f1b386004bb1d6dc?sel=61a37019ecf24a001c31a7c0 fusc 2
 * https://www.codewars.com/kumite/61a0765c3411ca0027853b96?sel=61a0765c3411ca0027853b96 "Area of an annulus"
 * "Driving School Series #2" translated: https://www.codewars.com/kumite/61a2c09ce45032000836591c?sel=61a2c09ce45032000836591c
 * typescript https://www.codewars.com/kumite/5e83793836b2840010891f9b?sel=61a2c308d0ff91005b49f36c
