@@ -5,3 +5,4 @@
 * "Simple square numbers" https://www.codewars.com/kumite/61a71ea962d2400008453ad8?sel=61a71ea962d2400008453ad8
 * "Sum of a Sequence [Hard-Core Version]" https://www.codewars.com/kumite/61a7702e62d24000575027e8?sel=61a7702e62d24000575027e8
 * "Strongest even number in an interval"  https://www.codewars.com/kumite/61a77bd362d24000255a75ef?sel=61a77bd362d24000255a75ef
+* "Odd/Even number of divisors" translated: https://www.codewars.com/kumite/61a7819162d240003a6391ac?sel=61a7819162d240003a6391ac
