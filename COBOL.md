@@ -3,5 +3,3 @@
 * breaking well https://www.codewars.com/kumite/61a3b826ecf24a00493ca43d?sel=61a3b826ecf24a00493ca43d
 * "Spinning Rings - Fidget Spinner Edition" translated: https://www.codewars.com/kumite/61a4c517085ad000421fe500?sel=61a4c517085ad000421fe500
 * "Simple square numbers" https://www.codewars.com/kumite/61a71ea962d2400008453ad8?sel=61a71ea962d2400008453ad8
-* "Mysterious function" https://www.codewars.com/kumite/61a7293a8db89a0032ad122d?sel=61a7293a8db89a0032ad122d
-* "Cumulative triangle" https://www.codewars.com/kumite/61a72b3b8db89a000eaf2474?sel=61a72b3b8db89a000eaf2474
