@@ -8,3 +8,4 @@
 * "Odd/Even number of divisors" translated: https://www.codewars.com/kumite/61a7819162d240003a6391ac?sel=61a7819162d240003a6391ac
 * "Simpler nearest prime" https://www.codewars.com/kumite/61a7902a1b3bc90007774c77?sel=61a7902a1b3bc90007774c77
 * "House of cards" translated: https://www.codewars.com/kumite/61a7a03f62d24000086ad9c7?sel=61a7a03f62d24000086ad9c7
+* floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
