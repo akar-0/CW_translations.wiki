@@ -7,3 +7,4 @@
 * "Strongest even number in an interval"  https://www.codewars.com/kumite/61a77bd362d24000255a75ef?sel=61a77bd362d24000255a75ef
 * "Simpler nearest prime" https://www.codewars.com/kumite/61a7902a1b3bc90007774c77?sel=61a7902a1b3bc90007774c77
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
+* https://www.codewars.com/kumite/61a7b8a362d2400031714672?sel=61a7d6fc50664800436b46de
