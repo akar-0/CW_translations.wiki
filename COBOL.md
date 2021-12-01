@@ -9,3 +9,4 @@
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * https://www.codewars.com/kumite/61a7b8a362d2400031714672?sel=61a7d6fc50664800436b46de
 "Simple sum of pairs" translated: https://www.codewars.com/kumite/61a7dc2a1b3bc9001a8ab0cb?sel=61a7dc2a1b3bc9001a8ab0cb
+* https://www.codewars.com/kumite/61a7a289ddf7480008977181?sel=61a7df4662d240003a77c9dd
