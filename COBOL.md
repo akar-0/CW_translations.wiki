@@ -7,3 +7,4 @@
 * "Strongest even number in an interval"  https://www.codewars.com/kumite/61a77bd362d24000255a75ef?sel=61a77bd362d24000255a75ef
 * "Simpler nearest prime" https://www.codewars.com/kumite/61a7902a1b3bc90007774c77?sel=61a7902a1b3bc90007774c77
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
+* "Bleatrix Trotter (The Counting Sheep)" translated: https://www.codewars.com/kata/59245b3c794d54b06600002a/discuss/javascript
