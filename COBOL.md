@@ -7,3 +7,4 @@
 * "Strongest even number in an interval"  https://www.codewars.com/kumite/61a77bd362d24000255a75ef?sel=61a77bd362d24000255a75ef
 * "Odd/Even number of divisors" translated: https://www.codewars.com/kumite/61a7819162d240003a6391ac?sel=61a7819162d240003a6391ac
 * "Simpler nearest prime" https://www.codewars.com/kumite/61a7902a1b3bc90007774c77?sel=61a7902a1b3bc90007774c77
+* "House of cards" translated: https://www.codewars.com/kumite/61a7a03f62d24000086ad9c7?sel=61a7a03f62d24000086ad9c7
