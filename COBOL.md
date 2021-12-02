@@ -9,3 +9,4 @@
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Simple sum of pairs" translated: https://www.codewars.com/kumite/61a7dc2a1b3bc9001a8ab0cb?sel=61a7dc2a1b3bc9001a8ab0cb
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
+* "Padovan numbers" translated: https://www.codewars.com/kumite/61a895baad4f150027de8f64?sel=61a895baad4f150027de8f64
