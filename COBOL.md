@@ -7,7 +7,4 @@
 * "Strongest even number in an interval"  https://www.codewars.com/kumite/61a77bd362d24000255a75ef?sel=61a77bd362d24000255a75ef
 * "Simpler nearest prime" https://www.codewars.com/kumite/61a7902a1b3bc90007774c77?sel=61a7902a1b3bc90007774c77
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
-* https://www.codewars.com/kumite/61a7b8a362d2400031714672?sel=61a7d6fc50664800436b46de
-"Simple sum of pairs" translated: https://www.codewars.com/kumite/61a7dc2a1b3bc9001a8ab0cb?sel=61a7dc2a1b3bc9001a8ab0cb
-* https://www.codewars.com/kumite/61a7a289ddf7480008977181?sel=61a7df4662d240003a77c9dd
-* https://www.codewars.com/kumite/61a7110f62d24000313db245?sel=61a7e75bb4ae0b005cd303a4
+* "Simple sum of pairs" translated: https://www.codewars.com/kumite/61a7dc2a1b3bc9001a8ab0cb?sel=61a7dc2a1b3bc9001a8ab0cb
