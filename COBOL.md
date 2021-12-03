@@ -3,7 +3,6 @@
 * breaking well https://www.codewars.com/kumite/61a3b826ecf24a00493ca43d?sel=61a3b826ecf24a00493ca43d
 * "Spinning Rings - Fidget Spinner Edition" translated: https://www.codewars.com/kumite/61a4c517085ad000421fe500?sel=61a4c517085ad000421fe500
 * "Simple square numbers" https://www.codewars.com/kumite/61a71ea962d2400008453ad8?sel=61a71ea962d2400008453ad8
-* "Sum of a Sequence [Hard-Core Version]" https://www.codewars.com/kumite/61a7702e62d24000575027e8?sel=61a7702e62d24000575027e8
 * "Strongest even number in an interval"  https://www.codewars.com/kumite/61a77bd362d24000255a75ef?sel=61a77bd362d24000255a75ef
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
