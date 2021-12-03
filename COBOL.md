@@ -7,6 +7,6 @@
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
 * "Simple division" translated: https://www.codewars.com/kumite/61a8bbda0340de001b6184e7?sel=61a8bbda0340de001b6184e7
-* "Closest power" https://www.codewars.com/kumite/61a94c1173debe0012e90cac?sel=61a94c1173debe0012e90cac
+* "Closest power" https://www.codewars.com/kumite/61a94c1173debe0012e90cac?sel=61aa1baee84e63004ae135f2
 * "Beginner Series #3 Sum of Numbers" translated: https://www.codewars.com/kumite/61aa096c73debe004b043a03?sel=61aa096c73debe004b043a03
 * "Folding your way to the moon" translated: https://www.codewars.com/kumite/61aa0f5f73debe00120c045d?sel=61aa0f5f73debe00120c045d
