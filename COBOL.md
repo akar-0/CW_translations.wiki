@@ -10,3 +10,4 @@
 * "Closest power" https://www.codewars.com/kumite/61a94c1173debe0012e90cac?sel=61aa1baee84e63004ae135f2
 * "Folding your way to the moon" translated: https://www.codewars.com/kumite/61aa0f5f73debe00120c045d?sel=61aa0f5f73debe00120c045d
 * "Which x for that sum?" translated: https://www.codewars.com/kumite/61aa4915e84e630026e7e1eb?sel=61aa4915e84e630026e7e1eb
+* "Sections" https://www.codewars.com/kumite/61aa64fec48e8b00279562e9?sel=61aa64fec48e8b00279562e9
