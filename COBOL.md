@@ -8,3 +8,4 @@
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
 * "Simple division" translated: https://www.codewars.com/kumite/61a8bbda0340de001b6184e7?sel=61a8bbda0340de001b6184e7
 * "Closest power" https://www.codewars.com/kumite/61a94c1173debe0012e90cac?sel=61a94c1173debe0012e90cac
+* "Beginner Series #3 Sum of Numbers" translated: https://www.codewars.com/kumite/61aa096c73debe004b043a03?sel=61aa096c73debe004b043a03
