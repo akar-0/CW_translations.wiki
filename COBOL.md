@@ -5,7 +5,6 @@
 * "Simple square numbers" https://www.codewars.com/kumite/61a71ea962d2400008453ad8?sel=61a71ea962d2400008453ad8
 * "Sum of a Sequence [Hard-Core Version]" https://www.codewars.com/kumite/61a7702e62d24000575027e8?sel=61a7702e62d24000575027e8
 * "Strongest even number in an interval"  https://www.codewars.com/kumite/61a77bd362d24000255a75ef?sel=61a77bd362d24000255a75ef
-* "Simpler nearest prime" https://www.codewars.com/kumite/61a7902a1b3bc90007774c77?sel=61a7902a1b3bc90007774c77
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
 * "Simple division" translated: https://www.codewars.com/kumite/61a8bbda0340de001b6184e7?sel=61a8bbda0340de001b6184e7
