@@ -16,3 +16,4 @@
 * "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/61ab4687680a8000323fa60e?sel=61ab4bd2daf1b7000b117f68
 * "Simple Fun #27: Rectangle Rotation" https://www.codewars.com/kumite/61ab7961bd839d003255c4a3?sel=61ab7961bd839d003255c4a3
 * "Number of Proper Fractions with Denominator d" translated: https://www.codewars.com/kumite/61ab7dfebd839d005756aa48?sel=61ab7dfebd839d005756aa48
+* "Mystery function" https://www.codewars.com/kumite/61ab8f42680a800008490fad?sel=61ab8f42680a800008490fad
