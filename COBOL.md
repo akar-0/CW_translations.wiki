@@ -13,6 +13,5 @@
 * "Simple Fun #206: Factor Digits" https://www.codewars.com/kumite/61ab3bf4daf1b7004b0f1955?sel=61ab3bf4daf1b7004b0f1955
 * "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/61ab4687680a8000323fa60e?sel=61ab4bd2daf1b7000b117f68
 * "Number of Proper Fractions with Denominator d" translated: https://www.codewars.com/kumite/61ab7dfebd839d005756aa48?sel=61ab7dfebd839d005756aa48
-* "Find the nth reverse number" https://www.codewars.com/kumite/61abb1bbbd839d00076235c3?sel=61abb1bbbd839d00076235c3
 * "Mystery function" https://www.codewars.com/kumite/61ab8f42680a800008490fad?sel=61ab8f42680a800008490fad
 * "Sum of Perfect Squares" https://www.codewars.com/kumite/61aba22abd839d00575e4f1e?sel=61aba22abd839d00575e4f1e
