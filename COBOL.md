@@ -10,7 +10,6 @@
 * "Folding your way to the moon" translated: https://www.codewars.com/kumite/61aa0f5f73debe00120c045d?sel=61aa0f5f73debe00120c045d
 * "Which x for that sum?" translated: https://www.codewars.com/kumite/61aa4915e84e630026e7e1eb?sel=61aa4915e84e630026e7e1eb
 * "Sections" https://www.codewars.com/kumite/61aa64fec48e8b00279562e9?sel=61aa64fec48e8b00279562e9
-* "Simple Fun #178: Faulty Odometer" translated: https://www.codewars.com/kumite/61aa9581da2138003eeec6f5?sel=61aa9581da2138003eeec6f5
 * "Simple Fun #206: Factor Digits" https://www.codewars.com/kumite/61ab3bf4daf1b7004b0f1955?sel=61ab3bf4daf1b7004b0f1955
 * "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/61ab4687680a8000323fa60e?sel=61ab4bd2daf1b7000b117f68
 * "Number of Proper Fractions with Denominator d" translated: https://www.codewars.com/kumite/61ab7dfebd839d005756aa48?sel=61ab7dfebd839d005756aa48
