@@ -13,4 +13,4 @@
 * "Mystery function" https://www.codewars.com/kumite/61ab8f42680a800008490fad?sel=61ab8f42680a800008490fad
 * "Sum of Perfect Squares" https://www.codewars.com/kumite/61aba22abd839d00575e4f1e?sel=61aba22abd839d00575e4f1e
 * "power tower modulo m" https://www.codewars.com/kumite/61abe9f8bd839d000e6bfd0d?sel=61ac7f4e3f4ec100574f1bd3
-*"Vowel remover" https://www.codewars.com/kumite/61accbe164cd72001b11f59f?sel=61accbe164cd72001b11f59f
+* "Vowel remover" https://www.codewars.com/kumite/61accbe164cd72001b11f59f?sel=61accbe164cd72001b11f59f
