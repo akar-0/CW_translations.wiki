@@ -12,3 +12,4 @@
 * "power tower modulo m" https://www.codewars.com/kumite/61abe9f8bd839d000e6bfd0d?sel=61ac7f4e3f4ec100574f1bd3
 * "Vowel remover" https://www.codewars.com/kumite/61accbe164cd72001b11f59f?sel=61accbe164cd72001b11f59f
 * "Faro Shuffle Count" https://www.codewars.com/kumite/61afcc4b099ae30056807415?sel=61afcc4b099ae30056807415
+"Pack some chocolates" translated: https://www.codewars.com/kumite/61afd96212aacb003f01d534?sel=61afd96212aacb003f01d534
