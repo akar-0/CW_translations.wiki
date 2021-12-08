@@ -12,3 +12,4 @@
 * "Next prime" https://www.codewars.com/kumite/61b0c6f86fb9f7000e468f6f?sel=61b0c6f86fb9f7000e468f6f
 * "Square(n) Sum" translated: https://www.codewars.com/kumite/61b0ddcbb89541001fdd631d?sel=61b0ddcbb89541001fdd631d
 * "Simple Fun #165: Withdraw " https://www.codewars.com/kumite/61b0ede598fa63003ae4ff4d?sel=61b0ede598fa63003ae4ff4d
+* "Compare powers" https://www.codewars.com/kumite/61b0fbe598fa630026eae2ee?sel=61b0fbe598fa630026eae2ee
