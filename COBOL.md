@@ -11,3 +11,4 @@
 * "Twin prime" translated: https://www.codewars.com/kumite/61b0a96d98fa630032d88a2d?sel=61b0aa036fb9f7000e3f9ed5
 * "Next prime" https://www.codewars.com/kumite/61b0c6f86fb9f7000e468f6f?sel=61b0c6f86fb9f7000e468f6f
 * "Find four numbers" https://www.codewars.com/kumite/61afbc5987f340003f8fc351?sel=61afbc5987f340003f8fc351
+* "Square(n) Sum" translated: https://www.codewars.com/kumite/61b0ddcbb89541001fdd631d?sel=61b0ddcbb89541001fdd631d
