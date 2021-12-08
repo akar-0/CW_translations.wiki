@@ -9,3 +9,4 @@
 * "Sum of Perfect Squares" https://www.codewars.com/kumite/61aba22abd839d00575e4f1e?sel=61aba22abd839d00575e4f1e
 * "Vowel remover" https://www.codewars.com/kumite/61accbe164cd72001b11f59f?sel=61accbe164cd72001b11f59f
 * "Twin prime" translated: https://www.codewars.com/kumite/61b0a96d98fa630032d88a2d?sel=61b0aa036fb9f7000e3f9ed5
+* "Next prime" https://www.codewars.com/kumite/61b0c6f86fb9f7000e468f6f?sel=61b0c6f86fb9f7000e468f6f
