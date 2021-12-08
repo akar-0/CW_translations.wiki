@@ -8,4 +8,3 @@
 * "Mystery function" https://www.codewars.com/kumite/61ab8f42680a800008490fad?sel=61ab8f42680a800008490fad
 * "Sum of Perfect Squares" https://www.codewars.com/kumite/61aba22abd839d00575e4f1e?sel=61aba22abd839d00575e4f1e
 * "Vowel remover" https://www.codewars.com/kumite/61accbe164cd72001b11f59f?sel=61accbe164cd72001b11f59f
-* "Pack some chocolates" translated: https://www.codewars.com/kumite/61afd96212aacb003f01d534?sel=61afd96212aacb003f01d534
