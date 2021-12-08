@@ -1,6 +1,5 @@
 * breaking well https://www.codewars.com/kumite/61a3b826ecf24a00493ca43d?sel=61a3b826ecf24a00493ca43d
 * "Spinning Rings - Fidget Spinner Edition" translated: https://www.codewars.com/kumite/61a4c517085ad000421fe500?sel=61a4c517085ad000421fe500
-* "Simple square numbers" https://www.codewars.com/kumite/61a71ea962d2400008453ad8?sel=61a71ea962d2400008453ad8
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
 * "Simple division" https://www.codewars.com/kumite/61a8bbda0340de001b6184e7?sel=61a8bbda0340de001b6184e7
