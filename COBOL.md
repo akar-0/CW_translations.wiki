@@ -10,8 +10,8 @@
 * "Twin prime" translated: https://www.codewars.com/kumite/61b0a96d98fa630032d88a2d?sel=61b0aa036fb9f7000e3f9ed5
 * "Next prime" https://www.codewars.com/kumite/61b0c6f86fb9f7000e468f6f?sel=61b0c6f86fb9f7000e468f6f
 * "Square(n) Sum" translated: https://www.codewars.com/kumite/61b0ddcbb89541001fdd631d?sel=61b0ddcbb89541001fdd631d
-* "Simple Fun #165: Withdraw " https://www.codewars.com/kumite/61b0ede598fa63003ae4ff4d?sel=61b0ede598fa63003ae4ff4d
 * "Compare powers" https://www.codewars.com/kumite/61b0fbe598fa630026eae2ee?sel=61b0fbe598fa630026eae2ee
 * "Calculate number of inversions in array" https://www.codewars.com/kumite/61b1aa7ab2b845003efa9ffa?sel=61b1aa7ab2b845003efa9ffa
 * "Going to zero or to infinity? " https://www.codewars.com/kumite/61b1b69d6fb9f7002678c6e0?sel=61b1b69d6fb9f7002678c6e0
 * "Ones and zeros" translated: https://www.codewars.com/kumite/61b2598e6fb9f7003ea2463c?sel=61b2598e6fb9f7003ea2463c
+* Maximum product https://www.codewars.com/kumite/61b26a858bc522004b51c0cc?sel=61b26a858bc522004b51c0cc
