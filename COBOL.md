@@ -13,3 +13,4 @@
 * "Simple Fun #165: Withdraw " https://www.codewars.com/kumite/61b0ede598fa63003ae4ff4d?sel=61b0ede598fa63003ae4ff4d
 * "Compare powers" https://www.codewars.com/kumite/61b0fbe598fa630026eae2ee?sel=61b0fbe598fa630026eae2ee
 * "Calculate number of inversions in array" https://www.codewars.com/kumite/61b1aa7ab2b845003efa9ffa?sel=61b1aa7ab2b845003efa9ffa
+* "Going to zero or to infinity? " https://www.codewars.com/kumite/61b1b69d6fb9f7002678c6e0?sel=61b1b69d6fb9f7002678c6e0
