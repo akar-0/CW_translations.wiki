@@ -1,7 +1,6 @@
 * breaking well https://www.codewars.com/kumite/61a3b826ecf24a00493ca43d?sel=61a3b826ecf24a00493ca43d
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
-* "Simple division" https://www.codewars.com/kumite/61a8bbda0340de001b6184e7?sel=61a8bbda0340de001b6184e7
 * "Folding your way to the moon" translated: https://www.codewars.com/kumite/61aa0f5f73debe00120c045d?sel=61aa0f5f73debe00120c045d
 * "Which x for that sum?" translated: https://www.codewars.com/kumite/61aa4915e84e630026e7e1eb?sel=61aa4915e84e630026e7e1eb
 * "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/61ab4687680a8000323fa60e?sel=61ab4bd2daf1b7000b117f68
