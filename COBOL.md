@@ -15,3 +15,4 @@
 * "Going to zero or to infinity? " https://www.codewars.com/kumite/61b1b69d6fb9f7002678c6e0?sel=61b1b69d6fb9f7002678c6e0
 * "Ones and zeros" translated: https://www.codewars.com/kumite/61b2598e6fb9f7003ea2463c?sel=61b2598e6fb9f7003ea2463c
 * Maximum product https://www.codewars.com/kumite/61b26a858bc522004b51c0cc?sel=61b26a858bc522004b51c0cc
+* A Rule of Divisibility by 7" https://www.codewars.com/kumite/61b27d0cb2b84500072df85f?sel=61b27d0cb2b84500072df85f
