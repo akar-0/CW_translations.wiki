@@ -15,3 +15,4 @@
 * "Going to zero or to infinity? " https://www.codewars.com/kumite/61b1b69d6fb9f7002678c6e0?sel=61b1b69d6fb9f7002678c6e0
 * A Rule of Divisibility by 7" https://www.codewars.com/kumite/61b27d0cb2b84500072df85f?sel=61b27d0cb2b84500072df85f
 * "Stanton measure" https://www.codewars.com/kumite/61b34872911c4e000d5cd370?sel=61b34872911c4e000d5cd370
+* "Red knight" translated: https://www.codewars.com/kumite/61b3a42d1b753c0032193479?sel=61b3a42d1b753c0032193479
