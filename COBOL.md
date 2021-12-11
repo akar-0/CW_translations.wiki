@@ -20,3 +20,4 @@
 * "Ideal electron distribution " translated: https://www.codewars.com/kumite/61b4dfda545032001ab58b22?sel=61b4dfda545032001ab58b22
 * "What's a Perfect Power anyway?" translated: https://www.codewars.com/kumite/61b4fad3c556f90031d9228e?sel=61b4fad3c556f90031d9228e
 * "Simple arithmetic progression" https://www.codewars.com/kumite/61b50c8c545032001abeee22?sel=61b50c8c545032001abeee22
+* "Most profit from stock quotes" https://www.codewars.com/kumite/61b51d175450320054c354bf?sel=61b51d175450320054c354bf
