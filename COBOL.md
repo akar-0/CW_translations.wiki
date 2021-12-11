@@ -16,4 +16,3 @@
 * "Stanton measure" https://www.codewars.com/kumite/61b34872911c4e000d5cd370?sel=61b34872911c4e000d5cd370
 * "Red knight" translated: https://www.codewars.com/kumite/61b3a42d1b753c0032193479?sel=61b3a42d1b753c0032193479
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" translated: https://www.codewars.com/kumite/61b3e447545032004a8c71b7?sel=61b3e447545032004a8c71b7 (author active)
-* "Smallest possible sum" translated: https://www.codewars.com/kumite/61b49159545032003ea2af26?sel=61b49159545032003ea2af26 (4 kyu)
