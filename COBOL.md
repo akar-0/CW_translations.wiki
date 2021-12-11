@@ -17,6 +17,5 @@
 * "Red knight" translated: https://www.codewars.com/kumite/61b3a42d1b753c0032193479?sel=61b3a42d1b753c0032193479
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" translated: https://www.codewars.com/kumite/61b3e447545032004a8c71b7?sel=61b3e447545032004a8c71b7 (author active)
 * "Product of consecutive Fib numbers" translated: https://www.codewars.com/kumite/61b4aff0545032001aaa2d0c?sel=61b4aff0545032001aaa2d0c
-* "Ideal electron distribution " translated: https://www.codewars.com/kumite/61b4dfda545032001ab58b22?sel=61b4dfda545032001ab58b22
 * "Simple arithmetic progression" https://www.codewars.com/kumite/61b50c8c545032001abeee22?sel=61b50c8c545032001abeee22
 * "Most profit from stock quotes" https://www.codewars.com/kumite/61b51d175450320054c354bf?sel=61b51d175450320054c354bf
