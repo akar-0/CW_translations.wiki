@@ -19,3 +19,4 @@
 * "Simple arithmetic progression" https://www.codewars.com/kumite/61b50c8c545032001abeee22?sel=61b50c8c545032001abeee22
 * "Most profit from stock quotes" https://www.codewars.com/kumite/61b51d175450320054c354bf?sel=61b51d175450320054c354bf
 * "Peak array index" translated: https://www.codewars.com/kumite/61b5f180aefb7b001a949e9b?sel=61b5f180aefb7b001a949e9b (author KenKamau)
+* "Prime sextuplets" translated: https://www.codewars.com/kumite/61b61e5caefb7b004a9b3bde?sel=61b61e5caefb7b004a9b3bde
