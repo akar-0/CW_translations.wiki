@@ -2,7 +2,6 @@
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
 * "Folding your way to the moon" translated: https://www.codewars.com/kumite/61aa0f5f73debe00120c045d?sel=61aa0f5f73debe00120c045d
-* "Which x for that sum?" translated: https://www.codewars.com/kumite/61aa4915e84e630026e7e1eb?sel=61aa4915e84e630026e7e1eb
 * "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/61ab4687680a8000323fa60e?sel=61ab4bd2daf1b7000b117f68
 * "Mystery function" https://www.codewars.com/kumite/61ab8f42680a800008490fad?sel=61ab8f42680a800008490fad
 * "Sum of Perfect Squares" https://www.codewars.com/kumite/61aba22abd839d00575e4f1e?sel=61aba22abd839d00575e4f1e
