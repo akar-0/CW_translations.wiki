@@ -20,3 +20,4 @@
 * "Simple arithmetic progression" https://www.codewars.com/kumite/61b50c8c545032001abeee22?sel=61b50c8c545032001abeee22
 * "Most profit from stock quotes" https://www.codewars.com/kumite/61b51d175450320054c354bf?sel=61b51d175450320054c354bf
 * perfect powers https://www.codewars.com/kumite/61b4fad3c556f90031d9228e?sel=61b5504f545032003ec9f228
+* "Peak array index" translated: https://www.codewars.com/kumite/61b5f180aefb7b001a949e9b?sel=61b5f180aefb7b001a949e9b (author KenKamau)
