@@ -21,3 +21,4 @@
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/61b62eeec556f9001a058afa?sel=61b62eeec556f9001a058afa
 * "Packing your backpack" translated: https://www.codewars.com/kumite/61b65538c556f9003910bac0?sel=61b65538c556f9003910bac0
 * "Operation on sequence": https://www.codewars.com/kumite/61b764e4ece46b005138d613?sel=61b764e4ece46b005138d613
+* "Constrained GCD" https://www.codewars.com/kumite/61b78e8fab992b003b5a50b3?sel=61b78e8fab992b003b5a50b3
