@@ -22,3 +22,4 @@
 * "Operation on sequence": https://www.codewars.com/kumite/61b764e4ece46b005138d613?sel=61b764e4ece46b005138d613
 * "Constrained GCD" https://www.codewars.com/kumite/61b78e8fab992b003b5a50b3?sel=61b78e8fab992b003b5a50b3
 * "Josephus permutation" https://www.codewars.com/kumite/61b7a1206b33f1004ae2626d?sel=61b7a1206b33f1004ae2626d
+* "Subsequence Product Sum" translated: https://www.codewars.com/kumite/61b8880ac22e3b00410dec16?sel=61b8880ac22e3b00410dec16
