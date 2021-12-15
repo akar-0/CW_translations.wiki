@@ -21,3 +21,4 @@
 * "Constrained GCD" https://www.codewars.com/kumite/61b78e8fab992b003b5a50b3?sel=61b78e8fab992b003b5a50b3
 * "Subsequence Product Sum" translated: https://www.codewars.com/kumite/61b8880ac22e3b00410dec16?sel=61b8880ac22e3b00410dec16
 * Two Programmers And Gold" https://www.codewars.com/kumite/61b9c182109785000fe1000c?sel=61b9c182109785000fe1000c
+* "(Ready for) Prime Time" https://www.codewars.com/kumite/61b9e4226aac5e00334e957a?sel=61b9e4226aac5e00334e957a
