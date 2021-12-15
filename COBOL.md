@@ -22,4 +22,4 @@
 * "Subsequence Product Sum" translated: https://www.codewars.com/kumite/61b8880ac22e3b00410dec16?sel=61b8880ac22e3b00410dec16
 * Two Programmers And Gold" https://www.codewars.com/kumite/61b9c182109785000fe1000c?sel=61b9c182109785000fe1000c
 * "(Ready for) Prime Time" https://www.codewars.com/kumite/61b9e4226aac5e00334e957a?sel=61b9e4226aac5e00334e957a
-* "Gap in primes" https://www.codewars.com/kumite/61b9f8c785bd97002736bc20?sel=61b9f8c785bd97002736bc20
+"Fibo Akin" https://www.codewars.com/kumite/61ba0a486aac5e003f518ae4?sel=61ba0a486aac5e003f518ae4
