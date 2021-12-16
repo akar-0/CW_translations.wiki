@@ -5,5 +5,6 @@ https://www.codewars.com/kata/514a6336889283a3d2000001/translations (needs updat
 
 **please review and approve OwO**
 
+https://www.codewars.com/kata/5ad0d8356165e63c140014d4/translations
 
 
