@@ -24,3 +24,4 @@
 * "Fibo Akin" https://www.codewars.com/kumite/61ba0a486aac5e003f518ae4?sel=61ba0a486aac5e003f518ae4
 * "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/61ba55df85bd9700274f5853?sel=61ba55df85bd9700274f5853
 * "Thinkful - List and Loop Drills: Inverse Slicer" https://www.codewars.com/kumite/61bbcbe214d129001be5c79c?sel=61bbcbe214d129001be5c79c 
+* "Probabilities for Sums in Rolling Cubic Dice"  https://www.codewars.com/kumite/61bbda775a1a390008efd9be?sel=61bbda775a1a390008efd9be
