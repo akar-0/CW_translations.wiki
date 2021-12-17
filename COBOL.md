@@ -10,7 +10,6 @@
 * "Square(n) Sum" translated: https://www.codewars.com/kumite/61b0ddcbb89541001fdd631d?sel=61b0ddcbb89541001fdd631d
 * "Compare powers" https://www.codewars.com/kumite/61b0fbe598fa630026eae2ee?sel=61b0fbe598fa630026eae2ee
 * "Going to zero or to infinity? " https://www.codewars.com/kumite/61b1b69d6fb9f7002678c6e0?sel=61b1b69d6fb9f7002678c6e0
-* "Stanton measure" https://www.codewars.com/kumite/61b34872911c4e000d5cd370?sel=61b34872911c4e000d5cd370
 * "Red knight" translated: https://www.codewars.com/kumite/61b3a42d1b753c0032193479?sel=61b3a42d1b753c0032193479
 * "Product of consecutive Fib numbers" translated: https://www.codewars.com/kumite/61b4aff0545032001aaa2d0c?sel=61b4aff0545032001aaa2d0c
 * "Simple arithmetic progression" https://www.codewars.com/kumite/61b50c8c545032001abeee22?sel=61b50c8c545032001abeee22
@@ -22,7 +21,6 @@
 * Two Programmers And Gold" https://www.codewars.com/kumite/61b9c182109785000fe1000c?sel=61b9c182109785000fe1000c
 * "(Ready for) Prime Time" https://www.codewars.com/kumite/61b9e4226aac5e00334e957a?sel=61b9e4226aac5e00334e957a
 * "Fibo Akin" https://www.codewars.com/kumite/61ba0a486aac5e003f518ae4?sel=61ba0a486aac5e003f518ae4
-* "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/61ba55df85bd9700274f5853?sel=61ba55df85bd9700274f5853
 * "Thinkful - List and Loop Drills: Inverse Slicer" https://www.codewars.com/kumite/61bbcbe214d129001be5c79c?sel=61bbcbe214d129001be5c79c 
 * "Probabilities for Sums in Rolling Cubic Dice"  https://www.codewars.com/kumite/61bbda775a1a390008efd9be?sel=61bbda775a1a390008efd9be
 * "Double trouble" https://www.codewars.com/kumite/61bbf5525a1a390028f1a853?sel=61bbf5525a1a390028f1a853
