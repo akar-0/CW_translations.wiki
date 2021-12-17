@@ -10,6 +10,7 @@ https://www.codewars.com/kata/5672a98bdbdd995fad00000f/translations
 
 https://www.codewars.com/kata/53dc23c68a0c93699800041d/translations (JS, Python, CS forked for random tests addition)
 
+https://www.codewars.com/kata/5b853229cfde412a470000d0/translations
 
 
 
