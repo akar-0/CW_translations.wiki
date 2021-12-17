@@ -24,3 +24,4 @@
 * "(Ready for) Prime Time" https://www.codewars.com/kumite/61b9e4226aac5e00334e957a?sel=61b9e4226aac5e00334e957a
 * "Fibo Akin" https://www.codewars.com/kumite/61ba0a486aac5e003f518ae4?sel=61ba0a486aac5e003f518ae4
 * "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/61ba55df85bd9700274f5853?sel=61ba55df85bd9700274f5853
+* "Thinkful - List and Loop Drills: Inverse Slicer" https://www.codewars.com/kumite/61bbcbe214d129001be5c79c?sel=61bbcbe214d129001be5c79c 
