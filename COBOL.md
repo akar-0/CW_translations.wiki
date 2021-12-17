@@ -21,6 +21,5 @@
 * Two Programmers And Gold" https://www.codewars.com/kumite/61b9c182109785000fe1000c?sel=61b9c182109785000fe1000c
 * "(Ready for) Prime Time" https://www.codewars.com/kumite/61b9e4226aac5e00334e957a?sel=61b9e4226aac5e00334e957a
 * "Thinkful - List and Loop Drills: Inverse Slicer" https://www.codewars.com/kumite/61bbcbe214d129001be5c79c?sel=61bbcbe214d129001be5c79c 
-* "Probabilities for Sums in Rolling Cubic Dice"  https://www.codewars.com/kumite/61bbda775a1a390008efd9be?sel=61bbda775a1a390008efd9be
 * "Double trouble" https://www.codewars.com/kumite/61bbf5525a1a390028f1a853?sel=61bbf5525a1a390028f1a853
 * "Find the odd int" https://www.codewars.com/kumite/61bc300fef3977004e7509a1?sel=61bc300fef3977004e7509a1
