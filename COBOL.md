@@ -25,3 +25,4 @@
 * "Probabilities for Sums in Rolling Cubic Dice"  https://www.codewars.com/kumite/61bbda775a1a390008efd9be?sel=61bbda775a1a390008efd9be
 * "Double trouble" https://www.codewars.com/kumite/61bbf5525a1a390028f1a853?sel=61bbf5525a1a390028f1a853
 * "JavaScript Array Filter" https://www.codewars.com/kumite/61bc26865a1a39000ff5696f?sel=61bc26865a1a39000ff5696f 
+* "Find the odd int" https://www.codewars.com/kumite/61bc300fef3977004e7509a1?sel=61bc300fef3977004e7509a1
