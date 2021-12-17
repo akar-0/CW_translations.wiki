@@ -26,3 +26,4 @@
 * "Thinkful - List and Loop Drills: Inverse Slicer" https://www.codewars.com/kumite/61bbcbe214d129001be5c79c?sel=61bbcbe214d129001be5c79c 
 * "Probabilities for Sums in Rolling Cubic Dice"  https://www.codewars.com/kumite/61bbda775a1a390008efd9be?sel=61bbda775a1a390008efd9be
 * "Double trouble" https://www.codewars.com/kumite/61bbf5525a1a390028f1a853?sel=61bbf5525a1a390028f1a853
+* "JavaScript Array Filter" https://www.codewars.com/kumite/61bc26865a1a39000ff5696f?sel=61bc26865a1a39000ff5696f 
