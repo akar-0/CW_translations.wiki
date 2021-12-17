@@ -24,3 +24,4 @@
 * "Double trouble" https://www.codewars.com/kumite/61bbf5525a1a390028f1a853?sel=61bbf5525a1a390028f1a853
 * "Find the odd int" https://www.codewars.com/kumite/61bc300fef3977004e7509a1?sel=61bc300fef3977004e7509a1
 * "Challenge Fun #14: Target Game" https://www.codewars.com/kumite/61bcabbbef3977001b906138?sel=61bcabbbef3977001b906138 
+* "Wood cut" translated: https://www.codewars.com/kumite/61bcbd5587aaa7004b2b1c7c?sel=61bcbd5587aaa7004b2b1c7c
