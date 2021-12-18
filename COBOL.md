@@ -23,3 +23,4 @@
 * "Thinkful - List and Loop Drills: Inverse Slicer" https://www.codewars.com/kumite/61bbcbe214d129001be5c79c?sel=61bbcbe214d129001be5c79c 
 * "Challenge Fun #14: Target Game" https://www.codewars.com/kumite/61bcabbbef3977001b906138?sel=61bcabbbef3977001b906138 
 * "Wood cut" translated: https://www.codewars.com/kumite/61bcbd5587aaa7004b2b1c7c?sel=61bcbd5587aaa7004b2b1c7c
+* "Simultaneous Equations - Three Variables" https://www.codewars.com/kumite/61bdd2295616ab00490fda7e?sel=61bdd2295616ab00490fda7e
