@@ -12,5 +12,7 @@ https://www.codewars.com/kata/53dc23c68a0c93699800041d/translations (JS, Python,
 
 https://www.codewars.com/kata/5b853229cfde412a470000d0/translations
 
+https://www.codewars.com/kata/52fba66badcd10859f00097e/translations
+
 
 
