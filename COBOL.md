@@ -25,3 +25,4 @@
 * "Simple Fun #127: Prime Operations (Python)" https://www.codewars.com/kumite/61be54ba559a00004fba5eaf?sel=61be54ba559a00004fba5eaf
 * "Greed is Good" https://www.codewars.com/kumite/61be611114d129004b633c6b?sel=61be611114d129004b633c6b
 * "Modular Multiplicative Inverse" https://www.codewars.com/kumite/61c0ccd95616ab002c92cbc9?sel=61c0ccd95616ab002c92cbc9
+* "Double Every Other" https://www.codewars.com/kumite/61b2722eb3e6800007529228?sel=61b2722eb3e6800007529228
