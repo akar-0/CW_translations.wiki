@@ -6,7 +6,6 @@
 * "Mystery function" https://www.codewars.com/kumite/61ab8f42680a800008490fad?sel=61ab8f42680a800008490fad
 * "Sum of Perfect Squares" https://www.codewars.com/kumite/61aba22abd839d00575e4f1e?sel=61aba22abd839d00575e4f1e
 * "Twin prime" translated: https://www.codewars.com/kumite/61b0a96d98fa630032d88a2d?sel=61b0aa036fb9f7000e3f9ed5
-* "Next prime" https://www.codewars.com/kumite/61b0c6f86fb9f7000e468f6f?sel=61b0c6f86fb9f7000e468f6f
 * "Square(n) Sum" translated: https://www.codewars.com/kumite/61b0ddcbb89541001fdd631d?sel=61b0ddcbb89541001fdd631d
 * "Going to zero or to infinity? " https://www.codewars.com/kumite/61b1b69d6fb9f7002678c6e0?sel=61b1b69d6fb9f7002678c6e0
 * "Red knight" translated: https://www.codewars.com/kumite/61b3a42d1b753c0032193479?sel=61b3a42d1b753c0032193479
