@@ -5,7 +5,7 @@
 * "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/61ab4687680a8000323fa60e?sel=61ab4bd2daf1b7000b117f68
 * "Mystery function" https://www.codewars.com/kumite/61ab8f42680a800008490fad?sel=61ab8f42680a800008490fad
 * "Twin prime" translated: https://www.codewars.com/kumite/61b0a96d98fa630032d88a2d?sel=61b0aa036fb9f7000e3f9ed5
-* "Square(n) Sum" translated: https://www.codewars.com/kumite/61b0ddcbb89541001fdd631d?sel=61b0ddcbb89541001fdd631d
+* "Square(n) Sum" translated: https://www.codewars.com/kumite/61b0ddcbb89541001fdd631d?sel=61b0ddcbb89541001fdd631d (approved by dfhwze)
 * "Going to zero or to infinity? " https://www.codewars.com/kumite/61b1b69d6fb9f7002678c6e0?sel=61b1b69d6fb9f7002678c6e0
 * "Red knight" translated: https://www.codewars.com/kumite/61b3a42d1b753c0032193479?sel=61b3a42d1b753c0032193479
 * "Product of consecutive Fib numbers" translated: https://www.codewars.com/kumite/61b4aff0545032001aaa2d0c?sel=61b4aff0545032001aaa2d0c
