@@ -25,3 +25,4 @@
 * "What's Your Poison?" https://www.codewars.com/kumite/61c1e38dc9f560004fba06f6?sel=61c1e38dc9f560004fba06f6
 * "Numbers and its Reversal Having Same Prime Factors." https://www.codewars.com/kumite/61c1f6f1f0030b002326b481?sel=61c1f6f1f0030b002326b481
 * "Pascal's Diagonals" https://www.codewars.com/kumite/61c3f6b945dba2000e5f30ac?sel=61c3f6b945dba2000e5f30ac
+* "Count all the sheep on farm in the heights of New Zealand" https://www.codewars.com/kumite/61c4005a45dba2003e5f66cc?sel=61c4005a45dba2003e5f66cc (author active)
