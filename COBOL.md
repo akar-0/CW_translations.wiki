@@ -29,3 +29,4 @@
 * "Sum of cubes" https://www.codewars.com/kumite/61c5231df2a6c20027455010?sel=61c5231df2a6c20027455010
 "Subcuboids" https://www.codewars.com/kumite/61c52738ee4be500256778da?sel=61c52738ee4be500256778da
 * "Find the Missing Number" https://www.codewars.com/kumite/61c52fb2ee4be500356bf5e4?sel=61c52fb2ee4be500356bf5e4
+* "Find the stray number"  https://www.codewars.com/kumite/61c53c9df2a6c2001b4840e4?sel=61c53c9df2a6c2001b4840e4
