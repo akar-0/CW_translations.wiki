@@ -32,5 +32,4 @@
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
 * "Number of People in the Bus" https://www.codewars.com/kumite/61c60a6fee4be500129371c8?sel=61c60a6fee4be500129371c8
 * "Number of Divisions" https://www.codewars.com/kumite/61c62c6b8d284700151d4662?sel=61c62c6b8d284700151d4662
-* "Elevator Distance" https://www.codewars.com/kumite/61c630710fb2fe0033361cdf?sel=61c630710fb2fe0033361cdf
 * "Get the integers between two numbers" translated: https://www.codewars.com/kumite/61c63d870fb2fe003f38e66c?sel=61c63d870fb2fe003f38e66c
