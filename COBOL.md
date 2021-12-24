@@ -26,11 +26,8 @@
 * "Numbers and its Reversal Having Same Prime Factors." https://www.codewars.com/kumite/61c1f6f1f0030b002326b481?sel=61c1f6f1f0030b002326b481
 * "Count all the sheep on farm in the heights of New Zealand" https://www.codewars.com/kumite/61c4005a45dba2003e5f66cc?sel=61c4005a45dba2003e5f66cc
 * "Nth Smallest Element (Array Series #4) "  https://www.codewars.com/kumite/61c51f54ee4be500086a7504?sel=61c51f54ee4be500086a7504
-* "Sum of cubes" https://www.codewars.com/kumite/61c5231df2a6c20027455010?sel=61c5231df2a6c20027455010
-"Subcuboids" https://www.codewars.com/kumite/61c52738ee4be500256778da?sel=61c52738ee4be500256778da
-* "Find the Missing Number" https://www.codewars.com/kumite/61c52fb2ee4be500356bf5e4?sel=61c52fb2ee4be500356bf5e4
+* "Subcuboids" https://www.codewars.com/kumite/61c52738ee4be500256778da?sel=61c52738ee4be500256778da
 * "Find the stray number"  https://www.codewars.com/kumite/61c53c9df2a6c2001b4840e4?sel=61c53c9df2a6c2001b4840e4
 * "Positive to negative binary numbers"  https://www.codewars.com/kumite/61c54540ee4be500126bb41e?sel=61c54540ee4be500126bb41e
-* "Counter of neighbor ones" https://www.codewars.com/kumite/61c556afee4be500126e2502?sel=61c556afee4be500126e2502
 * "The Pony Express" https://www.codewars.com/kumite/61c55ef00fb2fe004f1d7fde?sel=61c55ef00fb2fe004f1d7fde
 * "Even numbers in an array" https://www.codewars.com/kumite/61c56b88ee4be5000875c418?sel=61c56b88ee4be5000875c418
