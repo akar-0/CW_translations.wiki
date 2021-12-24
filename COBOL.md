@@ -26,3 +26,4 @@
 * "Numbers and its Reversal Having Same Prime Factors." https://www.codewars.com/kumite/61c1f6f1f0030b002326b481?sel=61c1f6f1f0030b002326b481
 * "Count all the sheep on farm in the heights of New Zealand" https://www.codewars.com/kumite/61c4005a45dba2003e5f66cc?sel=61c4005a45dba2003e5f66cc
 * "Nth Smallest Element (Array Series #4) "  https://www.codewars.com/kumite/61c51f54ee4be500086a7504?sel=61c51f54ee4be500086a7504
+* "Sum of cubes" https://www.codewars.com/kumite/61c5231df2a6c20027455010?sel=61c5231df2a6c20027455010
