@@ -29,3 +29,4 @@
 * "Find the stray number"  https://www.codewars.com/kumite/61c53c9df2a6c2001b4840e4?sel=61c53c9df2a6c2001b4840e4
 * "Positive to negative binary numbers"  https://www.codewars.com/kumite/61c54540ee4be500126bb41e?sel=61c54540ee4be500126bb41e
 * "The Pony Express" https://www.codewars.com/kumite/61c55ef00fb2fe004f1d7fde?sel=61c55ef00fb2fe004f1d7fde
+* "Minimum Steps (Array Series #6)" https://www.codewars.com/kumite/61c57940ee4be500087774fd?sel=61c57940ee4be500087774fd
