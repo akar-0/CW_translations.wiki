@@ -24,7 +24,6 @@
 * "Greed is Good" https://www.codewars.com/kumite/61be611114d129004b633c6b?sel=61be611114d129004b633c6b
 * "What's Your Poison?" https://www.codewars.com/kumite/61c1e38dc9f560004fba06f6?sel=61c1e38dc9f560004fba06f6
 * "Numbers and its Reversal Having Same Prime Factors." https://www.codewars.com/kumite/61c1f6f1f0030b002326b481?sel=61c1f6f1f0030b002326b481
-* "Count all the sheep on farm in the heights of New Zealand" https://www.codewars.com/kumite/61c4005a45dba2003e5f66cc?sel=61c4005a45dba2003e5f66cc
 * "Subcuboids" https://www.codewars.com/kumite/61c52738ee4be500256778da?sel=61c52738ee4be500256778da
 * "Find the stray number"  https://www.codewars.com/kumite/61c53c9df2a6c2001b4840e4?sel=61c53c9df2a6c2001b4840e4
 * "Positive to negative binary numbers"  https://www.codewars.com/kumite/61c54540ee4be500126bb41e?sel=61c54540ee4be500126bb41e
@@ -35,3 +34,4 @@
 * "Number of People in the Bus" https://www.codewars.com/kumite/61c60a6fee4be500129371c8?sel=61c60a6fee4be500129371c8
 * "Number of Divisions" https://www.codewars.com/kumite/61c62c6b8d284700151d4662?sel=61c62c6b8d284700151d4662
 * "Elevator Distance" https://www.codewars.com/kumite/61c630710fb2fe0033361cdf?sel=61c630710fb2fe0033361cdf
+* "Get the integers between two numbers" translated: https://www.codewars.com/kumite/61c63d870fb2fe003f38e66c?sel=61c63d870fb2fe003f38e66c
