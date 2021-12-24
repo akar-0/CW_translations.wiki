@@ -33,3 +33,4 @@
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
 * "City Swim - 2D (TowerFlood And PlainFlood)" https://www.codewars.com/kumite/61c5eeffee4be5003d8b45a3?sel=61c5eeffee4be5003d8b45a3
 * "Binary operations #1" https://www.codewars.com/kumite/61c5f557ee4be50019936159?sel=61c5f557ee4be50019936159
+* "Bits Battle" https://www.codewars.com/kumite/61c5ff9d0fb2fe00262fe731?sel=61c5ff9d0fb2fe00262fe731
