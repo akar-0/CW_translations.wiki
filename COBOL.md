@@ -28,4 +28,4 @@
 * "Nth Smallest Element (Array Series #4) "  https://www.codewars.com/kumite/61c51f54ee4be500086a7504?sel=61c51f54ee4be500086a7504
 * "Sum of cubes" https://www.codewars.com/kumite/61c5231df2a6c20027455010?sel=61c5231df2a6c20027455010
 "Subcuboids" https://www.codewars.com/kumite/61c52738ee4be500256778da?sel=61c52738ee4be500256778da
-"Find the Missing Number" https://www.codewars.com/kumite/61c52fb2ee4be500356bf5e4?sel=61c52fb2ee4be500356bf5e4
+* "Find the Missing Number" https://www.codewars.com/kumite/61c52fb2ee4be500356bf5e4?sel=61c52fb2ee4be500356bf5e4
