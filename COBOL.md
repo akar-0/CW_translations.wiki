@@ -25,7 +25,6 @@
 * "What's Your Poison?" https://www.codewars.com/kumite/61c1e38dc9f560004fba06f6?sel=61c1e38dc9f560004fba06f6
 * "Numbers and its Reversal Having Same Prime Factors." https://www.codewars.com/kumite/61c1f6f1f0030b002326b481?sel=61c1f6f1f0030b002326b481
 * "Count all the sheep on farm in the heights of New Zealand" https://www.codewars.com/kumite/61c4005a45dba2003e5f66cc?sel=61c4005a45dba2003e5f66cc
-* "Nth Smallest Element (Array Series #4) "  https://www.codewars.com/kumite/61c51f54ee4be500086a7504?sel=61c51f54ee4be500086a7504
 * "Subcuboids" https://www.codewars.com/kumite/61c52738ee4be500256778da?sel=61c52738ee4be500256778da
 * "Find the stray number"  https://www.codewars.com/kumite/61c53c9df2a6c2001b4840e4?sel=61c53c9df2a6c2001b4840e4
 * "Positive to negative binary numbers"  https://www.codewars.com/kumite/61c54540ee4be500126bb41e?sel=61c54540ee4be500126bb41e
