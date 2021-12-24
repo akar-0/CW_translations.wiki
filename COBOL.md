@@ -32,6 +32,6 @@
 * "Minimum Steps (Array Series #6)" https://www.codewars.com/kumite/61c57940ee4be500087774fd?sel=61c57940ee4be500087774fd
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
 * "City Swim - 2D (TowerFlood And PlainFlood)" https://www.codewars.com/kumite/61c5eeffee4be5003d8b45a3?sel=61c5eeffee4be5003d8b45a3
-* "Binary operations #1" https://www.codewars.com/kumite/61c5f557ee4be50019936159?sel=61c5f557ee4be50019936159
 * "Number of People in the Bus" https://www.codewars.com/kumite/61c60a6fee4be500129371c8?sel=61c60a6fee4be500129371c8
 * "Number of Divisions" https://www.codewars.com/kumite/61c62c6b8d284700151d4662?sel=61c62c6b8d284700151d4662
+* "Elevator Distance" https://www.codewars.com/kumite/61c630710fb2fe0033361cdf?sel=61c630710fb2fe0033361cdf
