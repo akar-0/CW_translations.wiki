@@ -31,3 +31,4 @@
 * "Find the Missing Number" https://www.codewars.com/kumite/61c52fb2ee4be500356bf5e4?sel=61c52fb2ee4be500356bf5e4
 * "Find the stray number"  https://www.codewars.com/kumite/61c53c9df2a6c2001b4840e4?sel=61c53c9df2a6c2001b4840e4
 * "Positive to negative binary numbers"  https://www.codewars.com/kumite/61c54540ee4be500126bb41e?sel=61c54540ee4be500126bb41e
+* "Counter of neighbor ones" https://www.codewars.com/kumite/61c556afee4be500126e2502?sel=61c556afee4be500126e2502
