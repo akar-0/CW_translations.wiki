@@ -38,4 +38,3 @@
 * "The Barksdale Code" https://www.codewars.com/kumite/61c75d778d2847000e3adad0?sel=61c75d778d2847000e3adad0 
 * "Small enough? - Beginner" https://www.codewars.com/kumite/61c76a02ee4be50012be5cee?sel=61c76a02ee4be50012be5cee
 * "Simple remove duplicates" https://www.codewars.com/kumite/61c7852cee4be50019cd6b86?sel=61c7852cee4be50019cd6b86
-* "Hands up" https://www.codewars.com/kumite/61c78dc7ee4be5000dc1774e?sel=61c78dc7ee4be5000dc1774e
