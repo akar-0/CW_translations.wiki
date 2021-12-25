@@ -31,3 +31,4 @@
 * "Minimum Steps (Array Series #6)" https://www.codewars.com/kumite/61c57940ee4be500087774fd?sel=61c57940ee4be500087774fd
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
 * "Number of People in the Bus" https://www.codewars.com/kumite/61c60a6fee4be500129371c8?sel=61c60a6fee4be500129371c8
+* "Functions of Integers on Cartesian Plane" https://www.codewars.com/kumite/61c70e4e8d2847004a2f519e?sel=61c70e4e8d2847004a2f519e
