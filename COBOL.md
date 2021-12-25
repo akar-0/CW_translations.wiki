@@ -34,3 +34,4 @@
 * "Functions of Integers on Cartesian Plane" https://www.codewars.com/kumite/61c70e4e8d2847004a2f519e?sel=61c70e4e8d2847004a2f519e
 * "Simple Fun #251: Apples Distribution" https://www.codewars.com/kumite/61c713390fb2fe00334b8cc5?sel=61c713390fb2fe00334b8cc5
 * "How Green Is My Valley?" https://www.codewars.com/kumite/61c720a6ee4be5003dad7004?sel=61c720a6ee4be5003dad7004
+* "Complementary DNA" https://www.codewars.com/kumite/61c72ccf8d2847004a32d729?sel=61c72ccf8d2847004a32d729
