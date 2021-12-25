@@ -38,3 +38,4 @@
 * "The Barksdale Code" https://www.codewars.com/kumite/61c75d778d2847000e3adad0?sel=61c75d778d2847000e3adad0 
 * "Small enough? - Beginner" https://www.codewars.com/kumite/61c76a02ee4be50012be5cee?sel=61c76a02ee4be50012be5cee
 * "Largest pair sum in array" https://www.codewars.com/kumite/61c76f7d7a3862003f3f99f3?sel=61c76f7d7a3862003f3f99f3
+* "n-Bonacci Ratio" https://www.codewars.com/kumite/61c77989ee4be5000dbdc393?sel=61c77989ee4be5000dbdc393
