@@ -32,7 +32,6 @@
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
 * "Number of People in the Bus" https://www.codewars.com/kumite/61c60a6fee4be500129371c8?sel=61c60a6fee4be500129371c8
 * "Functions of Integers on Cartesian Plane" https://www.codewars.com/kumite/61c70e4e8d2847004a2f519e?sel=61c70e4e8d2847004a2f519e
-* "Simple Fun #251: Apples Distribution" https://www.codewars.com/kumite/61c713390fb2fe00334b8cc5?sel=61c713390fb2fe00334b8cc5
 * "How Green Is My Valley?" https://www.codewars.com/kumite/61c720a6ee4be5003dad7004?sel=61c720a6ee4be5003dad7004
 * "Complementary DNA" https://www.codewars.com/kumite/61c72ccf8d2847004a32d729?sel=61c72ccf8d2847004a32d729
 * "Multiplicative Persistence... What's special about 277777788888899?" https://www.codewars.com/kumite/61c73bf87a3862000f3adf9d?sel=61c73bf87a3862000f3adf9d
