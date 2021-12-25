@@ -35,4 +35,3 @@
 * "How Green Is My Valley?" https://www.codewars.com/kumite/61c720a6ee4be5003dad7004?sel=61c720a6ee4be5003dad7004
 * "Complementary DNA" https://www.codewars.com/kumite/61c72ccf8d2847004a32d729?sel=61c72ccf8d2847004a32d729
 * "Multiplicative Persistence... What's special about 277777788888899?" https://www.codewars.com/kumite/61c73bf87a3862000f3adf9d?sel=61c73bf87a3862000f3adf9d
-* "Evens times last" https://www.codewars.com/kumite/61c754fb8d28470007389289?sel=61c754fb8d28470007389289
