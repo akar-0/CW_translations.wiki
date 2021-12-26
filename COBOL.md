@@ -42,3 +42,4 @@
 * "A Gift Well Spent" https://www.codewars.com/kumite/61c7f406c3b9ef004a1ab818?sel=61c7f406c3b9ef004a1ab818
 * "Count salutes" https://www.codewars.com/kumite/61c7fba67a386200084b52d4?sel=61c7fba67a386200084b52d4
 * " Simple Fun #195: Guess Hat Color"  https://www.codewars.com/kumite/61c801f1e9ed3d0008150bcc?sel=61c801f1e9ed3d0008150bcc
+* "DNA to RNA Conversion" translated: https://www.codewars.com/kumite/61c80842e9ed3d003315cde1?sel=61c80842e9ed3d003315cde1
