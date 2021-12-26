@@ -41,4 +41,3 @@
 * "Stones on the Table"  https://www.codewars.com/kumite/61c7ddcac3b9ef000e186441?sel=61c7ddcac3b9ef000e186441
 * "A Gift Well Spent" https://www.codewars.com/kumite/61c7f406c3b9ef004a1ab818?sel=61c7f406c3b9ef004a1ab818
 * "Count salutes" https://www.codewars.com/kumite/61c7fba67a386200084b52d4?sel=61c7fba67a386200084b52d4
-* "Max sum between two negatives" translated: https://www.codewars.com/kumite/61c81e27e9ed3d005716b6e6?sel=61c81e27e9ed3d005716b6e6
