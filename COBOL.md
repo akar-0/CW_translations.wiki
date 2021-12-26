@@ -37,5 +37,4 @@
 * "The Barksdale Code" https://www.codewars.com/kumite/61c75d778d2847000e3adad0?sel=61c75d778d2847000e3adad0 
 * "Small enough? - Beginner" https://www.codewars.com/kumite/61c76a02ee4be50012be5cee?sel=61c76a02ee4be50012be5cee
 * "Simple remove duplicates" https://www.codewars.com/kumite/61c7852cee4be50019cd6b86?sel=61c7852cee4be50019cd6b86
-* "A Gift Well Spent" https://www.codewars.com/kumite/61c7f406c3b9ef004a1ab818?sel=61c7f406c3b9ef004a1ab818
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/61c89ad9e9ed3d004b2bf941?sel=61c89ad9e9ed3d004b2bf941
