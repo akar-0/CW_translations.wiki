@@ -16,3 +16,5 @@ https://www.codewars.com/kata/546e2562b03326a88e000020/translations
 
 https://www.codewars.com/kata/56606694ec01347ce800001b/translations
 
+https://www.codewars.com/kata/56d8f14cba01a83cdb0002a2/translations
+
