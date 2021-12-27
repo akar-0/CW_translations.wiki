@@ -44,3 +44,4 @@
 * "Digitize" https://www.codewars.com/kumite/61c98082e9ed3d00084e2540?sel=61c98082e9ed3d00084e2540
 * "Rearrange Number to Get its Maximum" https://www.codewars.com/kata/563700da1ac8be8f1e0000dc/discuss/coffeescript
 * "Sort by binary ones" translated: https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
+* "Sum of Intervals" https://www.codewars.com/kumite/61c9b6c755ded8000f949ec0?sel=61c9b6c755ded8000f949ec0
