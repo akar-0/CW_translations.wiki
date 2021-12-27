@@ -1,4 +1,3 @@
-* breaking well https://www.codewars.com/kumite/61a3b826ecf24a00493ca43d?sel=61a3b826ecf24a00493ca43d (approved by dfhwze)
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
 * "Folding your way to the moon" translated: https://www.codewars.com/kumite/61aa0f5f73debe00120c045d?sel=61aa0f5f73debe00120c045d
