@@ -40,3 +40,4 @@
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
 * "Alternate case" https://www.codewars.com/kumite/61c91af355ded800087ec958?sel=61c91af355ded800087ec958
 * "Monotone travel" translated: https://www.codewars.com/kumite/61c927d3e9ed3d004b452c62?sel=61c927d3e9ed3d004b452c62
+* "Incrementer" https://www.codewars.com/kumite/61c93b3055ded8000881b523?sel=61c93b3055ded8000881b523
