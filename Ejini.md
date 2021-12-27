@@ -35,3 +35,15 @@ https://www.codewars.com/kata/5ae7e3f068e6445bc8000046/translations
 https://www.codewars.com/kata/5a662a02e626c54e87000123/translations
 
 https://www.codewars.com/kata/57cc981a58da9e302a000214/translations
+
+https://www.codewars.com/kata/57cfd92c05c1864df2001563/translations
+
+https://www.codewars.com/kata/57e92e91b63b6cbac20001e5/translations
+
+https://www.codewars.com/kata/57f222ce69e09c3630000212/translations
+
+https://www.codewars.com/kata/5805f0663f1f9c49be00011f/translations
+
+https://www.codewars.com/kata/57fe50d000d05166720000b1/translations
+
+https://www.codewars.com/kata/57ed30dde7728215300005fa/translations
