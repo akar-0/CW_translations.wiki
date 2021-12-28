@@ -43,6 +43,7 @@
 * "Sort by binary ones" translated: https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
 * "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (author active)
 * "Union of intervals" https://www.codewars.com/kumite/61cada555a1dc0000847e7cc?sel=61cada555a1dc0000847e7cc
+* "Is my friend cheating?" https://www.codewars.com/kumite/61cb189f5a1dc0001b4f8ba7?sel=61cb189f5a1dc0001b4f8ba7
 
 > forks 
 * https://www.codewars.com/kumite/61c5f557ee4be50019936159?sel=61c812b0e9ed3d004b1562bd
