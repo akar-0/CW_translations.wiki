@@ -45,7 +45,7 @@
 * "Union of intervals" https://www.codewars.com/kumite/61cada555a1dc0000847e7cc?sel=61cada555a1dc0000847e7cc
 * "Is my friend cheating?" https://www.codewars.com/kumite/61cb189f5a1dc0001b4f8ba7?sel=61cb189f5a1dc0001b4f8ba7
 * "Sums of Parts" https://www.codewars.com/kumite/61cb4468a5513e005a4802e9?sel=61cb4468a5513e005a4802e9
-
+* "Character counter" https://www.codewars.com/kumite/61cb80189a5cc9003313f904?sel=61cb80189a5cc9003313f904
 > forks 
 * https://www.codewars.com/kumite/61c5f557ee4be50019936159?sel=61c812b0e9ed3d004b1562bd
 * https://www.codewars.com/kumite/61c7f406c3b9ef004a1ab818?sel=61c8d33983fefd000ebb2dda
