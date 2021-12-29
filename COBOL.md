@@ -6,7 +6,6 @@
 * "Twin prime" translated: https://www.codewars.com/kumite/61b0a96d98fa630032d88a2d?sel=61b0aa036fb9f7000e3f9ed5
 * "Going to zero or to infinity? " https://www.codewars.com/kumite/61b1b69d6fb9f7002678c6e0?sel=61b1b69d6fb9f7002678c6e0
 * "Red knight" translated: https://www.codewars.com/kumite/61b3a42d1b753c0032193479?sel=61b3a42d1b753c0032193479
-* "Product of consecutive Fib numbers" translated: https://www.codewars.com/kumite/61b4aff0545032001aaa2d0c?sel=61b4aff0545032001aaa2d0c
 * "Simple arithmetic progression" https://www.codewars.com/kumite/61b50c8c545032001abeee22?sel=61b50c8c545032001abeee22
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/61b62eeec556f9001a058afa?sel=61b62eeec556f9001a058afa
 * "Packing your backpack" translated: https://www.codewars.com/kumite/61b65538c556f9003910bac0?sel=61b65538c556f9003910bac0
