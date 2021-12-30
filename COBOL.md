@@ -46,8 +46,7 @@
 * "L2: Triple X" translated: https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
 * "Can Santa save Christmas?" https://www.codewars.com/kumite/61cc747e943bb00023f52c09?sel=61cc747e943bb00023f52c09
 * "Frequency sequence" translated: https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
-* "Hamming distance" translated: https://www.codewars.com/kumite/61cc9b5b943bb00046fd995f?sel=61cc9b5b943bb00046fd995f
-*"Esolang: Stick" translated: https://www.codewars.com/kumite/61ccab0e9a5cc900285cd25f?sel=61ccab0e9a5cc900285cd25f
+* "Esolang: Stick" translated: https://www.codewars.com/kumite/61ccab0e9a5cc900285cd25f?sel=61ccab0e9a5cc900285cd25f
 * "Simple Fun #141: Hamming Distance" https://www.codewars.com/kumite/61cdbee57abfec000718d257?sel=61cdbee57abfec000718d257
 
 > forks 
