@@ -50,7 +50,7 @@
 * "Can Santa save Christmas?" https://www.codewars.com/kumite/61cc747e943bb00023f52c09?sel=61cc747e943bb00023f52c09
 * "Frequency sequence" translated: https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
 * "Hamming distance" translated: https://www.codewars.com/kumite/61cc9b5b943bb00046fd995f?sel=61cc9b5b943bb00046fd995f
-
+*"Esolang: Stick" translated: https://www.codewars.com/kumite/61ccab0e9a5cc900285cd25f?sel=61ccab0e9a5cc900285cd25f
 > forks 
 * https://www.codewars.com/kumite/61c5f557ee4be50019936159?sel=61c812b0e9ed3d004b1562bd
 * https://www.codewars.com/kumite/61c7f406c3b9ef004a1ab818?sel=61c8d33983fefd000ebb2dda
