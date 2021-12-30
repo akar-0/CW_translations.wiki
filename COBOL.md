@@ -48,6 +48,7 @@
 * "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
 * "Esolang: Stick" translated: https://www.codewars.com/kumite/61ccab0e9a5cc900285cd25f?sel=61ccab0e9a5cc900285cd25f
 * "Wilson primes"  https://www.codewars.com/kumite/61cdc31147979b0037a79315?sel=61cdc31147979b0037a79315
+* "Two to One" https://www.codewars.com/kumite/61cde9882ca4fb001b5cc1ea?sel=61cde9882ca4fb001b5cc1ea
 
 > forks 
 * https://www.codewars.com/kumite/61c5f557ee4be50019936159?sel=61c812b0e9ed3d004b1562bd
