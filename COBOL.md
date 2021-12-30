@@ -39,15 +39,16 @@
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
 * "Digitize" https://www.codewars.com/kumite/61c98082e9ed3d00084e2540?sel=61c98082e9ed3d00084e2540
 * "Rearrange Number to Get its Maximum" https://www.codewars.com/kata/563700da1ac8be8f1e0000dc/discuss/coffeescript
-* "Sort by binary ones" translated: https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
+* "Sort by binary ones"  https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
 * "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (author active)
 * "Character counter" https://www.codewars.com/kumite/61cb80189a5cc9003313f904?sel=61cb80189a5cc9003313f904
-* "Aerial Firefighting" translated: https://www.codewars.com/kumite/61cc5a37a2d862001b9e58d1?sel=61cc5a37a2d862001b9e58d1
+* "Aerial Firefighting"  https://www.codewars.com/kumite/61cc5a37a2d862001b9e58d1?sel=61cc5a37a2d862001b9e58d1
 * "L2: Triple X" translated: https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
 * "Can Santa save Christmas?" https://www.codewars.com/kumite/61cc747e943bb00023f52c09?sel=61cc747e943bb00023f52c09
-* "Frequency sequence" translated: https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
+* "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
 * "Esolang: Stick" translated: https://www.codewars.com/kumite/61ccab0e9a5cc900285cd25f?sel=61ccab0e9a5cc900285cd25f
 * "Simple Fun #141: Hamming Distance" https://www.codewars.com/kumite/61cdbee57abfec000718d257?sel=61cdbee57abfec000718d257
+* "Wilson primes"  https://www.codewars.com/kumite/61cdc31147979b0037a79315?sel=61cdc31147979b0037a79315
 
 > forks 
 * https://www.codewars.com/kumite/61c5f557ee4be50019936159?sel=61c812b0e9ed3d004b1562bd
