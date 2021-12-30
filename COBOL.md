@@ -47,7 +47,6 @@
 * "Can Santa save Christmas?" https://www.codewars.com/kumite/61cc747e943bb00023f52c09?sel=61cc747e943bb00023f52c09
 * "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
 * "Esolang: Stick" translated: https://www.codewars.com/kumite/61ccab0e9a5cc900285cd25f?sel=61ccab0e9a5cc900285cd25f
-* "Simple Fun #141: Hamming Distance" https://www.codewars.com/kumite/61cdbee57abfec000718d257?sel=61cdbee57abfec000718d257
 * "Wilson primes"  https://www.codewars.com/kumite/61cdc31147979b0037a79315?sel=61cdc31147979b0037a79315
 
 > forks 
