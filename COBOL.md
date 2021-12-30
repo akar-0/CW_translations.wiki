@@ -41,9 +41,6 @@
 * "Rearrange Number to Get its Maximum" https://www.codewars.com/kata/563700da1ac8be8f1e0000dc/discuss/coffeescript
 * "Sort by binary ones" translated: https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
 * "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (author active)
-* "Union of intervals" https://www.codewars.com/kumite/61cada555a1dc0000847e7cc?sel=61cada555a1dc0000847e7cc
-* "Is my friend cheating?" https://www.codewars.com/kumite/61cb189f5a1dc0001b4f8ba7?sel=61cb189f5a1dc0001b4f8ba7
-* "Sums of Parts" https://www.codewars.com/kumite/61cb4468a5513e005a4802e9?sel=61cb4468a5513e005a4802e9
 * "Character counter" https://www.codewars.com/kumite/61cb80189a5cc9003313f904?sel=61cb80189a5cc9003313f904
 * "Aerial Firefighting" translated: https://www.codewars.com/kumite/61cc5a37a2d862001b9e58d1?sel=61cc5a37a2d862001b9e58d1
 * "L2: Triple X" translated: https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
