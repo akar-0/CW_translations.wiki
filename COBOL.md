@@ -51,6 +51,7 @@
 * "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4
 * "Reversed Words" https://www.codewars.com/kumite/61ce04ea7abfec000729183a?sel=61ce04ea7abfec000729183a
 * "Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)" https://www.codewars.com/kumite/61cf3f84d9596f001cb05a30?sel=61cf3f84d9596f001cb05a30
+* "Generate BF Program from Target Output" https://www.codewars.com/kumite/61cef4832ca4fb003f7fb61b?sel=61cef4832ca4fb003f7fb61b
 
 > forks 
 * https://www.codewars.com/kumite/61c5f557ee4be50019936159?sel=61c812b0e9ed3d004b1562bd
