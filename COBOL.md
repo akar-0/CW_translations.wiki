@@ -22,7 +22,6 @@
 * "Greed is Good" https://www.codewars.com/kumite/61be611114d129004b633c6b?sel=61be611114d129004b633c6b
 * "What's Your Poison?" https://www.codewars.com/kumite/61c1e38dc9f560004fba06f6?sel=61c1e38dc9f560004fba06f6
 * "Numbers and its Reversal Having Same Prime Factors." https://www.codewars.com/kumite/61c1f6f1f0030b002326b481?sel=61c1f6f1f0030b002326b481
-* "Subcuboids" https://www.codewars.com/kumite/61c52738ee4be500256778da?sel=61c52738ee4be500256778da
 * "Find the stray number"  https://www.codewars.com/kumite/61c53c9df2a6c2001b4840e4?sel=61c53c9df2a6c2001b4840e4
 * "Positive to negative binary numbers"  https://www.codewars.com/kumite/61c54540ee4be500126bb41e?sel=61c54540ee4be500126bb41e
 * "The Pony Express" https://www.codewars.com/kumite/61c55ef00fb2fe004f1d7fde?sel=61c55ef00fb2fe004f1d7fde
@@ -46,7 +45,6 @@
 * "L2: Triple X" translated: https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
 * "Can Santa save Christmas?" https://www.codewars.com/kumite/61cc747e943bb00023f52c09?sel=61cc747e943bb00023f52c09
 * "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
-* "Wilson primes"  https://www.codewars.com/kumite/61cdc31147979b0037a79315?sel=61cdc31147979b0037a79315
 * "Two to One" https://www.codewars.com/kumite/61cde9882ca4fb001b5cc1ea?sel=61cde9882ca4fb001b5cc1ea
 * "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4
 * "Reversed Words" https://www.codewars.com/kumite/61ce04ea7abfec000729183a?sel=61ce04ea7abfec000729183a
@@ -55,8 +53,3 @@
 * "Esolang Interpreters #2 - Custom Smallfuck Interpreter" https://www.codewars.com/kumite/61cf49bfd9596f000eb12010?sel=61cf49bfd9596f000eb12010
 * "Pair Zeros" translated: https://www.codewars.com/kumite/61cf95972ca4fb005796cbc5?sel=61cf95972ca4fb005796cbc5
 * "Campfire building" https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d07d2a7cded8001a162e2f (author active)
-
-> forks 
-* https://www.codewars.com/kumite/61c5f557ee4be50019936159?sel=61c812b0e9ed3d004b1562bd
-* https://www.codewars.com/kumite/61c7f406c3b9ef004a1ab818?sel=61c8d33983fefd000ebb2dda
-* https://www.codewars.com/kumite/61c9b6c755ded8000f949ec0?sel=61caaabc170d2d00572a2eb5
