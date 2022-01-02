@@ -19,7 +19,6 @@
 * "Wood cut" translated: https://www.codewars.com/kumite/61bcbd5587aaa7004b2b1c7c?sel=61bcbd5587aaa7004b2b1c7c
 * "Simultaneous Equations - Three Variables" https://www.codewars.com/kumite/61bdd2295616ab00490fda7e?sel=61bdd2295616ab00490fda7e
 * "Simple Fun #127: Prime Operations (Python)" https://www.codewars.com/kumite/61be54ba559a00004fba5eaf?sel=61be54ba559a00004fba5eaf
-* "Greed is Good" https://www.codewars.com/kumite/61be611114d129004b633c6b?sel=61be611114d129004b633c6b
 * "What's Your Poison?" https://www.codewars.com/kumite/61c1e38dc9f560004fba06f6?sel=61c1e38dc9f560004fba06f6
 * "Numbers and its Reversal Having Same Prime Factors." https://www.codewars.com/kumite/61c1f6f1f0030b002326b481?sel=61c1f6f1f0030b002326b481
 * "Find the stray number"  https://www.codewars.com/kumite/61c53c9df2a6c2001b4840e4?sel=61c53c9df2a6c2001b4840e4
@@ -27,7 +26,6 @@
 * "The Pony Express" https://www.codewars.com/kumite/61c55ef00fb2fe004f1d7fde?sel=61c55ef00fb2fe004f1d7fde
 * "Minimum Steps (Array Series #6)" https://www.codewars.com/kumite/61c57940ee4be500087774fd?sel=61c57940ee4be500087774fd
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
-* "Number of People in the Bus" https://www.codewars.com/kumite/61c60a6fee4be500129371c8?sel=61c60a6fee4be500129371c8
 * "Multiplicative Persistence... What's special about 277777788888899?" https://www.codewars.com/kumite/61c73bf87a3862000f3adf9d?sel=61c73bf87a3862000f3adf9d
 * "The Barksdale Code" https://www.codewars.com/kumite/61c75d778d2847000e3adad0?sel=61c75d778d2847000e3adad0 
 * "Small enough? - Beginner" https://www.codewars.com/kumite/61c76a02ee4be50012be5cee?sel=61c76a02ee4be50012be5cee
@@ -51,4 +49,4 @@
 * "Generate BF Program from Target Output" https://www.codewars.com/kumite/61cef4832ca4fb003f7fb61b?sel=61cef4832ca4fb003f7fb61b
 * "Esolang Interpreters #2 - Custom Smallfuck Interpreter" https://www.codewars.com/kumite/61cf49bfd9596f000eb12010?sel=61cf49bfd9596f000eb12010
 * "Pair Zeros" translated: https://www.codewars.com/kumite/61cf95972ca4fb005796cbc5?sel=61cf95972ca4fb005796cbc5
-* "Campfire building" fork with new solution, now it's a rocket 🚀  https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d09faa7cded800261b974f
+* "Campfire building" https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d09faa7cded800261b974f
