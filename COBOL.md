@@ -51,4 +51,4 @@
 * "Generate BF Program from Target Output" https://www.codewars.com/kumite/61cef4832ca4fb003f7fb61b?sel=61cef4832ca4fb003f7fb61b
 * "Esolang Interpreters #2 - Custom Smallfuck Interpreter" https://www.codewars.com/kumite/61cf49bfd9596f000eb12010?sel=61cf49bfd9596f000eb12010
 * "Pair Zeros" translated: https://www.codewars.com/kumite/61cf95972ca4fb005796cbc5?sel=61cf95972ca4fb005796cbc5
-* "Campfire building" https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d07d2a7cded8001a162e2f (author active)
+* "Campfire building" fork with new solution, now it's a rocket 🚀  https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d09faa7cded800261b974f
