@@ -11,8 +11,6 @@ https://www.codewars.com/kata/5672a98bdbdd995fad00000f/translations (COBOL missi
 
 https://www.codewars.com/kata/52fba66badcd10859f00097e/translations
 
-https://www.codewars.com/kata/56606694ec01347ce800001b/translations
-
 https://www.codewars.com/kata/5834fec22fb0ba7d080000e8/translations
 
 https://www.codewars.com/kata/5bb3e299484fcd5dbb002912/translations
