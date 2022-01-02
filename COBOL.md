@@ -47,7 +47,6 @@
 * "Reversed Words" https://www.codewars.com/kumite/61ce04ea7abfec000729183a?sel=61ce04ea7abfec000729183a
 * "Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)" https://www.codewars.com/kumite/61cf3f84d9596f001cb05a30?sel=61cf3f84d9596f001cb05a30
 * "Esolang Interpreters #2 - Custom Smallfuck Interpreter" https://www.codewars.com/kumite/61cf49bfd9596f000eb12010?sel=61cf49bfd9596f000eb12010
-* "Pair Zeros" translated: https://www.codewars.com/kumite/61cf95972ca4fb005796cbc5?sel=61cf95972ca4fb005796cbc5
 * "Campfire building" https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d09faa7cded800261b974f
 
 > Don't approve for the moment
