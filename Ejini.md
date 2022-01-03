@@ -8,8 +8,6 @@ https://www.codewars.com/kata/5b077ebdaf15be5c7f000077/translations
 
 https://www.codewars.com/kata/5672a98bdbdd995fad00000f/translations (COBOL missing, needs to wait one week until 08/01)
 
-https://www.codewars.com/kata/5834fec22fb0ba7d080000e8/translations
-
 https://www.codewars.com/kata/5bb3e299484fcd5dbb002912/translations
 
 https://www.codewars.com/kata/5ac6932b2f317b96980000ca/translations
