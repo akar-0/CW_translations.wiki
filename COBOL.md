@@ -39,7 +39,6 @@
 * "Character counter" https://www.codewars.com/kumite/61cb80189a5cc9003313f904?sel=61cb80189a5cc9003313f904
 * "Aerial Firefighting"  https://www.codewars.com/kumite/61cc5a37a2d862001b9e58d1?sel=61cc5a37a2d862001b9e58d1
 * "L2: Triple X" translated: https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
-* "Can Santa save Christmas?" https://www.codewars.com/kumite/61cc747e943bb00023f52c09?sel=61cc747e943bb00023f52c09
 * "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
 * "Two to One" https://www.codewars.com/kumite/61cde9882ca4fb001b5cc1ea?sel=61cde9882ca4fb001b5cc1ea
 * "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4
