@@ -47,6 +47,7 @@
 * "Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)" https://www.codewars.com/kumite/61cf3f84d9596f001cb05a30?sel=61cf3f84d9596f001cb05a30
 * "Esolang Interpreters #2 - Custom Smallfuck Interpreter" https://www.codewars.com/kumite/61cf49bfd9596f000eb12010?sel=61cf49bfd9596f000eb12010
 * "Campfire building" https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d09faa7cded800261b974f
+* "Bob's jump" https://www.codewars.com/kumite/61d29181adae440028b18c71?sel=61d29181adae440028b18c71
 
 > Don't approve for the moment
 * "Generate BF Program from Target Output" https://www.codewars.com/kumite/61cef4832ca4fb003f7fb61b?sel=61cef4832ca4fb003f7fb61b
