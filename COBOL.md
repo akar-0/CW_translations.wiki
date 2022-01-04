@@ -33,14 +33,12 @@
 * "Coding Meetup #11 - Higher-Order Functions Series - Find the average age" translated: https://www.codewars.com/kumite/61c8c43a0e19070056f2f5f2?sel=61c8c43a0e19070056f2f5f2
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
 * "Digitize" https://www.codewars.com/kumite/61c98082e9ed3d00084e2540?sel=61c98082e9ed3d00084e2540
-* "Rearrange Number to Get its Maximum" https://www.codewars.com/kata/563700da1ac8be8f1e0000dc/discuss/coffeescript
 * "Sort by binary ones"  https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
 * "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (author active)
 * "Character counter" https://www.codewars.com/kumite/61cb80189a5cc9003313f904?sel=61cb80189a5cc9003313f904
 * "Aerial Firefighting"  https://www.codewars.com/kumite/61cc5a37a2d862001b9e58d1?sel=61cc5a37a2d862001b9e58d1
 * "L2: Triple X" translated: https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
 * "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
-* "Two to One" https://www.codewars.com/kumite/61cde9882ca4fb001b5cc1ea?sel=61cde9882ca4fb001b5cc1ea
 * "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4
 * "Reversed Words" https://www.codewars.com/kumite/61ce04ea7abfec000729183a?sel=61ce04ea7abfec000729183a
 * "Esolang Interpreters #1 - Introduction to Esolangs and My First Interpreter (MiniStringFuck)" https://www.codewars.com/kumite/61cf3f84d9596f001cb05a30?sel=61cf3f84d9596f001cb05a30
