@@ -24,7 +24,6 @@ https://www.codewars.com/kata/5a905c2157c562994900009d/translations
 
 https://www.codewars.com/kata/5ae7e3f068e6445bc8000046/translations
 
-https://www.codewars.com/kata/5a662a02e626c54e87000123/translations
 
 > Don't wanna review those ones (annoying crap katas)
 
