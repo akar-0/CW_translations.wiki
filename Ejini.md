@@ -26,12 +26,8 @@ https://www.codewars.com/kata/5ae7e3f068e6445bc8000046/translations
 
 https://www.codewars.com/kata/5a662a02e626c54e87000123/translations
 
-https://www.codewars.com/kata/57cc981a58da9e302a000214/translations
-
-https://www.codewars.com/kata/57cfd92c05c1864df2001563/translations
-
-
-> Don't wanna review this one, I tried I'm unable to solve it and think it's sh** kata, doesn't worth it
+> Don't wanna review those ones (annoying crap katas)
 
 https://www.codewars.com/kata/5805f0663f1f9c49be00011f/translations 
 
+https://www.codewars.com/kata/57cfd92c05c1864df2001563/translations
