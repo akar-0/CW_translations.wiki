@@ -46,5 +46,8 @@
 * "Campfire building" https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d09faa7cded800261b974f
 * "Bob's jump" https://www.codewars.com/kumite/61d29181adae440028b18c71?sel=61d29181adae440028b18c71
 
+> dfhwze translations
+* "Screen Locking Patterns" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
+
 > Don't approve for the moment
 * "Generate BF Program from Target Output" https://www.codewars.com/kumite/61cef4832ca4fb003f7fb61b?sel=61cef4832ca4fb003f7fb61b
