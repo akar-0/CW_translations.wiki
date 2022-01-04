@@ -37,5 +37,3 @@ https://www.codewars.com/kata/57f222ce69e09c3630000212/translations
 https://www.codewars.com/kata/5805f0663f1f9c49be00011f/translations
 
 https://www.codewars.com/kata/57fe50d000d05166720000b1/translations
-
-https://www.codewars.com/kata/57ed30dde7728215300005fa/translations
