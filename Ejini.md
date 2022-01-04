@@ -32,7 +32,8 @@ https://www.codewars.com/kata/57cfd92c05c1864df2001563/translations
 
 https://www.codewars.com/kata/57e92e91b63b6cbac20001e5/translations
 
-https://www.codewars.com/kata/57f222ce69e09c3630000212/translations
 
-https://www.codewars.com/kata/5805f0663f1f9c49be00011f/translations
+> Don't wanna review this one, I tried I'm unable to solve it and think it's sh** kata, doesn't worth it
+
+https://www.codewars.com/kata/5805f0663f1f9c49be00011f/translations 
 
