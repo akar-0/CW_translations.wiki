@@ -30,8 +30,6 @@ https://www.codewars.com/kata/57cc981a58da9e302a000214/translations
 
 https://www.codewars.com/kata/57cfd92c05c1864df2001563/translations
 
-https://www.codewars.com/kata/57e92e91b63b6cbac20001e5/translations
-
 
 > Don't wanna review this one, I tried I'm unable to solve it and think it's sh** kata, doesn't worth it
 
