@@ -18,8 +18,6 @@ https://www.codewars.com/kata/5aa1bcda373c2eb596000112/translations
 
 https://www.codewars.com/kata/5a63948acadebff56f000018/translations
 
-https://www.codewars.com/kata/52b5247074ea613a09000164/translations
-
 https://www.codewars.com/kata/5a905c2157c562994900009d/translations
 
 https://www.codewars.com/kata/5ae7e3f068e6445bc8000046/translations
