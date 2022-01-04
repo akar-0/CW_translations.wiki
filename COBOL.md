@@ -47,7 +47,8 @@
 * "Bob's jump" https://www.codewars.com/kumite/61d29181adae440028b18c71?sel=61d29181adae440028b18c71
 
 > dfhwze translations
-* "Screen Locking Patterns" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
+* "Screen Locking Patterns (3 kyu)" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
+* "Next smaller number with the same digits (4 kyu)" https://www.codewars.com/kumite/61d41a679d4f74001ad0cbcb?sel=61d41a679d4f74001ad0cbcb
 
 > Don't approve for the moment
 * "Generate BF Program from Target Output" https://www.codewars.com/kumite/61cef4832ca4fb003f7fb61b?sel=61cef4832ca4fb003f7fb61b
