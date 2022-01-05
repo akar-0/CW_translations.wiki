@@ -45,9 +45,9 @@
 * "Esolang Interpreters #2 - Custom Smallfuck Interpreter" https://www.codewars.com/kumite/61cf49bfd9596f000eb12010?sel=61cf49bfd9596f000eb12010
 * "Campfire building" https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d09faa7cded800261b974f
 * "Bob's jump" https://www.codewars.com/kumite/61d29181adae440028b18c71?sel=61d29181adae440028b18c71
-* "Identical Elements" translated: https://www.codewars.com/kumite/61d516a4bf1520003fa0d9a1?sel=61d516a4bf1520003fa0d9a1
+* "Identical Elements" https://www.codewars.com/kumite/61d516a4bf1520003fa0d9a1?sel=61d516a4bf1520003fa0d9a1
+* "Isograms"  https://www.codewars.com/kumite/61d52fead81468004bdd50f3?sel=61d52fead81468004bdd50f3
 
 > dfhwze translations
 * "Screen Locking Patterns (3 kyu)" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
-* "Next smaller number with the same digits (4 kyu)" https://www.codewars.com/kumite/61d41a679d4f74001ad0cbcb?sel=61d41a679d4f74001ad0cbcb
 * "Next bigger number with the same digits (4 kyu)" https://www.codewars.com/kumite/61d43e4bfdfc7a0033dc08df?sel=61d43e4bfdfc7a0033dc08df
