@@ -6,8 +6,6 @@ https://www.codewars.com/kata/5513795bd3fafb56c200049e/translations (needs updat
 
 https://www.codewars.com/kata/5b077ebdaf15be5c7f000077/translations
 
-https://www.codewars.com/kata/5672a98bdbdd995fad00000f/translations (COBOL missing, needs to wait one week until 08/01)
-
 https://www.codewars.com/kata/5ac6932b2f317b96980000ca/translations
 
 https://www.codewars.com/kata/56d8f14cba01a83cdb0002a2/translations
