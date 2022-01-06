@@ -1,6 +1,5 @@
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
-* "Folding your way to the moon" translated: https://www.codewars.com/kumite/61aa0f5f73debe00120c045d?sel=61aa0f5f73debe00120c045d
 * "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/61ab4687680a8000323fa60e?sel=61ab4bd2daf1b7000b117f68
 * "Mystery function" https://www.codewars.com/kumite/61ab8f42680a800008490fad?sel=61ab8f42680a800008490fad
 * "Twin prime" translated: https://www.codewars.com/kumite/61b0a96d98fa630032d88a2d?sel=61b0aa036fb9f7000e3f9ed5
