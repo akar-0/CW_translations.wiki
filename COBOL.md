@@ -45,6 +45,7 @@
 * "Identical Elements" https://www.codewars.com/kumite/61d516a4bf1520003fa0d9a1?sel=61d516a4bf1520003fa0d9a1
 * "Isograms"  https://www.codewars.com/kumite/61d52fead81468004bdd50f3?sel=61d52fead81468004bdd50f3
 * "Check same case" https://www.codewars.com/kumite/61d71cec34a68e0056707824?sel=61d71cec34a68e0056707824
+* "My smallest code interpreter (aka Brainf**k)" https://www.codewars.com/kumite/61cf9121d9596f003ebdf0f4?sel=61cf9121d9596f003ebdf0f4
+
 > dfhwze translations
 * "Screen Locking Patterns (3 kyu)" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
-* "Next bigger number with the same digits (4 kyu)" https://www.codewars.com/kumite/61d54ba7bf15200022a455ca?sel=61d54ba7bf15200022a455ca
