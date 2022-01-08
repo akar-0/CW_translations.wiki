@@ -48,6 +48,7 @@
 * "My smallest code interpreter (aka Brainf**k)" https://www.codewars.com/kumite/61cf9121d9596f003ebdf0f4?sel=61cf9121d9596f003ebdf0f4
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/61d9cc0060d73c001b348e5a?sel=61d9cc0060d73c001b348e5a
 * "Row Weights" https://www.codewars.com/kumite/61da08a6d4f78b00088e707d?sel=61da08a6d4f78b00088e707d
+* "A tetrahedron of cannonballs" https://www.codewars.com/kumite/61da0d01d2d2f2004b983bf5?sel=61da0d01d2d2f2004b983bf5
 
 > dfhwze translations
 * "Screen Locking Patterns (3 kyu)" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
