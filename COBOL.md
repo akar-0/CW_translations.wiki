@@ -1,8 +1,4 @@
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
-* "Factorial length" https://www.codewars.com/kumite/61a88c5bb4ae0b000fe8e745?sel=61a88c5bb4ae0b000fe8e745
-* "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/61ab4687680a8000323fa60e?sel=61ab4bd2daf1b7000b117f68
-* "Mystery function" https://www.codewars.com/kumite/61ab8f42680a800008490fad?sel=61ab8f42680a800008490fad
-* "Going to zero or to infinity? " https://www.codewars.com/kumite/61b1b69d6fb9f7002678c6e0?sel=61b1b69d6fb9f7002678c6e0
 * "Simple arithmetic progression" https://www.codewars.com/kumite/61b50c8c545032001abeee22?sel=61b50c8c545032001abeee22
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/61b62eeec556f9001a058afa?sel=61b62eeec556f9001a058afa
 * "Packing your backpack" translated: https://www.codewars.com/kumite/61b65538c556f9003910bac0?sel=61b65538c556f9003910bac0
@@ -49,6 +45,7 @@
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/61d9cc0060d73c001b348e5a?sel=61d9cc0060d73c001b348e5a
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/61da91672fdc2a004a11e65c?sel=61da91672fdc2a004a11e65c
 * "Find The Parity Outlier" https://www.codewars.com/kumite/61daf9aa28939f000e391a69?sel=61daf9aa28939f000e391a69
+* "Snail" https://www.codewars.com/kumite/61dac1815b4a780033e65370?sel=61dac1815b4a780033e65370
 
 > dfhwze translations
 * "Screen Locking Patterns (3 kyu)" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
