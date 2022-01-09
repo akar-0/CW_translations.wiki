@@ -49,6 +49,7 @@
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/61d9cc0060d73c001b348e5a?sel=61d9cc0060d73c001b348e5a
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/61da91672fdc2a004a11e65c?sel=61da91672fdc2a004a11e65c
 * "compute cube as sums" https://www.codewars.com/kumite/61dae8b528939f0032334ac0?sel=61dae8b528939f0032334ac0
+* "Find The Parity Outlier" https://www.codewars.com/kumite/61daf9aa28939f000e391a69?sel=61daf9aa28939f000e391a69
 
 > dfhwze translations
 * "Screen Locking Patterns (3 kyu)" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
