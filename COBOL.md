@@ -47,7 +47,6 @@
 * "Check same case" https://www.codewars.com/kumite/61d71cec34a68e0056707824?sel=61d71cec34a68e0056707824
 * "My smallest code interpreter (aka Brainf**k)" https://www.codewars.com/kumite/61cf9121d9596f003ebdf0f4?sel=61cf9121d9596f003ebdf0f4
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/61d9cc0060d73c001b348e5a?sel=61d9cc0060d73c001b348e5a
-* "Row Weights" https://www.codewars.com/kumite/61da08a6d4f78b00088e707d?sel=61da08a6d4f78b00088e707d
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/61da91672fdc2a004a11e65c?sel=61da91672fdc2a004a11e65c
 
 > dfhwze translations
