@@ -48,7 +48,6 @@
 * "My smallest code interpreter (aka Brainf**k)" https://www.codewars.com/kumite/61cf9121d9596f003ebdf0f4?sel=61cf9121d9596f003ebdf0f4
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/61d9cc0060d73c001b348e5a?sel=61d9cc0060d73c001b348e5a
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/61da91672fdc2a004a11e65c?sel=61da91672fdc2a004a11e65c
-* "compute cube as sums" https://www.codewars.com/kumite/61dae8b528939f0032334ac0?sel=61dae8b528939f0032334ac0
 * "Find The Parity Outlier" https://www.codewars.com/kumite/61daf9aa28939f000e391a69?sel=61daf9aa28939f000e391a69
 
 > dfhwze translations
