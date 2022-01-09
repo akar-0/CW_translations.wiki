@@ -52,3 +52,4 @@
 
 > dfhwze translations
 * "Screen Locking Patterns (3 kyu)" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
+* "Triangular Treasure (7 kyu)" https://www.codewars.com/kumite/61dad8d428939f003e3253b4?sel=61dad8d428939f003e3253b4
