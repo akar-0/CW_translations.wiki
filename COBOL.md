@@ -1,4 +1,3 @@
-* floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
 * "Operation on sequence": https://www.codewars.com/kumite/61b764e4ece46b005138d613?sel=61b764e4ece46b005138d613
 * "Constrained GCD" https://www.codewars.com/kumite/61b78e8fab992b003b5a50b3?sel=61b78e8fab992b003b5a50b3
 * "Subsequence Product Sum" translated: https://www.codewars.com/kumite/61b8880ac22e3b00410dec16?sel=61b8880ac22e3b00410dec16
