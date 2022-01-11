@@ -47,6 +47,5 @@
 * "Move 10" https://www.codewars.com/kumite/61dc73aaa30303003e3b89d8?sel=61dc73aaa30303003e3b89d8
 
 > dfhwze translations
-* "Screen Locking Patterns (3 kyu)" https://www.codewars.com/kumite/61d30e7e8b77d2005cd9f89b?sel=61d339628b77d2005ce955ad
 * "Triangular Treasure (7 kyu)" https://www.codewars.com/kumite/61dad8d428939f003e3253b4?sel=61dad8d428939f003e3253b4
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
