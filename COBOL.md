@@ -1,5 +1,4 @@
 * floating point approximation 2 https://www.codewars.com/kumite/61a765ff62d24000574dc7df/edit
-* "Packing your backpack" translated: https://www.codewars.com/kumite/61b65538c556f9003910bac0?sel=61b65538c556f9003910bac0
 * "Operation on sequence": https://www.codewars.com/kumite/61b764e4ece46b005138d613?sel=61b764e4ece46b005138d613
 * "Constrained GCD" https://www.codewars.com/kumite/61b78e8fab992b003b5a50b3?sel=61b78e8fab992b003b5a50b3
 * "Subsequence Product Sum" translated: https://www.codewars.com/kumite/61b8880ac22e3b00410dec16?sel=61b8880ac22e3b00410dec16
@@ -32,8 +31,6 @@
 * "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
 * "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4
 * "Reversed Words" https://www.codewars.com/kumite/61ce04ea7abfec000729183a?sel=61ce04ea7abfec000729183a
-* "Esolang Interpreters #2 - Custom Smallfuck Interpreter" https://www.codewars.com/kumite/61cf49bfd9596f000eb12010?sel=61cf49bfd9596f000eb12010
-* "Campfire building" https://www.codewars.com/kumite/61d07d2a7cded8001a162e2f?sel=61d09faa7cded800261b974f
 * "Bob's jump" https://www.codewars.com/kumite/61d29181adae440028b18c71?sel=61d29181adae440028b18c71
 * "Identical Elements" https://www.codewars.com/kumite/61d516a4bf1520003fa0d9a1?sel=61d516a4bf1520003fa0d9a1
 * "Isograms"  https://www.codewars.com/kumite/61d52fead81468004bdd50f3?sel=61d52fead81468004bdd50f3
