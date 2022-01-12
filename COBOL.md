@@ -47,6 +47,7 @@
 * "Sum of differences between products and LCMs" https://www.codewars.com/kumite/61dd6faca30303000e6fe4d8?sel=61dd6faca30303000e6fe4d8
 * "Digits explosion" https://www.codewars.com/kumite/61de8ea5c0982900331e422c?sel=61de8ea5c0982900331e422c
 * "Exclamation marks series #2: Remove all exclamation marks from the end of sentence" https://www.codewars.com/kumite/61ded94fc09829000830004a?sel=61ded94fc09829000830004a
+* "Exclamation marks series #8: Move all exclamation marks to the end of the sentence" https://www.codewars.com/kumite/61deea3eb31ff70036e37abf?sel=61deea3eb31ff70036e37abf
 
 > dfhwze translations
 * "Triangular Treasure (7 kyu)" https://www.codewars.com/kumite/61dad8d428939f003e3253b4?sel=61dad8d428939f003e3253b4
