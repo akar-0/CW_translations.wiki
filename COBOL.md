@@ -51,5 +51,4 @@
 * "Spoonerize Me" https://www.codewars.com/kumite/61e015a5fbf3bd0007ee8fa8?sel=61e015a5fbf3bd0007ee8fa8
 
 > dfhwze translations
-* "Triangular Treasure (7 kyu)" https://www.codewars.com/kumite/61dad8d428939f003e3253b4?sel=61dad8d428939f003e3253b4
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
