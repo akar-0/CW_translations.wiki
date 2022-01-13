@@ -49,6 +49,7 @@
 * "Exclamation marks series #8: Move all exclamation marks to the end of the sentence" https://www.codewars.com/kumite/61deea3eb31ff70036e37abf?sel=61deea3eb31ff70036e37abf
 * "Wave sorting": https://www.codewars.com/kumite/61deff653b603c004a68b86d?sel=61deff653b603c004a68b86d
 * "Spoonerize Me" https://www.codewars.com/kumite/61e015a5fbf3bd0007ee8fa8?sel=61e015a5fbf3bd0007ee8fa8
+* "Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string" https://www.codewars.com/kumite/61e01bca748f970033166a1c?sel=61e01bca748f970033166a1c
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
