@@ -51,6 +51,7 @@
 * "Spoonerize Me" https://www.codewars.com/kumite/61e015a5fbf3bd0007ee8fa8?sel=61e015a5fbf3bd0007ee8fa8
 * "Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string" https://www.codewars.com/kumite/61e01bca748f970033166a1c?sel=61e01bca748f970033166a1c
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf
+* "Replace With Alphabet Position" https://www.codewars.com/kumite/61e08906fbf3bd004515b382?sel=61e08906fbf3bd004515b382
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
