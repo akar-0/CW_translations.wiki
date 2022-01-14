@@ -45,7 +45,6 @@
 * "Non-even substrings" https://www.codewars.com/kumite/61dd09643d9294001b007c7a?sel=61dd09643d9294001b007c7a
 * "Find the vowels" https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=61dd14e63d9294002708da2b
 * "Sum of differences between products and LCMs" https://www.codewars.com/kumite/61dd6faca30303000e6fe4d8?sel=61dd6faca30303000e6fe4d8
-* "Digits explosion" https://www.codewars.com/kumite/61de8ea5c0982900331e422c?sel=61de8ea5c0982900331e422c
 * "Wave sorting": https://www.codewars.com/kumite/61deff653b603c004a68b86d?sel=61deff653b603c004a68b86d
 * "Spoonerize Me" https://www.codewars.com/kumite/61e015a5fbf3bd0007ee8fa8?sel=61e015a5fbf3bd0007ee8fa8
 * "Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string" https://www.codewars.com/kumite/61e01bca748f970033166a1c?sel=61e01bca748f970033166a1c
