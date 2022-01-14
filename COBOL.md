@@ -51,6 +51,7 @@
 * "Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string" https://www.codewars.com/kumite/61e01bca748f970033166a1c?sel=61e01bca748f970033166a1c
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf
 * "Thinkful - Number Drills: Congo warehouses" https://www.codewars.com/kumite/61e104e9eb372a004f4ccf73?sel=61e104e9eb372a004f4ccf73
+* "String repeat" https://www.codewars.com/kumite/61e10977748f9700333ca896?sel=61e10977748f9700333ca896
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
