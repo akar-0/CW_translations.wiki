@@ -53,6 +53,7 @@
 * "String repeat" https://www.codewars.com/kumite/61e10977748f9700333ca896?sel=61e10977748f9700333ca896
 * "Fix string case" https://www.codewars.com/kumite/61e117e9fbf3bd004529c1c4?sel=61e117e9fbf3bd004529c1c4
 * "Sort numbers" https://www.codewars.com/kumite/61e1d78aeb372a000e7b295d?sel=61e1d78aeb372a000e7b295d
+* "Array.diff" https://www.codewars.com/kumite/61e1e15d8abad60023bd4562?sel=61e1e15d8abad60023bd4562
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
