@@ -62,6 +62,7 @@
 * "Change two-dimensional array" https://www.codewars.com/kumite/61e2e4f3ed0d77001193aaa7?sel=61e2e4f3ed0d77001193aaa7
 * "Shortest Word" https://www.codewars.com/kumite/61e2efdeaf28c2005057b006?sel=61e2efdeaf28c2005057b006
 * "Integer Difference" https://www.codewars.com/kumite/61e2fb33ed0d77005993af0b?sel=61e2fb33ed0d77005993af0b
+* "Adding remainders to a list" https://www.codewars.com/kumite/61e30131ed0d77000d93b0f3?sel=61e30131ed0d77000d93b0f3
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
