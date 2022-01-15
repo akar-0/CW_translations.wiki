@@ -58,6 +58,7 @@
 * "shorter concat [reverse longer]" https://www.codewars.com/kumite/61e2a623af28c2001357a9a3?sel=61e2a623af28c2001357a9a3
 * "get character from ASCII Value" https://www.codewars.com/kumite/61e2aeeded0d77000d939ed1?sel=61e2aeeded0d77000d939ed1
 * "Scramblies" https://www.codewars.com/kumite/61e2bae4f41a42002de796b2?sel=61e2bae4f41a42002de796b2
+* "Change it up" https://www.codewars.com/kumite/61e2d3cded0d77001193a6fa?sel=61e2d3cded0d77001193a6fa
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
