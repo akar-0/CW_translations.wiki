@@ -53,6 +53,7 @@
 * "Fix string case" https://www.codewars.com/kumite/61e117e9fbf3bd004529c1c4?sel=61e117e9fbf3bd004529c1c4
 * "Sort numbers" https://www.codewars.com/kumite/61e1d78aeb372a000e7b295d?sel=61e1d78aeb372a000e7b295d
 * "Array.diff" https://www.codewars.com/kumite/61e1e15d8abad60023bd4562?sel=61e1e15d8abad60023bd4562
+* "Calculator: Coin Combination" https://www.codewars.com/kumite/61e28bacf41a42000ee792e4?sel=61e28bacf41a42000ee792e4
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
