@@ -55,6 +55,7 @@
 * "Array.diff" https://www.codewars.com/kumite/61e1e15d8abad60023bd4562?sel=61e1e15d8abad60023bd4562
 * "Calculator: Coin Combination" https://www.codewars.com/kumite/61e28bacf41a42000ee792e4?sel=61e28bacf41a42000ee792e4
 * "Exclamation marks series #9: Remove or add a exclamation mark at the end of words of the sentence" translated: https://www.codewars.com/kumite/61e295b2ed0d77001693996b?sel=61e295b2ed0d77001693996b
+* "shorter concat [reverse longer]" https://www.codewars.com/kumite/61e2a623af28c2001357a9a3?sel=61e2a623af28c2001357a9a3
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
