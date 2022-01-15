@@ -59,10 +59,10 @@
 * "Change it up" https://www.codewars.com/kumite/61e2d3cded0d77001193a6fa?sel=61e2d3cded0d77001193a6fa
 * "V A P O R C O D E" https://www.codewars.com/kumite/61e2d763f41a420050e799ea?sel=61e2d763f41a420050e799ea
 * "Change two-dimensional array" https://www.codewars.com/kumite/61e2e4f3ed0d77001193aaa7?sel=61e2e4f3ed0d77001193aaa7
-* "Shortest Word" https://www.codewars.com/kumite/61e2efdeaf28c2005057b006?sel=61e2efdeaf28c2005057b006
 * "Integer Difference" https://www.codewars.com/kumite/61e2fb33ed0d77005993af0b?sel=61e2fb33ed0d77005993af0b
 * "Adding remainders to a list" https://www.codewars.com/kumite/61e30131ed0d77000d93b0f3?sel=61e30131ed0d77000d93b0f3
 * "Tortoise racing" https://www.codewars.com/kumite/61e30c93af28c2002c57b2e6?sel=61e30c93af28c2002c57b2e6
+* "Construct a bit vector set" https://www.codewars.com/kumite/61e33ac6f41a42002de7a758?sel=61e33ac6f41a42002de7a758
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
