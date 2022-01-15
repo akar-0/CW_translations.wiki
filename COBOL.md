@@ -63,6 +63,7 @@
 * "Adding remainders to a list" https://www.codewars.com/kumite/61e30131ed0d77000d93b0f3?sel=61e30131ed0d77000d93b0f3
 * "Tortoise racing" https://www.codewars.com/kumite/61e30c93af28c2002c57b2e6?sel=61e30c93af28c2002c57b2e6
 * "Construct a bit vector set" https://www.codewars.com/kumite/61e33ac6f41a42002de7a758?sel=61e33ac6f41a42002de7a758
+* "sPoNgEbOb MeMe" https://www.codewars.com/kumite/61e3443bf41a420058e7a78f?sel=61e3443bf41a420058e7a78f
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
