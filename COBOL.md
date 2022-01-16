@@ -65,7 +65,6 @@
 * "last digits of a number" https://www.codewars.com/kumite/61e35c81ed0d77000d93c164?sel=61e35c81ed0d77000d93c164
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
 * "Binary Addition" https://www.codewars.com/kumite/61e40a69f41a42002de7b748?sel=61e40a69f41a42002de7b748
-* "Exclamation marks series #3: Remove all exclamation marks from sentence except at the end" https://www.codewars.com/kumite/61e41299ed0d77005993cf2a?sel=61e41299ed0d77005993cf2a
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/61e45454f41a420206febd90?sel=61e45454f41a420206febd90
 
