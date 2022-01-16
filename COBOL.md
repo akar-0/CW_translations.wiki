@@ -65,6 +65,7 @@
 * "Construct a bit vector set" https://www.codewars.com/kumite/61e33ac6f41a42002de7a758?sel=61e33ac6f41a42002de7a758
 * "sPoNgEbOb MeMe" https://www.codewars.com/kumite/61e3443bf41a420058e7a78f?sel=61e3443bf41a420058e7a78f
 * "Queue time counter" https://www.codewars.com/kumite/61e35133ed0d77000d93c02d?sel=61e35133ed0d77000d93c02d
+* "last digits of a number" https://www.codewars.com/kumite/61e35c81ed0d77000d93c164?sel=61e35c81ed0d77000d93c164
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
