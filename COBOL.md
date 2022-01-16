@@ -68,7 +68,6 @@
 * "Exclamation marks series #3: Remove all exclamation marks from sentence except at the end" https://www.codewars.com/kumite/61e41299ed0d77005993cf2a?sel=61e41299ed0d77005993cf2a
 * "Collision detection" https://www.codewars.com/kumite/61e41a7caf28c2005c57caa7?sel=61e41a7caf28c2005c57caa7
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
-* "Hyper sphere" https://www.codewars.com/kumite/61e448c5af28c202a6fa0464?sel=61e448c5af28c202a6fa0464
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
