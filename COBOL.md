@@ -16,7 +16,6 @@
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
 * "Multiplicative Persistence... What's special about 277777788888899?" https://www.codewars.com/kumite/61c73bf87a3862000f3adf9d?sel=61c73bf87a3862000f3adf9d
 * "The Barksdale Code" https://www.codewars.com/kumite/61c75d778d2847000e3adad0?sel=61c75d778d2847000e3adad0 
-* "Small enough? - Beginner" https://www.codewars.com/kumite/61c76a02ee4be50012be5cee?sel=61c76a02ee4be50012be5cee
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/61c89ad9e9ed3d004b2bf941?sel=61c89ad9e9ed3d004b2bf941
 * "Coding Meetup #11 - Higher-Order Functions Series - Find the average age" https://www.codewars.com/kumite/61c8c43a0e19070056f2f5f2?sel=61c8c43a0e19070056f2f5f2
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
