@@ -4,7 +4,7 @@
 * "(Ready for) Prime Time" https://www.codewars.com/kumite/61b9e4226aac5e00334e957a?sel=61b9e4226aac5e00334e957a
 * "Thinkful - List and Loop Drills: Inverse Slicer" https://www.codewars.com/kumite/61bbcbe214d129001be5c79c?sel=61bbcbe214d129001be5c79c 
 * "Challenge Fun #14: Target Game" https://www.codewars.com/kumite/61bcabbbef3977001b906138?sel=61bcabbbef3977001b906138 
-* "Wood cut" translated: https://www.codewars.com/kumite/61bcbd5587aaa7004b2b1c7c?sel=61bcbd5587aaa7004b2b1c7c
+* "Wood cut" https://www.codewars.com/kumite/61bcbd5587aaa7004b2b1c7c?sel=61bcbd5587aaa7004b2b1c7c
 * "Simultaneous Equations - Three Variables" https://www.codewars.com/kumite/61bdd2295616ab00490fda7e?sel=61bdd2295616ab00490fda7e
 * "Simple Fun #127: Prime Operations (Python)" https://www.codewars.com/kumite/61be54ba559a00004fba5eaf?sel=61be54ba559a00004fba5eaf
 * "What's Your Poison?" https://www.codewars.com/kumite/61c1e38dc9f560004fba06f6?sel=61c1e38dc9f560004fba06f6
@@ -18,14 +18,14 @@
 * "The Barksdale Code" https://www.codewars.com/kumite/61c75d778d2847000e3adad0?sel=61c75d778d2847000e3adad0 
 * "Small enough? - Beginner" https://www.codewars.com/kumite/61c76a02ee4be50012be5cee?sel=61c76a02ee4be50012be5cee
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/61c89ad9e9ed3d004b2bf941?sel=61c89ad9e9ed3d004b2bf941
-* "Coding Meetup #11 - Higher-Order Functions Series - Find the average age" translated: https://www.codewars.com/kumite/61c8c43a0e19070056f2f5f2?sel=61c8c43a0e19070056f2f5f2
+* "Coding Meetup #11 - Higher-Order Functions Series - Find the average age" https://www.codewars.com/kumite/61c8c43a0e19070056f2f5f2?sel=61c8c43a0e19070056f2f5f2
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
 * "Digitize" https://www.codewars.com/kumite/61c98082e9ed3d00084e2540?sel=61c98082e9ed3d00084e2540
 * "Sort by binary ones"  https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
 * "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (author active)
 * "Character counter" https://www.codewars.com/kumite/61cb80189a5cc9003313f904?sel=61cb80189a5cc9003313f904
 * "Aerial Firefighting"  https://www.codewars.com/kumite/61cc5a37a2d862001b9e58d1?sel=61cc5a37a2d862001b9e58d1
-* "L2: Triple X" translated: https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
+* "L2: Triple X" https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
 * "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
 * "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4
 * "Reversed Words" https://www.codewars.com/kumite/61ce04ea7abfec000729183a?sel=61ce04ea7abfec000729183a
@@ -52,7 +52,7 @@
 * "Fix string case" https://www.codewars.com/kumite/61e117e9fbf3bd004529c1c4?sel=61e117e9fbf3bd004529c1c4
 * "Sort numbers" https://www.codewars.com/kumite/61e1d78aeb372a000e7b295d?sel=61e1d78aeb372a000e7b295d
 * "Array.diff" https://www.codewars.com/kumite/61e1e15d8abad60023bd4562?sel=61e1e15d8abad60023bd4562
-* "Exclamation marks series #9: Remove or add a exclamation mark at the end of words of the sentence" translated: https://www.codewars.com/kumite/61e295b2ed0d77001693996b?sel=61e295b2ed0d77001693996b
+* "Exclamation marks series #9: Remove or add a exclamation mark at the end of words of the sentence" https://www.codewars.com/kumite/61e295b2ed0d77001693996b?sel=61e295b2ed0d77001693996b
 * "shorter concat [reverse longer]" https://www.codewars.com/kumite/61e2a623af28c2001357a9a3?sel=61e2a623af28c2001357a9a3
 * "Scramblies" https://www.codewars.com/kumite/61e2bae4f41a42002de796b2?sel=61e2bae4f41a42002de796b2
 * "Change it up" https://www.codewars.com/kumite/61e2d3cded0d77001193a6fa?sel=61e2d3cded0d77001193a6fa
@@ -66,9 +66,9 @@
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
 * "Binary Addition" https://www.codewars.com/kumite/61e40a69f41a42002de7b748?sel=61e40a69f41a42002de7b748
 * "Exclamation marks series #3: Remove all exclamation marks from sentence except at the end" https://www.codewars.com/kumite/61e41299ed0d77005993cf2a?sel=61e41299ed0d77005993cf2a
-* "Collision detection" translated: https://www.codewars.com/kumite/61e41a7caf28c2005c57caa7?sel=61e41a7caf28c2005c57caa7
+* "Collision detection" https://www.codewars.com/kumite/61e41a7caf28c2005c57caa7?sel=61e41a7caf28c2005c57caa7
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
-* "Hyper sphere" translated: https://www.codewars.com/kumite/61e448c5af28c202a6fa0464?sel=61e448c5af28c202a6fa0464
+* "Hyper sphere" https://www.codewars.com/kumite/61e448c5af28c202a6fa0464?sel=61e448c5af28c202a6fa0464
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
