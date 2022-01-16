@@ -63,7 +63,6 @@
 * "Adding remainders to a list" https://www.codewars.com/kumite/61e30131ed0d77000d93b0f3?sel=61e30131ed0d77000d93b0f3
 * "Construct a bit vector set" https://www.codewars.com/kumite/61e33ac6f41a42002de7a758?sel=61e33ac6f41a42002de7a758
 * "sPoNgEbOb MeMe" https://www.codewars.com/kumite/61e3443bf41a420058e7a78f?sel=61e3443bf41a420058e7a78f
-* "Queue time counter" https://www.codewars.com/kumite/61e35133ed0d77000d93c02d?sel=61e35133ed0d77000d93c02d
 * "last digits of a number" https://www.codewars.com/kumite/61e35c81ed0d77000d93c164?sel=61e35c81ed0d77000d93c164
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
 * "Binary Addition" https://www.codewars.com/kumite/61e40a69f41a42002de7b748?sel=61e40a69f41a42002de7b748
