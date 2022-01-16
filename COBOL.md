@@ -31,7 +31,6 @@
 * "Bob's jump" https://www.codewars.com/kumite/61d29181adae440028b18c71?sel=61d29181adae440028b18c71
 * "Identical Elements" https://www.codewars.com/kumite/61d516a4bf1520003fa0d9a1?sel=61d516a4bf1520003fa0d9a1
 * "Isograms"  https://www.codewars.com/kumite/61d52fead81468004bdd50f3?sel=61d52fead81468004bdd50f3
-* "Check same case" https://www.codewars.com/kumite/61d71cec34a68e0056707824?sel=61d71cec34a68e0056707824
 * "My smallest code interpreter (aka Brainf**k)" https://www.codewars.com/kumite/61cf9121d9596f003ebdf0f4?sel=61cf9121d9596f003ebdf0f4
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/61d9cc0060d73c001b348e5a?sel=61d9cc0060d73c001b348e5a
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/61da91672fdc2a004a11e65c?sel=61da91672fdc2a004a11e65c
