@@ -67,4 +67,4 @@
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/61e45454f41a420206febd90?sel=61e45454f41a420206febd90
 
 > dfhwze translations
-* "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
+
