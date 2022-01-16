@@ -66,6 +66,7 @@
 * "Queue time counter" https://www.codewars.com/kumite/61e35133ed0d77000d93c02d?sel=61e35133ed0d77000d93c02d
 * "last digits of a number" https://www.codewars.com/kumite/61e35c81ed0d77000d93c164?sel=61e35c81ed0d77000d93c164
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
+* "Binary Addition" https://www.codewars.com/kumite/61e40a69f41a42002de7b748?sel=61e40a69f41a42002de7b748
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
