@@ -67,6 +67,7 @@
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
 * "Binary Addition" https://www.codewars.com/kumite/61e40a69f41a42002de7b748?sel=61e40a69f41a42002de7b748
 * "Exclamation marks series #3: Remove all exclamation marks from sentence except at the end" https://www.codewars.com/kumite/61e41299ed0d77005993cf2a?sel=61e41299ed0d77005993cf2a
+* "Collision detection" translated: https://www.codewars.com/kumite/61e41a7caf28c2005c57caa7?sel=61e41a7caf28c2005c57caa7
 
 > dfhwze translations
 * "Points of Reflection (8 kyu)" https://www.codewars.com/kumite/61db1e8328939f00264152e2?sel=61db1e8328939f00264152e2
