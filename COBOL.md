@@ -67,4 +67,5 @@
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/61e45454f41a420206febd90?sel=61e45454f41a420206febd90
 
 > dfhwze translations
+* "Centered pentagonal number: (7 kyu)" https://www.codewars.com/kumite/61e6913dc7af9e0014e1a7b1?sel=61e6913dc7af9e0014e1a7b1
 
