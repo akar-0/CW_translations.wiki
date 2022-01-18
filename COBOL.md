@@ -66,6 +66,7 @@
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/61e45454f41a420206febd90?sel=61e45454f41a420206febd90
 * "Sum of integers in string" https://www.codewars.com/kumite/61e6ed70f5a8ed0010f9ce7d?sel=61e6ed70f5a8ed0010f9ce7d
+* "Abbreviate a Two Word Name" https://www.codewars.com/kumite/61e6ffd2f5a8ed0023f9cf9e?sel=61e6ffd2f5a8ed0023f9cf9e
 
 > dfhwze translations
 * "Centered pentagonal number: (7 kyu)" https://www.codewars.com/kumite/61e6913dc7af9e0014e1a7b1?sel=61e6913dc7af9e0014e1a7b1
