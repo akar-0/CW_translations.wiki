@@ -65,7 +65,6 @@
 * "Binary Addition" https://www.codewars.com/kumite/61e40a69f41a42002de7b748?sel=61e40a69f41a42002de7b748
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/61e45454f41a420206febd90?sel=61e45454f41a420206febd90
-* "Create Phone Number" https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e555a3ed0d779b5d93970b
 
 > dfhwze translations
 
