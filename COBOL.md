@@ -65,7 +65,7 @@
 * "Binary Addition" https://www.codewars.com/kumite/61e40a69f41a42002de7b748?sel=61e40a69f41a42002de7b748
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/61e45454f41a420206febd90?sel=61e45454f41a420206febd90
-* "Row of the odd triangle" https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61e6a99ec7af9e0050e1abf9
+* "Sum of integers in string" https://www.codewars.com/kumite/61e6ed70f5a8ed0010f9ce7d?sel=61e6ed70f5a8ed0010f9ce7d
 
 > dfhwze translations
 * "Centered pentagonal number: (7 kyu)" https://www.codewars.com/kumite/61e6913dc7af9e0014e1a7b1?sel=61e6913dc7af9e0014e1a7b1
