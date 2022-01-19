@@ -62,7 +62,6 @@
 * "sPoNgEbOb MeMe" https://www.codewars.com/kumite/61e3443bf41a420058e7a78f?sel=61e3443bf41a420058e7a78f
 * "last digits of a number" https://www.codewars.com/kumite/61e35c81ed0d77000d93c164?sel=61e35c81ed0d77000d93c164
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
-* "Binary Addition" https://www.codewars.com/kumite/61e40a69f41a42002de7b748?sel=61e40a69f41a42002de7b748
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/61e45454f41a420206febd90?sel=61e45454f41a420206febd90
 * "Sum of integers in string" https://www.codewars.com/kumite/61e6ed70f5a8ed0010f9ce7d?sel=61e6ed70f5a8ed0010f9ce7d
