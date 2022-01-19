@@ -70,6 +70,7 @@
 * "Rot13" https://www.codewars.com/kumite/61e713d6c7af9e0148e1bf69?sel=61e713d6c7af9e0148e1bf69
 * "Srot the inner ctonnet in dsnnieedcg oredr" https://www.codewars.com/kumite/61e7b48841c45e002cb8bfc4?sel=61e7b48841c45e002cb8bfc4
 * "Duplicate Encoder" https://www.codewars.com/kumite/61e7cf69af1452002c101548?sel=61e7cf69af1452002c101548
+* "Linked Lists - Length & Count" https://www.codewars.com/kumite/61e854f08714760015d75b55?sel=61e854f08714760015d75b55
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
