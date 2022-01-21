@@ -71,7 +71,6 @@
 * "Duplicate Encoder" https://www.codewars.com/kumite/61e7cf69af1452002c101548?sel=61e7cf69af1452002c101548
 * "int32 to IPv4" https://www.codewars.com/kumite/61e92dc607b3ee00380e27e4?sel=61e92dc607b3ee00380e27e4
 * "Reversed sequence " https://www.codewars.com/kumite/61e94f942f15f70047c0118b?sel=61e94f942f15f70047c0118b
-* "Flatten and sort an array" https://www.codewars.com/kumite/61e99dbe07b3ee47b90e2568?sel=61e99dbe07b3ee47b90e2568
 * "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/61eaa3ef0bdee0166d380fdb?sel=61eaa3ef0bdee0166d380fdb
 
 > forks
