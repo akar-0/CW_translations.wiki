@@ -74,6 +74,7 @@
 * "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/61eaa3ef0bdee0166d380fdb?sel=61eaa3ef0bdee0166d380fdb
 * "Shortest Knight Path" https://www.codewars.com/kumite/61eaf134563ae100203ed75d?sel=61eaf134563ae100203ed75d
 * "SevenAte9" https://www.codewars.com/kumite/61eb74ca0fdbed00202be89b?sel=61eb74ca0fdbed00202be89b
+* "ONE ONe One one" translated: https://www.codewars.com/kumite/61eb81810fdbed003b2be940?sel=61eb81810fdbed003b2be940
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
