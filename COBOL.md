@@ -72,12 +72,12 @@
 * "int32 to IPv4" https://www.codewars.com/kumite/61e92dc607b3ee00380e27e4?sel=61e92dc607b3ee00380e27e4
 * "Reversed sequence " https://www.codewars.com/kumite/61e94f942f15f70047c0118b?sel=61e94f942f15f70047c0118b
 * "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/61eaa3ef0bdee0166d380fdb?sel=61eaa3ef0bdee0166d380fdb
-* "Shortest Knight Path" https://www.codewars.com/kumite/61eaf134563ae100203ed75d?sel=61eaf134563ae100203ed75d
 * "SevenAte9" https://www.codewars.com/kumite/61eb74ca0fdbed00202be89b?sel=61eb74ca0fdbed00202be89b
 * "ONE ONe One one" translated: https://www.codewars.com/kumite/61eb81810fdbed003b2be940?sel=61eb81810fdbed003b2be940
 * "Add new item (collections are passed by reference)" https://www.codewars.com/kumite/61eb936e0fdbed00202bea6a?sel=61eb936e0fdbed00202bea6a
 * "All Star Code Challenge #22" https://www.codewars.com/kumite/61eba720bc89ef001424e737?sel=61eba720bc89ef001424e737
 * "A Needle in the Haystack" https://www.codewars.com/kumite/61ebbc23bc89ef005724e96e?sel=61ebbc23bc89ef005724e96e
+* "Are they the "same"?" https://www.codewars.com/kumite/61eb98fb46a0310028dac422?sel=61eb98fb46a0310028dac422
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
