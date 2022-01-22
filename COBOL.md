@@ -76,6 +76,7 @@
 * "SevenAte9" https://www.codewars.com/kumite/61eb74ca0fdbed00202be89b?sel=61eb74ca0fdbed00202be89b
 * "ONE ONe One one" translated: https://www.codewars.com/kumite/61eb81810fdbed003b2be940?sel=61eb81810fdbed003b2be940
 * "Add new item (collections are passed by reference)" https://www.codewars.com/kumite/61eb936e0fdbed00202bea6a?sel=61eb936e0fdbed00202bea6a
+* "All Star Code Challenge #22" https://www.codewars.com/kumite/61eba720bc89ef001424e737?sel=61eba720bc89ef001424e737
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
