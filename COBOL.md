@@ -77,7 +77,6 @@
 * "Add new item (collections are passed by reference)" https://www.codewars.com/kumite/61eb936e0fdbed00202bea6a?sel=61eb936e0fdbed00202bea6a
 * "All Star Code Challenge #22" https://www.codewars.com/kumite/61eba720bc89ef001424e737?sel=61eba720bc89ef001424e737
 * "A Needle in the Haystack" https://www.codewars.com/kumite/61ebbc23bc89ef005724e96e?sel=61ebbc23bc89ef005724e96e
-* "Are they the "same"?" https://www.codewars.com/kumite/61eb98fb46a0310028dac422?sel=61eb98fb46a0310028dac422
 * "Who likes it?" https://www.codewars.com/kumite/61ec83b5eab3f5004fc6b166?sel=61ec83b5eab3f5004fc6b166
 
 > forks
