@@ -71,7 +71,6 @@
 * "Duplicate Encoder" https://www.codewars.com/kumite/61e7cf69af1452002c101548?sel=61e7cf69af1452002c101548
 * "int32 to IPv4" https://www.codewars.com/kumite/61e92dc607b3ee00380e27e4?sel=61e92dc607b3ee00380e27e4
 * "Reversed sequence " https://www.codewars.com/kumite/61e94f942f15f70047c0118b?sel=61e94f942f15f70047c0118b
-* "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/61eaa3ef0bdee0166d380fdb?sel=61eaa3ef0bdee0166d380fdb
 * "SevenAte9" https://www.codewars.com/kumite/61eb74ca0fdbed00202be89b?sel=61eb74ca0fdbed00202be89b
 * "ONE ONe One one" translated: https://www.codewars.com/kumite/61eb81810fdbed003b2be940?sel=61eb81810fdbed003b2be940
 * "Add new item (collections are passed by reference)" https://www.codewars.com/kumite/61eb936e0fdbed00202bea6a?sel=61eb936e0fdbed00202bea6a
