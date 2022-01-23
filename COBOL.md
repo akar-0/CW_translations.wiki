@@ -77,6 +77,7 @@
 * "All Star Code Challenge #22" https://www.codewars.com/kumite/61eba720bc89ef001424e737?sel=61eba720bc89ef001424e737
 * "A Needle in the Haystack" https://www.codewars.com/kumite/61ebbc23bc89ef005724e96e?sel=61ebbc23bc89ef005724e96e
 * "Who likes it?" https://www.codewars.com/kumite/61ec83b5eab3f5004fc6b166?sel=61ec83b5eab3f5004fc6b166
+* "Mexican Wave" https://www.codewars.com/kumite/61e1fdcb748f97000f701a32?sel=61e1fdcb748f97000f701a32
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
