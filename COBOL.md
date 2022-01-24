@@ -75,6 +75,7 @@
 * "Mexican Wave" https://www.codewars.com/kumite/61e1fdcb748f97000f701a32?sel=61e1fdcb748f97000f701a32
 * "Draw a line" https://www.codewars.com/kumite/61ed37accc5f2500297f92a7?sel=61ed37accc5f2500297f92a7
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
+* "Make a spiral" https://www.codewars.com/kumite/61ee8e37724044000f7662b5?sel=61ee8e37724044000f7662b5
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
