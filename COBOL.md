@@ -76,6 +76,7 @@
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
 * "Make a spiral" https://www.codewars.com/kumite/61ee8e37724044000f7662b5?sel=61ee8e37724044000f7662b5
 * "Remove consecutive duplicate words" translated: https://www.codewars.com/kumite/61efa95bc2ecc1003146c376?sel=61efa95bc2ecc1003146c376
+* "Convert number to reversed array of digits" https://www.codewars.com/kumite/61efbced6af5b4005142a41c?sel=61efbced6af5b4005142a41c
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
