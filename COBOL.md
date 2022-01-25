@@ -1,4 +1,3 @@
-* Two Programmers And Gold" https://www.codewars.com/kumite/61b9c182109785000fe1000c?sel=61b9c182109785000fe1000c
 * "(Ready for) Prime Time" https://www.codewars.com/kumite/61b9e4226aac5e00334e957a?sel=61b9e4226aac5e00334e957a
 * "Thinkful - List and Loop Drills: Inverse Slicer" https://www.codewars.com/kumite/61bbcbe214d129001be5c79c?sel=61bbcbe214d129001be5c79c 
 * "Challenge Fun #14: Target Game" https://www.codewars.com/kumite/61bcabbbef3977001b906138?sel=61bcabbbef3977001b906138 
@@ -76,9 +75,11 @@
 * "Draw a line" https://www.codewars.com/kumite/61ed37accc5f2500297f92a7?sel=61ed37accc5f2500297f92a7
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
 * "Make a spiral" https://www.codewars.com/kumite/61ee8e37724044000f7662b5?sel=61ee8e37724044000f7662b5
+* "Remove consecutive duplicate words" translated: https://www.codewars.com/kumite/61efa95bc2ecc1003146c376?sel=61efa95bc2ecc1003146c376
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
+* https://www.codewars.com/kumite/61b9c182109785000fe1000c?sel=61ef0cddcc5f250014644aaa
 
 > dfhwze translations
 
