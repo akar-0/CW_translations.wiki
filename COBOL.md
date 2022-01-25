@@ -1,4 +1,3 @@
-* "(Ready for) Prime Time" https://www.codewars.com/kumite/61b9e4226aac5e00334e957a?sel=61b9e4226aac5e00334e957a
 * "Thinkful - List and Loop Drills: Inverse Slicer" https://www.codewars.com/kumite/61bbcbe214d129001be5c79c?sel=61bbcbe214d129001be5c79c 
 * "Challenge Fun #14: Target Game" https://www.codewars.com/kumite/61bcabbbef3977001b906138?sel=61bcabbbef3977001b906138 
 * "Wood cut" https://www.codewars.com/kumite/61bcbd5587aaa7004b2b1c7c?sel=61bcbd5587aaa7004b2b1c7c
@@ -76,7 +75,6 @@
 * "Make a spiral" https://www.codewars.com/kumite/61ee8e37724044000f7662b5?sel=61ee8e37724044000f7662b5
 * "Multiplication table" https://www.codewars.com/kumite/61efe285c2ecc1006546cdf7?sel=61efe285c2ecc1006546cdf7
 * "Your order, please" https://www.codewars.com/kumite/61f02befc2ecc1005346dc42?sel=61f02befc2ecc1005346dc42
-* "Pillars" https://www.codewars.com/kumite/61f049bd4fd886001f3b79bf?sel=61f049bd4fd886001f3b79bf
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
