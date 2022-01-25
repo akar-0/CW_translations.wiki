@@ -75,6 +75,7 @@
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
 * "Make a spiral" https://www.codewars.com/kumite/61ee8e37724044000f7662b5?sel=61ee8e37724044000f7662b5
 * "Multiplication table" https://www.codewars.com/kumite/61efe285c2ecc1006546cdf7?sel=61efe285c2ecc1006546cdf7
+* "Your order, please" https://www.codewars.com/kumite/61f02befc2ecc1005346dc42?sel=61f02befc2ecc1005346dc42
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
