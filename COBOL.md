@@ -71,7 +71,6 @@
 * "All Star Code Challenge #22" https://www.codewars.com/kumite/61eba720bc89ef001424e737?sel=61eba720bc89ef001424e737
 * "A Needle in the Haystack" https://www.codewars.com/kumite/61ebbc23bc89ef005724e96e?sel=61ebbc23bc89ef005724e96e
 * "Who likes it?" https://www.codewars.com/kumite/61ec83b5eab3f5004fc6b166?sel=61ec83b5eab3f5004fc6b166
-* "Mexican Wave" https://www.codewars.com/kumite/61e1fdcb748f97000f701a32?sel=61e1fdcb748f97000f701a32
 * "Draw a line" https://www.codewars.com/kumite/61ed37accc5f2500297f92a7?sel=61ed37accc5f2500297f92a7
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
 * "Make a spiral" https://www.codewars.com/kumite/61ee8e37724044000f7662b5?sel=61ee8e37724044000f7662b5
