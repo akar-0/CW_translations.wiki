@@ -74,6 +74,7 @@
 * "Make a spiral" https://www.codewars.com/kumite/61ee8e37724044000f7662b5?sel=61ee8e37724044000f7662b5
 * "Multiplication table" https://www.codewars.com/kumite/61efe285c2ecc1006546cdf7?sel=61efe285c2ecc1006546cdf7
 * "Your order, please" https://www.codewars.com/kumite/61f02befc2ecc1005346dc42?sel=61f02befc2ecc1005346dc42
+* "Find the unique string" https://www.codewars.com/kumite/61ed1075577f050016b13dc8?sel=61ed1075577f050016b13dc8
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
