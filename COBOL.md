@@ -79,6 +79,7 @@
 * "Don't give me five!" https://www.codewars.com/kumite/61f2d95b928506004adb1222?sel=61f2d95b928506004adb1222
 * "Remove First and Last Character" https://www.codewars.com/kumite/61f2de2b2d521700299a33d5?sel=61f2de2b2d521700299a33d5
 * "Number Pairs" https://www.codewars.com/kumite/61f3ecb17c4cb10065b8dd90?sel=61f3ecb17c4cb10065b8dd90
+* "Sum by factors" translated: https://www.codewars.com/kumite/61f28d4ae3436d000f308fc0?sel=61f28d4ae3436d000f308fc0
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
