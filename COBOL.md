@@ -84,7 +84,7 @@
 * "Heads and Legs" https://www.codewars.com/kumite/61f5221c7c4cb10065b901e2?sel=61f5221c7c4cb10065b901e2
 * "Factorial decomposition" https://www.codewars.com/kumite/61f545f024fe410066d080d1?sel=61f545f024fe410066d080d1
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
-
+* "Scaling Squared Strings" https://www.codewars.com/kumite/61f599687c4cb1000fb91a9f?sel=61f599687c4cb1000fb91a9f
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
 
