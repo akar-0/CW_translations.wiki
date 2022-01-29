@@ -81,7 +81,7 @@
 * "Number Pairs" https://www.codewars.com/kumite/61f3ecb17c4cb10065b8dd90?sel=61f3ecb17c4cb10065b8dd90
 * "Sum by factors" https://www.codewars.com/kumite/61f28d4ae3436d000f308fc0?sel=61f4351424fe41003ed05e8b
 * "Range extraction" https://www.codewars.com/kumite/61f513cee3436d000ecfb078?sel=61f513cee3436d000ecfb078
-
+* "Heads and Legs" https://www.codewars.com/kumite/61f5221c7c4cb10065b901e2?sel=61f5221c7c4cb10065b901e2
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
 
