@@ -83,6 +83,7 @@
 * "Range extraction" https://www.codewars.com/kumite/61f513cee3436d000ecfb078?sel=61f513cee3436d000ecfb078
 * "Heads and Legs" https://www.codewars.com/kumite/61f5221c7c4cb10065b901e2?sel=61f5221c7c4cb10065b901e2
 * "Factorial decomposition" https://www.codewars.com/kumite/61f545f024fe410066d080d1?sel=61f545f024fe410066d080d1
+* "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
