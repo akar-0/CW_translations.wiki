@@ -50,7 +50,6 @@
 * "sPoNgEbOb MeMe" https://www.codewars.com/kumite/61e3443bf41a420058e7a78f?sel=61e3443bf41a420058e7a78f
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
-* "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/61e45454f41a420206febd90?sel=61e45454f41a420206febd90
 * "Sum of integers in string" https://www.codewars.com/kumite/61e6ed70f5a8ed0010f9ce7d?sel=61e6ed70f5a8ed0010f9ce7d
 * "Abbreviate a Two Word Name" https://www.codewars.com/kumite/61e6ffd2f5a8ed0023f9cf9e?sel=61e6ffd2f5a8ed0023f9cf9e
 * "Sorting on planet Twisted-3-7" https://www.codewars.com/kumite/61e708e5c7af9e0014e1bf78?sel=61e708e5c7af9e0014e1bf78
@@ -58,7 +57,6 @@
 * "Srot the inner ctonnet in dsnnieedcg oredr" https://www.codewars.com/kumite/61e7b48841c45e002cb8bfc4?sel=61e7b48841c45e002cb8bfc4
 * "Duplicate Encoder" https://www.codewars.com/kumite/61e7cf69af1452002c101548?sel=61e7cf69af1452002c101548
 * "int32 to IPv4" https://www.codewars.com/kumite/61e92dc607b3ee00380e27e4?sel=61e92dc607b3ee00380e27e4
-* "Reversed sequence " https://www.codewars.com/kumite/61e94f942f15f70047c0118b?sel=61e94f942f15f70047c0118b
 * "SevenAte9" https://www.codewars.com/kumite/61eb74ca0fdbed00202be89b?sel=61eb74ca0fdbed00202be89b
 * "ONE ONe One one" translated: https://www.codewars.com/kumite/61eb81810fdbed003b2be940?sel=61eb81810fdbed003b2be940
 * "Add new item (collections are passed by reference)" https://www.codewars.com/kumite/61eb936e0fdbed00202bea6a?sel=61eb936e0fdbed00202bea6a
@@ -81,7 +79,6 @@
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
 * "Scaling Squared Strings" https://www.codewars.com/kumite/61f599687c4cb1000fb91a9f?sel=61f599687c4cb1000fb91a9f
 * "Total amount of points" https://www.codewars.com/kumite/61f5b33831a450002b02ace5?sel=61f5b33831a450002b02ace5
-* "Playing on a chessboard" https://www.codewars.com/kumite/61f676a073900100456b6acc?sel=61f676a073900100456b6acc
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
