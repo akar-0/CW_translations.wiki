@@ -61,7 +61,6 @@
 * "ONE ONe One one" translated: https://www.codewars.com/kumite/61eb81810fdbed003b2be940?sel=61eb81810fdbed003b2be940
 * "Add new item (collections are passed by reference)" https://www.codewars.com/kumite/61eb936e0fdbed00202bea6a?sel=61eb936e0fdbed00202bea6a
 * "All Star Code Challenge #22" https://www.codewars.com/kumite/61eba720bc89ef001424e737?sel=61eba720bc89ef001424e737
-* "A Needle in the Haystack" https://www.codewars.com/kumite/61ebbc23bc89ef005724e96e?sel=61ebbc23bc89ef005724e96e
 * "Draw a line" https://www.codewars.com/kumite/61ed37accc5f2500297f92a7?sel=61ed37accc5f2500297f92a7
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
 * "Make a spiral" https://www.codewars.com/kumite/61ee8e37724044000f7662b5?sel=61ee8e37724044000f7662b5
