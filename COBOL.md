@@ -47,7 +47,6 @@
 * "sPoNgEbOb MeMe" https://www.codewars.com/kumite/61e3443bf41a420058e7a78f?sel=61e3443bf41a420058e7a78f
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
-* "Sum of integers in string" https://www.codewars.com/kumite/61e6ed70f5a8ed0010f9ce7d?sel=61e6ed70f5a8ed0010f9ce7d
 * "Abbreviate a Two Word Name" https://www.codewars.com/kumite/61e6ffd2f5a8ed0023f9cf9e?sel=61e6ffd2f5a8ed0023f9cf9e
 * "Sorting on planet Twisted-3-7" https://www.codewars.com/kumite/61e708e5c7af9e0014e1bf78?sel=61e708e5c7af9e0014e1bf78
 * "Rot13" https://www.codewars.com/kumite/61e713d6c7af9e0148e1bf69?sel=61e713d6c7af9e0148e1bf69
