@@ -80,6 +80,6 @@
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
 
 > dfhwze translations
-* 
+* "Simpson's Rule - Approximate Integration (6 kyu)" - https://www.codewars.com/kumite/61f6d0e8a0e59f003d878980?sel=61f6d0e8a0e59f003d878980
 
 
