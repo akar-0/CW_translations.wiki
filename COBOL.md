@@ -92,6 +92,6 @@
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
 
 > dfhwze translations
-* "Grazing Donkey (4 kyu)" - https://www.codewars.com/kumite/61efdebdc2ecc1000f46cd43?sel=61efdebdc2ecc1000f46cd43
+* 
 
 
