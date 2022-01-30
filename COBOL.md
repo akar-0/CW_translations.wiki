@@ -1,4 +1,3 @@
-* "Wood cut" https://www.codewars.com/kumite/61bcbd5587aaa7004b2b1c7c?sel=61bcbd5587aaa7004b2b1c7c
 * "Simultaneous Equations - Three Variables" https://www.codewars.com/kumite/61bdd2295616ab00490fda7e?sel=61bdd2295616ab00490fda7e
 * "Simple Fun #127: Prime Operations (Python)" https://www.codewars.com/kumite/61be54ba559a00004fba5eaf?sel=61be54ba559a00004fba5eaf
 * "What's Your Poison?" https://www.codewars.com/kumite/61c1e38dc9f560004fba06f6?sel=61c1e38dc9f560004fba06f6
