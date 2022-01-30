@@ -47,7 +47,6 @@
 * "Change it up" https://www.codewars.com/kumite/61e2d3cded0d77001193a6fa?sel=61e2d3cded0d77001193a6fa
 * "V A P O R C O D E" https://www.codewars.com/kumite/61e2d763f41a420050e799ea?sel=61e2d763f41a420050e799ea
 * "Change two-dimensional array" https://www.codewars.com/kumite/61e2e4f3ed0d77001193aaa7?sel=61e2e4f3ed0d77001193aaa7
-* "Construct a bit vector set" https://www.codewars.com/kumite/61e33ac6f41a42002de7a758?sel=61e33ac6f41a42002de7a758
 * "sPoNgEbOb MeMe" https://www.codewars.com/kumite/61e3443bf41a420058e7a78f?sel=61e3443bf41a420058e7a78f
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
