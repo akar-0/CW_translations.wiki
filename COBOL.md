@@ -73,6 +73,7 @@
 * "Scaling Squared Strings" https://www.codewars.com/kumite/61f599687c4cb1000fb91a9f?sel=61f599687c4cb1000fb91a9f
 * "Total amount of points" https://www.codewars.com/kumite/61f5b33831a450002b02ace5?sel=61f5b33831a450002b02ace5
 * "Coding Meetup #2 - Higher-Order Functions Series - Greet developers" https://www.codewars.com/kumite/61f9281e31469b004ae86ded?sel=61f9281e31469b004ae86ded
+* "Coding Meetup #3 - Higher-Order Functions Series - Is Ruby coming?" https://www.codewars.com/kumite/61f9379373900100516bd018?sel=61f9379373900100516bd018
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
