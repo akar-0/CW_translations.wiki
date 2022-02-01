@@ -71,7 +71,6 @@
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
 * "Scaling Squared Strings" https://www.codewars.com/kumite/61f599687c4cb1000fb91a9f?sel=61f599687c4cb1000fb91a9f
 * "Total amount of points" https://www.codewars.com/kumite/61f5b33831a450002b02ace5?sel=61f5b33831a450002b02ace5
-* "Coding Meetup #3 - Higher-Order Functions Series - Is Ruby coming?" https://www.codewars.com/kumite/61f9379373900100516bd018?sel=61f9379373900100516bd018
 * "Coding Meetup #4 - Higher-Order Functions Series - Find the first Python developer" translated: https://www.codewars.com/kumite/61f9644231469b78cbe80389?sel=61f9644231469b78cbe80389
 
 > forks
