@@ -59,7 +59,6 @@
 * "All Star Code Challenge #22" https://www.codewars.com/kumite/61eba720bc89ef001424e737?sel=61eba720bc89ef001424e737
 * "Draw a line" https://www.codewars.com/kumite/61ed37accc5f2500297f92a7?sel=61ed37accc5f2500297f92a7
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
-* "Multiplication table" https://www.codewars.com/kumite/61efe285c2ecc1006546cdf7?sel=61efe285c2ecc1006546cdf7
 * "Your order, please" https://www.codewars.com/kumite/61f02befc2ecc1005346dc42?sel=61f02befc2ecc1005346dc42
 * "Find the unique string" https://www.codewars.com/kumite/61ed1075577f050016b13dc8?sel=61ed1075577f050016b13dc8
 * "Find the unique number" https://www.codewars.com/kumite/61f258ef928506004a58ce80?sel=61f258ef928506004a58ce80
