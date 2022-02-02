@@ -1,6 +1,5 @@
 * "Minimum Steps (Array Series #6)" https://www.codewars.com/kumite/61c57940ee4be500087774fd?sel=61c57940ee4be500087774fd
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
-* "Multiplicative Persistence... What's special about 277777788888899?" https://www.codewars.com/kumite/61c73bf87a3862000f3adf9d?sel=61c73bf87a3862000f3adf9d
 * "The Barksdale Code" https://www.codewars.com/kumite/61c75d778d2847000e3adad0?sel=61c75d778d2847000e3adad0 
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/61c89ad9e9ed3d004b2bf941?sel=61c89ad9e9ed3d004b2bf941
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
