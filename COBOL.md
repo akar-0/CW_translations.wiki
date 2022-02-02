@@ -71,8 +71,7 @@
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
 * "Scaling Squared Strings" https://www.codewars.com/kumite/61f599687c4cb1000fb91a9f?sel=61f599687c4cb1000fb91a9f
 * "Total amount of points" https://www.codewars.com/kumite/61f5b33831a450002b02ace5?sel=61f5b33831a450002b02ace5
-* "Coding Meetup #5 - Higher-Order Functions Series - Prepare the count of languages" https://www.codewars.com/kumite/61f98237fcff74001c4519ee?sel=61f98237fcff74001c4519ee
-* "Coding Meetup #6 - Higher-Order Functions Series - Can they code in the same language?" https://www.codewars.com/kumite/61f9a6eefcff740014451f0f?sel=61f9a6eefcff740014451f0f
+* "Coding Meetup #8 - Higher-Order Functions Series - Will all continents be represented?" https://www.codewars.com/kumite/61f9d069a0e59f004b9fce12?sel=61f9d069a0e59f004b9fce12
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
