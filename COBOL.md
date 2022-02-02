@@ -1,5 +1,3 @@
-* "Positive to negative binary numbers"  https://www.codewars.com/kumite/61c54540ee4be500126bb41e?sel=61c54540ee4be500126bb41e
-* "The Pony Express" https://www.codewars.com/kumite/61c55ef00fb2fe004f1d7fde?sel=61c55ef00fb2fe004f1d7fde
 * "Minimum Steps (Array Series #6)" https://www.codewars.com/kumite/61c57940ee4be500087774fd?sel=61c57940ee4be500087774fd
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
 * "Multiplicative Persistence... What's special about 277777788888899?" https://www.codewars.com/kumite/61c73bf87a3862000f3adf9d?sel=61c73bf87a3862000f3adf9d
@@ -65,6 +63,7 @@
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
 * "Scaling Squared Strings" https://www.codewars.com/kumite/61f599687c4cb1000fb91a9f?sel=61f599687c4cb1000fb91a9f
 * "Total amount of points" https://www.codewars.com/kumite/61f5b33831a450002b02ace5?sel=61f5b33831a450002b02ace5
+* "Coding Meetup #14 - Higher-Order Functions Series - Order the food" https://www.codewars.com/kumite/61fac49831469b2d24e8748a?sel=61fac49831469b2d24e8748a
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
