@@ -62,7 +62,6 @@
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
 * "Scaling Squared Strings" https://www.codewars.com/kumite/61f599687c4cb1000fb91a9f?sel=61f599687c4cb1000fb91a9f
 * "Total amount of points" https://www.codewars.com/kumite/61f5b33831a450002b02ace5?sel=61f5b33831a450002b02ace5
-* "Coding Meetup #16 - Higher-Order Functions Series - Ask for missing details" https://www.codewars.com/kumite/61fae307a0e59f000ef0976c?sel=61fae307a0e59f000ef0976c
 
 
 > forks
