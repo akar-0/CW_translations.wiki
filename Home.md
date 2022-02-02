@@ -2,4 +2,4 @@
 
 *[[Ejini]]
 
-*[[draft]]
+*[[draft.cbl]]
