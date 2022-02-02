@@ -9,7 +9,6 @@
 * "Multiplicative Persistence... What's special about 277777788888899?" https://www.codewars.com/kumite/61c73bf87a3862000f3adf9d?sel=61c73bf87a3862000f3adf9d
 * "The Barksdale Code" https://www.codewars.com/kumite/61c75d778d2847000e3adad0?sel=61c75d778d2847000e3adad0 
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/61c89ad9e9ed3d004b2bf941?sel=61c89ad9e9ed3d004b2bf941
-* "Coding Meetup #11 - Higher-Order Functions Series - Find the average age" https://www.codewars.com/kumite/61c8c43a0e19070056f2f5f2?sel=61c8c43a0e19070056f2f5f2
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
 * "Digitize" https://www.codewars.com/kumite/61c98082e9ed3d00084e2540?sel=61c98082e9ed3d00084e2540
 * "Sort by binary ones"  https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
