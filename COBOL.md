@@ -64,6 +64,7 @@
 * "Scaling Squared Strings" https://www.codewars.com/kumite/61f599687c4cb1000fb91a9f?sel=61f599687c4cb1000fb91a9f
 * "Total amount of points" https://www.codewars.com/kumite/61f5b33831a450002b02ace5?sel=61f5b33831a450002b02ace5
 * "Coding Meetup #14 - Higher-Order Functions Series - Order the food" https://www.codewars.com/kumite/61fac49831469b2d24e8748a?sel=61fac49831469b2d24e8748a
+* "Coding Meetup #15 - Higher-Order Functions Series - Find the odd names" translated: https://www.codewars.com/kumite/61fad834739001002c6c0e11?sel=61fad834739001002c6c0e11
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
