@@ -1,4 +1,3 @@
-* "What's Your Poison?" https://www.codewars.com/kumite/61c1e38dc9f560004fba06f6?sel=61c1e38dc9f560004fba06f6
 * "Numbers and its Reversal Having Same Prime Factors." https://www.codewars.com/kumite/61c1f6f1f0030b002326b481?sel=61c1f6f1f0030b002326b481
 * "Find the stray number"  https://www.codewars.com/kumite/61c53c9df2a6c2001b4840e4?sel=61c53c9df2a6c2001b4840e4
 * "Positive to negative binary numbers"  https://www.codewars.com/kumite/61c54540ee4be500126bb41e?sel=61c54540ee4be500126bb41e
