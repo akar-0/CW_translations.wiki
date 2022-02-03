@@ -1,7 +1,6 @@
 * "Minimum Steps (Array Series #6)" https://www.codewars.com/kumite/61c57940ee4be500087774fd?sel=61c57940ee4be500087774fd
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
-* "Digitize" https://www.codewars.com/kumite/61c98082e9ed3d00084e2540?sel=61c98082e9ed3d00084e2540
 * "Sort by binary ones"  https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
 * "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (author active)
 * "Character counter" https://www.codewars.com/kumite/61cb80189a5cc9003313f904?sel=61cb80189a5cc9003313f904
@@ -20,7 +19,6 @@
 * "Non-even substrings" https://www.codewars.com/kumite/61dd09643d9294001b007c7a?sel=61dd09643d9294001b007c7a
 * "Find the vowels" https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=61dd14e63d9294002708da2b
 * "Sum of differences between products and LCMs" https://www.codewars.com/kumite/61dd6faca30303000e6fe4d8?sel=61dd6faca30303000e6fe4d8
-* "Wave sorting": https://www.codewars.com/kumite/61deff653b603c004a68b86d?sel=61deff653b603c004a68b86d
 * "Exclamation marks series #4: Remove all exclamation marks from sentence but ensure a exclamation mark at the end of string" https://www.codewars.com/kumite/61e01bca748f970033166a1c?sel=61e01bca748f970033166a1c
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf
 * "String repeat" https://www.codewars.com/kumite/61e10977748f9700333ca896?sel=61e10977748f9700333ca896
