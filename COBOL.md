@@ -60,6 +60,7 @@
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
 * https://www.codewars.com/kumite/61f8100973900100626ba81a?sel=61f9200a31469b0030e86dd2
+* https://www.codewars.com/kumite/61deff653b603c004a68b86d?sel=61fbc32d73900100456c28a5
 
 > dfhwze translations
 * 
