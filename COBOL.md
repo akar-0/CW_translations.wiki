@@ -1,7 +1,5 @@
 * "Minimum Steps (Array Series #6)" https://www.codewars.com/kumite/61c57940ee4be500087774fd?sel=61c57940ee4be500087774fd
 * "Ones' Complement" https://www.codewars.com/kumite/61c5d66c8d284700560ed5ea?sel=61c5d66c8d284700560ed5ea
-* "The Barksdale Code" https://www.codewars.com/kumite/61c75d778d2847000e3adad0?sel=61c75d778d2847000e3adad0 
-* "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/61c89ad9e9ed3d004b2bf941?sel=61c89ad9e9ed3d004b2bf941
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
 * "Digitize" https://www.codewars.com/kumite/61c98082e9ed3d00084e2540?sel=61c98082e9ed3d00084e2540
 * "Sort by binary ones"  https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
@@ -61,7 +59,6 @@
 * "Factorial decomposition" https://www.codewars.com/kumite/61f545f024fe410066d080d1?sel=61f545f024fe410066d080d1
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
 * "Total amount of points" https://www.codewars.com/kumite/61f5b33831a450002b02ace5?sel=61f5b33831a450002b02ace5
-* "Coding Meetup #10 - Higher-Order Functions Series - Create usernames" https://www.codewars.com/kumite/61fb93a431469b78ede85457?sel=61fb93a431469b78ede85457
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
