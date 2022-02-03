@@ -44,7 +44,6 @@
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
 * "Your order, please" https://www.codewars.com/kumite/61f02befc2ecc1005346dc42?sel=61f02befc2ecc1005346dc42
 * "Find the unique string" https://www.codewars.com/kumite/61ed1075577f050016b13dc8?sel=61ed1075577f050016b13dc8
-* "Find the unique number" https://www.codewars.com/kumite/61f258ef928506004a58ce80?sel=61f258ef928506004a58ce80
 * "Don't give me five!" https://www.codewars.com/kumite/61f2d95b928506004adb1222?sel=61f2d95b928506004adb1222
 * "Remove First and Last Character" https://www.codewars.com/kumite/61f2de2b2d521700299a33d5?sel=61f2de2b2d521700299a33d5
 * "Number Pairs" https://www.codewars.com/kumite/61f3ecb17c4cb10065b8dd90?sel=61f3ecb17c4cb10065b8dd90
