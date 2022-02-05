@@ -54,7 +54,6 @@
 * "Consecutive strings" https://www.codewars.com/kumite/61fb9e0373900100166c1bfd?sel=61fb9e0373900100166c1bfd
 * "The Supermarket Queue" https://www.codewars.com/kumite/61fc0dc831469b78cbe86912?sel=61fc0dc831469b78cbe86912
 * "Data Reverse" https://www.codewars.com/kumite/61fc43a931469b78cbe8719b?sel=61fc43a931469b78cbe8719b
-* Matrix determinant: https://www.codewars.com/kumite/61fec9c35c37870065e891a9?sel=61fec9c35c37870065e891a9
 * "Human readable duration format" https://www.codewars.com/kumite/61feea98d8fa98021d38c38d?sel=61feea98d8fa98021d38c38d
 
 > forks
