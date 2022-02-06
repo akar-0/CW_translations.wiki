@@ -46,7 +46,6 @@
 * "Don't give me five!" https://www.codewars.com/kumite/61f2d95b928506004adb1222?sel=61f2d95b928506004adb1222
 * "Remove First and Last Character" https://www.codewars.com/kumite/61f2de2b2d521700299a33d5?sel=61f2de2b2d521700299a33d5
 * "Number Pairs" https://www.codewars.com/kumite/61f3ecb17c4cb10065b8dd90?sel=61f3ecb17c4cb10065b8dd90
-* "Range extraction" https://www.codewars.com/kumite/61f513cee3436d000ecfb078?sel=61f513cee3436d000ecfb078
 * "Heads and Legs" https://www.codewars.com/kumite/61f5221c7c4cb10065b901e2?sel=61f5221c7c4cb10065b901e2
 * "Factorial decomposition" https://www.codewars.com/kumite/61f545f024fe410066d080d1?sel=61f545f024fe410066d080d1
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
