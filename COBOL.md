@@ -57,10 +57,8 @@
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62000f63f3f8960016d357fb?sel=62000f63f3f8960016d357fb 
 
 > forks
-* https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
 * https://www.codewars.com/kumite/61deff653b603c004a68b86d?sel=61fbc32d73900100456c28a5
-* https://www.codewars.com/kumite/61d16a46f775cc005b0e2eba?sel=61d16a46f775cc005b0e2eba
 
 > dfhwze translations
 * 
