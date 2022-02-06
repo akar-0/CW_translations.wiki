@@ -54,8 +54,7 @@
 * "Consecutive strings" https://www.codewars.com/kumite/61fb9e0373900100166c1bfd?sel=61fb9e0373900100166c1bfd
 * "The Supermarket Queue" https://www.codewars.com/kumite/61fc0dc831469b78cbe86912?sel=61fc0dc831469b78cbe86912
 * "Data Reverse" https://www.codewars.com/kumite/61fc43a931469b78cbe8719b?sel=61fc43a931469b78cbe8719b
-* "A Simplistic TCP Finite State Machine (FSM)" https://www.codewars.com/kumite/61ffa0f3ea68130bbf2ca7cc?sel=61ffa0f3ea68130bbf2ca7cc
-* "Roman Numerals Helper" https://www.codewars.com/kumite/61ffccfb778de201cd7114af?sel=61ffccfb778de201cd7114af
+* "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62000f63f3f8960016d357fb?sel=62000f63f3f8960016d357fb 
 
 > forks
 * https://www.codewars.com/kumite/61e555a3ed0d779b5d93970b?sel=61e710dbf5a8ed0010f9d42e
