@@ -49,7 +49,6 @@
 * "Heads and Legs" https://www.codewars.com/kumite/61f5221c7c4cb10065b901e2?sel=61f5221c7c4cb10065b901e2
 * "Factorial decomposition" https://www.codewars.com/kumite/61f545f024fe410066d080d1?sel=61f545f024fe410066d080d1
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
-* "Total amount of points" https://www.codewars.com/kumite/61f5b33831a450002b02ace5?sel=61f5b33831a450002b02ace5
 * "Consecutive strings" https://www.codewars.com/kumite/61fb9e0373900100166c1bfd?sel=61fb9e0373900100166c1bfd
 * "The Supermarket Queue" https://www.codewars.com/kumite/61fc0dc831469b78cbe86912?sel=61fc0dc831469b78cbe86912
 * "Data Reverse" https://www.codewars.com/kumite/61fc43a931469b78cbe8719b?sel=61fc43a931469b78cbe8719b
