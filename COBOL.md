@@ -53,6 +53,7 @@
 * "Data Reverse" https://www.codewars.com/kumite/61fc43a931469b78cbe8719b?sel=61fc43a931469b78cbe8719b
 * "Look and say numbers" https://www.codewars.com/kumite/6200b5f4778de2005b3eeeb9?sel=6200b5f4778de2005b3eeeb9
 * "Exclamation marks series #1: Remove an exclamation mark from the end of string" https://www.codewars.com/kumite/6200c4e2778de200453ef04b?sel=6200c4e2778de200453ef04b
+* "Bird Mountain" translated: https://www.codewars.com/kumite/620107cd778de200143efcdc?sel=620107cd778de200143efcdc
 
 > forks
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
