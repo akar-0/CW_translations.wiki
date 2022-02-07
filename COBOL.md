@@ -51,7 +51,6 @@
 * "Consecutive strings" https://www.codewars.com/kumite/61fb9e0373900100166c1bfd?sel=61fb9e0373900100166c1bfd
 * "The Supermarket Queue" https://www.codewars.com/kumite/61fc0dc831469b78cbe86912?sel=61fc0dc831469b78cbe86912
 * "Data Reverse" https://www.codewars.com/kumite/61fc43a931469b78cbe8719b?sel=61fc43a931469b78cbe8719b
-* "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62000f63f3f8960016d357fb?sel=62000f63f3f8960016d357fb 
 * "Look and say numbers" https://www.codewars.com/kumite/6200b5f4778de2005b3eeeb9?sel=6200b5f4778de2005b3eeeb9
 * "Exclamation marks series #1: Remove an exclamation mark from the end of string" https://www.codewars.com/kumite/6200c4e2778de200453ef04b?sel=6200c4e2778de200453ef04b
 
