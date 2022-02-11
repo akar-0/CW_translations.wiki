@@ -61,5 +61,6 @@
 
 > dfhwze translations
 * "Simple Fun #247: To And From (6 kyu)" https://www.codewars.com/kumite/62058ce50619d30016bc5512?sel=62058ce50619d30016bc5512
+* "Simple Fun #354: Lonely Frog III (6 kyu)" https://www.codewars.com/kumite/62067e160619d30030bc722f?sel=62067e160619d30030bc722f
 
 
