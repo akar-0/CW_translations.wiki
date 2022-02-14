@@ -56,6 +56,7 @@
 * "Assembler interpreter (part II)" https://www.codewars.com/kumite/62037b345e46a20040e22099?sel=62037b345e46a20040e22099
 * "Evaluate mathematical expression" translated: https://www.codewars.com/kumite/6207c908ccddd70017034fab?sel=6207c908ccddd70017034fab 
 * "Powers of 2" https://www.codewars.com/kumite/6209d21cd746e5004b368446?sel=6209d21cd746e5004b368446
+* "Reverse polish notation calculator" https://www.codewars.com/kata/52f78966747862fc9a0009ae/discuss/python
 
 > forks
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
