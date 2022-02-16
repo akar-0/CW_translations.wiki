@@ -58,8 +58,8 @@
 * "Reverse polish notation calculator" https://www.codewars.com/kata/52f78966747862fc9a0009ae/discuss/python
 * "Remove the minimum" https://www.codewars.com/kumite/6209e85c57240a0057310d65?sel=6209e85c57240a0057310d65
 * "Simple Fun #395: Fibonacci digit sequence" https://www.codewars.com/kata/5bc555bb62a4cec849000047/discuss/python
-* "Cockroach Bug Scatter" https://www.codewars.com/kumite/620be2708e7578003e282493?sel=620be2708e7578003e282493
 * "Clock in Mirror" https://www.codewars.com/kumite/620d696bd2b930003d140c38?sel=620d696bd2b930003d140c38
+* "Largest 5 digit number in a series" https://www.codewars.com/kumite/620d7247d2b9300023140e5d?sel=620d7247d2b9300023140e5d
 
 > forks
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
