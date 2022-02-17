@@ -5,7 +5,7 @@
 * "Aerial Firefighting"  https://www.codewars.com/kumite/61cc5a37a2d862001b9e58d1?sel=61cc5a37a2d862001b9e58d1
 * "L2: Triple X" https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
 * "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
-* "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4 (deduplication process https://github.com/codewars/content-issues/issues/80)
+* "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4
 * "Reversed Words" https://www.codewars.com/kumite/61ce04ea7abfec000729183a?sel=61ce04ea7abfec000729183a
 * "Identical Elements" https://www.codewars.com/kumite/61d516a4bf1520003fa0d9a1?sel=61d516a4bf1520003fa0d9a1
 * "Isograms"  https://www.codewars.com/kumite/61d52fead81468004bdd50f3?sel=61d52fead81468004bdd50f3
@@ -60,7 +60,6 @@
 * "Clock in Mirror" https://www.codewars.com/kumite/620d696bd2b930003d140c38?sel=620d696bd2b930003d140c38
 * "Largest 5 digit number in a series" https://www.codewars.com/kumite/620d7247d2b9300023140e5d?sel=620d7247d2b9300023140e5d
 * "Take a Ten Minute Walk" https://www.codewars.com/kumite/620d92f7945107003eda6a00?sel=620d92f7945107003eda6a00
-* "Brainfuck generator" : https://www.codewars.com/kumite/620d46003d0432000f98e2c0?sel=620d46003d0432000f98e2c0
 
 > forks
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
