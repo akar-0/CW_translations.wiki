@@ -60,6 +60,7 @@
 * "Clock in Mirror" https://www.codewars.com/kumite/620d696bd2b930003d140c38?sel=620d696bd2b930003d140c38
 * "Largest 5 digit number in a series" https://www.codewars.com/kumite/620d7247d2b9300023140e5d?sel=620d7247d2b9300023140e5d
 * "Take a Ten Minute Walk" https://www.codewars.com/kumite/620d92f7945107003eda6a00?sel=620d92f7945107003eda6a00
+* "Brainfuck generator" : https://www.codewars.com/kumite/620d46003d0432000f98e2c0?sel=620d46003d0432000f98e2c0
 
 > forks
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
