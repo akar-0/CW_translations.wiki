@@ -1,4 +1,3 @@
-* "Minimum Steps (Array Series #6)" https://www.codewars.com/kumite/61c57940ee4be500087774fd?sel=61c57940ee4be500087774fd
 * "Letterbox Paint-Squad" https://www.codewars.com/kumite/61c8d4eee9ed3d004b37709a?sel=61c8d4eee9ed3d004b37709a
 * "Sort by binary ones"  https://www.codewars.com/kumite/61c9aa9ee9ed3d000f5dc5d7?sel=61c9aa9ee9ed3d000f5dc5d7
 * "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (author active)
