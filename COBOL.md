@@ -59,6 +59,7 @@
 * "Take a Ten Minute Walk" https://www.codewars.com/kumite/620d92f7945107003eda6a00?sel=620d92f7945107003eda6a00
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/620ea69058fc26000eed827c?sel=620ea69058fc26000eed827c
 * "Derivatives of type x^n" https://www.codewars.com/kumite/620e16205af574006405cd52?sel=620e16205af574006405cd52
+* "Permutations" https://www.codewars.com/kumite/620fdae54023eb0046a84337?sel=620fdae54023eb0046a84337
 
 > forks
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
