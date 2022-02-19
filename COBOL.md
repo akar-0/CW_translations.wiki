@@ -63,6 +63,7 @@
 * "Multiplying numbers as strings" https://www.codewars.com/kumite/62102a2bdda8a70023646eac?sel=62102a2bdda8a70023646eac
 * "Split Strings" https://www.codewars.com/kumite/6210b4c6abf04700583a2e1d?sel=6210b4c6abf04700583a2e1d
 * "Divide integers as strings" https://www.codewars.com/kumite/6210c2b0abf04700653a30f4?sel=6210c2b0abf04700653a30f4
+* "Diophantine Equation" https://www.codewars.com/kumite/62113d5fabf04700243a44af?sel=62113d5fabf04700243a44af
 
 > forks
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
