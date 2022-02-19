@@ -63,7 +63,6 @@
 * "Multiplying numbers as strings" https://www.codewars.com/kumite/62102a2bdda8a70023646eac?sel=62102a2bdda8a70023646eac
 * "Split Strings" https://www.codewars.com/kumite/6210b4c6abf04700583a2e1d?sel=6210b4c6abf04700583a2e1d
 * "Divide integers as strings" https://www.codewars.com/kumite/6210c2b0abf04700653a30f4?sel=6210c2b0abf04700653a30f4
-* "Descending Order" https://www.codewars.com/kumite/6210f036abf047004b3a38b0?sel=6210f036abf047004b3a38b0
 
 > forks
 * https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
