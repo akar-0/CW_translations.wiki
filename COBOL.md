@@ -58,8 +58,7 @@
 * "Simple string matching" https://www.codewars.com/kumite/62122ca71db303004b7b804b?sel=62122ca71db303004b7b804b
 
 > forks
-* https://www.codewars.com/kumite/61e6a99ec7af9e0050e1abf9?sel=61f6583473900100456b65a6 
-* https://www.codewars.com/kumite/61deff653b603c004a68b86d?sel=61fbc32d73900100456c28a5
+*
 
 > dfhwze translations
 * "Simple Fun #247: To And From (6 kyu)" https://www.codewars.com/kumite/62058ce50619d30016bc5512?sel=62058ce50619d30016bc5512
