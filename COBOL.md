@@ -1,4 +1,3 @@
-* "Reversed Words" https://www.codewars.com/kumite/61ce04ea7abfec000729183a?sel=61ce04ea7abfec000729183a
 * "Identical Elements" https://www.codewars.com/kumite/61d516a4bf1520003fa0d9a1?sel=61d516a4bf1520003fa0d9a1
 * "Isograms"  https://www.codewars.com/kumite/61d52fead81468004bdd50f3?sel=61d52fead81468004bdd50f3
 * "My smallest code interpreter (aka Brainf**k)" https://www.codewars.com/kumite/61cf9121d9596f003ebdf0f4?sel=61cf9121d9596f003ebdf0f4
