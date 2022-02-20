@@ -1,5 +1,4 @@
-* "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (author active)
-* "Aerial Firefighting"  https://www.codewars.com/kumite/61cc5a37a2d862001b9e58d1?sel=61cc5a37a2d862001b9e58d1
+* "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (author active -> merge conflict)
 * "L2: Triple X" https://www.codewars.com/kumite/61cc673f9a5cc900493b515f?sel=61cc673f9a5cc900493b515f
 * "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
 * "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4
