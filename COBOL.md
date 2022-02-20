@@ -1,4 +1,3 @@
-* "Identical Elements" https://www.codewars.com/kumite/61d516a4bf1520003fa0d9a1?sel=61d516a4bf1520003fa0d9a1
 * "Isograms"  https://www.codewars.com/kumite/61d52fead81468004bdd50f3?sel=61d52fead81468004bdd50f3
 * "My smallest code interpreter (aka Brainf**k)" https://www.codewars.com/kumite/61cf9121d9596f003ebdf0f4?sel=61cf9121d9596f003ebdf0f4
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/61d9cc0060d73c001b348e5a?sel=61d9cc0060d73c001b348e5a
