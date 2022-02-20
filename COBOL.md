@@ -1,5 +1,4 @@
 * "Valid Spacing" https://www.codewars.com/kumite/61cac4035a1dc0000f3d19f6?sel=61cac4035a1dc0000f3d19f6 (merge conflict)
-* "Frequency sequence"  https://www.codewars.com/kumite/61cc879d37179800370af0e0?sel=61cc879d37179800370af0e0
 * "Reverse words" https://www.codewars.com/kumite/61ce23292ca4fb0050651ea4?sel=61ce23292ca4fb0050651ea4
 * "Reversed Words" https://www.codewars.com/kumite/61ce04ea7abfec000729183a?sel=61ce04ea7abfec000729183a
 * "Identical Elements" https://www.codewars.com/kumite/61d516a4bf1520003fa0d9a1?sel=61d516a4bf1520003fa0d9a1
