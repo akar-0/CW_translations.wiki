@@ -56,6 +56,7 @@
 * "Substring fun" https://www.codewars.com/kumite/62127a6f1d5475003d61f376?sel=62127a6f1d5475003d61f376
 * "It is written in the stars" https://www.codewars.com/kumite/62128c681db30300297b8a57?sel=62128c681db30300297b8a57
 * "Target Date" https://www.codewars.com/kata/569218bc919ccba77000000b/discuss#6212a1daabf047003e3a6f2b
+* "Rotate a square matrix in place" https://www.codewars.com/kumite/6213f10cf1b8d700162d99f1?sel=6213f10cf1b8d700162d99f1
 
 > forks
 *
