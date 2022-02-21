@@ -1,4 +1,3 @@
-* "Char Code Calculation" https://www.codewars.com/kumite/61dc23ea28939f000e6a31b1?sel=61dc23ea28939f000e6a31b1
 * "Longest vowel chain" https://www.codewars.com/kumite/61dc64db671533001aacc939?sel=61dc64db671533001aacc939
 * "Simple Fun #176: Reverse Letter" https://www.codewars.com/kumite/61dcfceba30303000761d5af?sel=61dcfceba30303000761d5af
 * "Non-even substrings" https://www.codewars.com/kumite/61dd09643d9294001b007c7a?sel=61dd09643d9294001b007c7a
