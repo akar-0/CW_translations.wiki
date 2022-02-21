@@ -1,4 +1,3 @@
-* "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/61d9cc0060d73c001b348e5a?sel=61d9cc0060d73c001b348e5a
 * "Char Code Calculation" https://www.codewars.com/kumite/61dc23ea28939f000e6a31b1?sel=61dc23ea28939f000e6a31b1
 * "Longest vowel chain" https://www.codewars.com/kumite/61dc64db671533001aacc939?sel=61dc64db671533001aacc939
 * "Simple Fun #176: Reverse Letter" https://www.codewars.com/kumite/61dcfceba30303000761d5af?sel=61dcfceba30303000761d5af
