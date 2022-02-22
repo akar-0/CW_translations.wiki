@@ -59,6 +59,7 @@
 * "Common Denominators" https://www.codewars.com/kumite/61bb6258ea90fe002caf17a9?sel=61bb6258ea90fe002caf17a9
 * "Nth Root of a Number" https://www.codewars.com/kumite/61a5f1e21b3bc9001a247509?sel=61a5f1e21b3bc9001a247509
 * "Assemble string" https://www.codewars.com/kumite/62142e76abf04700583aad0b?sel=62142e76abf04700583aad0b
+* "Sequence classifier" https://www.codewars.com/kumite/61b53876aefb7b000e7fcb09?sel=61b53876aefb7b000e7fcb09
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
