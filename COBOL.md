@@ -57,6 +57,7 @@
 * "It is written in the stars" https://www.codewars.com/kumite/62128c681db30300297b8a57?sel=62128c681db30300297b8a57
 * "Target Date" https://www.codewars.com/kata/569218bc919ccba77000000b/discuss#6212a1daabf047003e3a6f2b
 * "Common Denominators" https://www.codewars.com/kumite/61bb6258ea90fe002caf17a9?sel=61bb6258ea90fe002caf17a9
+* "Nth Root of a Number" https://www.codewars.com/kumite/61a5f1e21b3bc9001a247509?sel=61a5f1e21b3bc9001a247509
 
 > forks
 *
