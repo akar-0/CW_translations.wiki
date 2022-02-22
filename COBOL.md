@@ -62,6 +62,7 @@
 * "Sequence classifier" https://www.codewars.com/kumite/61b53876aefb7b000e7fcb09?sel=61b53876aefb7b000e7fcb09
 * "Calculate Variance" https://www.codewars.com/kumite/62144c76e0bb220017c9e1c7?sel=62144c76e0bb220017c9e1c7
 * "Nth power rules them all!" https://www.codewars.com/kumite/62145f5ee0bb220022c9e22d?sel=62145f5ee0bb220022c9e22d
+* "How many are smaller than me?" https://www.codewars.com/kumite/621469eeabf04700653aac35?sel=621469eeabf04700653aac35
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
