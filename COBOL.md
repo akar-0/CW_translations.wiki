@@ -57,7 +57,6 @@
 * "Target Date" https://www.codewars.com/kata/569218bc919ccba77000000b/discuss#6212a1daabf047003e3a6f2b
 * "Common Denominators" https://www.codewars.com/kumite/61bb6258ea90fe002caf17a9?sel=61bb6258ea90fe002caf17a9
 * "Nth Root of a Number" https://www.codewars.com/kumite/61a5f1e21b3bc9001a247509?sel=61a5f1e21b3bc9001a247509
-* "Assemble string" https://www.codewars.com/kumite/62142e76abf04700583aad0b?sel=62142e76abf04700583aad0b
 * "Sequence classifier" https://www.codewars.com/kumite/61b53876aefb7b000e7fcb09?sel=61b53876aefb7b000e7fcb09
 * "Calculate Variance" https://www.codewars.com/kumite/62144c76e0bb220017c9e1c7?sel=62144c76e0bb220017c9e1c7
 * "Nth power rules them all!" https://www.codewars.com/kumite/62145f5ee0bb220022c9e22d?sel=62145f5ee0bb220022c9e22d
