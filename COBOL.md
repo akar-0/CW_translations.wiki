@@ -49,7 +49,6 @@
 * "Derivatives of type x^n" https://www.codewars.com/kumite/620e16205af574006405cd52?sel=620e16205af574006405cd52
 * "Permutations" https://www.codewars.com/kumite/620fdae54023eb0046a84337?sel=620fdae54023eb0046a84337
 * "Multiplying numbers as strings" https://www.codewars.com/kumite/62102a2bdda8a70023646eac?sel=62102a2bdda8a70023646eac
-* "Split Strings" https://www.codewars.com/kumite/6210b4c6abf04700583a2e1d?sel=6210b4c6abf04700583a2e1d
 * "Divide integers as strings" https://www.codewars.com/kumite/6210c2b0abf04700653a30f4?sel=6210c2b0abf04700653a30f4
 * "Simple string matching" https://www.codewars.com/kumite/62122ca71db303004b7b804b?sel=62122ca71db303004b7b804b
 * "Substring fun" https://www.codewars.com/kumite/62127a6f1d5475003d61f376?sel=62127a6f1d5475003d61f376
