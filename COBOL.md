@@ -60,7 +60,7 @@
 * "Nth Root of a Number" https://www.codewars.com/kumite/61a5f1e21b3bc9001a247509?sel=61a5f1e21b3bc9001a247509
 
 > forks
-*
+* https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
 
 > dfhwze translations
 * "Simple Fun #247: To And From (6 kyu)" https://www.codewars.com/kumite/62058ce50619d30016bc5512?sel=62058ce50619d30016bc5512
