@@ -68,6 +68,7 @@
 * "Computer problem series #1: Fill the Hard Disk Drive" https://www.codewars.com/kumite/621645de5985a6000ec34630?sel=621645de5985a6000ec34630
 * "Highest and Lowest" https://www.codewars.com/kumite/62164c6fbd1aca00276cc47d?sel=62164c6fbd1aca00276cc47d
 * "Calculate String Rotation" https://www.codewars.com/kumite/62165863914143001f16d842?sel=62165863914143001f16d842
+* "Repeated Substring" https://www.codewars.com/kumite/621671d9bd1aca00596cca8c?sel=621671d9bd1aca00596cca8c
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
