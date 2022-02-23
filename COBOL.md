@@ -54,14 +54,12 @@
 * "Substring fun" https://www.codewars.com/kumite/62127a6f1d5475003d61f376?sel=62127a6f1d5475003d61f376
 * "It is written in the stars" https://www.codewars.com/kumite/62128c681db30300297b8a57?sel=62128c681db30300297b8a57
 * "Target Date" https://www.codewars.com/kata/569218bc919ccba77000000b/discuss#6212a1daabf047003e3a6f2b
-* "Common Denominators" https://www.codewars.com/kumite/61bb6258ea90fe002caf17a9?sel=61bb6258ea90fe002caf17a9
 * "Nth Root of a Number" https://www.codewars.com/kumite/61a5f1e21b3bc9001a247509?sel=61a5f1e21b3bc9001a247509
 * "Sequence classifier" https://www.codewars.com/kumite/61b53876aefb7b000e7fcb09?sel=61b53876aefb7b000e7fcb09
 * "Calculate Variance" https://www.codewars.com/kumite/62154c83fd8a33000f8a553d?sel=621617aabd1aca00166cba93
 * "Nth power rules them all!" https://www.codewars.com/kumite/62145f5ee0bb220022c9e22d?sel=62145f5ee0bb220022c9e22d
 * "How many are smaller than me?" https://www.codewars.com/kumite/621469eeabf04700653aac35?sel=621469eeabf04700653aac35
 * "By 3, or not by 3? That is the question . . ." https://www.codewars.com/kumite/62147b121db303004b7bd4b0?sel=62147b121db303004b7bd4b0
-* "Printer Errors" https://www.codewars.com/kumite/62154538fd8a3300658a54d5?sel=62154538fd8a3300658a54d5
 * "Nice Array" https://www.codewars.com/kumite/621556041db30300647bf7da?sel=621556041db30300647bf7da
 * "Guess the Sequence" https://www.codewars.com/kumite/6215925be0bb220058ca18b4?sel=6215925be0bb220058ca18b4
 * "Filter unused digits" https://www.codewars.com/kumite/621599cee0bb220058ca1946?sel=621599cee0bb220058ca1946
