@@ -64,6 +64,7 @@
 * "Guess the Sequence" https://www.codewars.com/kumite/6215925be0bb220058ca18b4?sel=6215925be0bb220058ca18b4
 * "Filter unused digits" https://www.codewars.com/kumite/621599cee0bb220058ca1946?sel=621599cee0bb220058ca1946
 * "Multiplying numbers as strings: Part II" https://www.codewars.com/kumite/62111c7de0bb22003ec97df2?sel=62111c7de0bb22003ec97df2
+* "binary pyramid 101" https://www.codewars.com/kumite/62163d11dcbccd00486f537c?sel=62163d11dcbccd00486f537c
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
