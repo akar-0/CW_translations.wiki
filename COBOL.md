@@ -63,6 +63,7 @@
 * "Nice Array" https://www.codewars.com/kumite/621556041db30300647bf7da?sel=621556041db30300647bf7da
 * "Guess the Sequence" https://www.codewars.com/kumite/6215925be0bb220058ca18b4?sel=6215925be0bb220058ca18b4
 * "Filter unused digits" https://www.codewars.com/kumite/621599cee0bb220058ca1946?sel=621599cee0bb220058ca1946
+* "Multiplying numbers as strings: Part II" https://www.codewars.com/kumite/62111c7de0bb22003ec97df2?sel=62111c7de0bb22003ec97df2
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
