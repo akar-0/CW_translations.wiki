@@ -71,6 +71,7 @@
 * "Repeated Substring" https://www.codewars.com/kumite/621671d9bd1aca00596cca8c?sel=621671d9bd1aca00596cca8c
 * "Weight for weight" https://www.codewars.com/kumite/621682f8914143000f16dd66?sel=621682f8914143000f16dd66
 * "Playing with digits" https://www.codewars.com/kumite/62168eacbd1aca00496cced9?sel=62168eacbd1aca00496cced9
+* "Sort Santa's Reindeer" https://www.codewars.com/kumite/62169ed95985a60057c35417?sel=62169ed95985a60057c35417
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
