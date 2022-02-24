@@ -81,6 +81,7 @@
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
+*  https://www.codewars.com/kumite/62176d1b67623b000fbe00ce?sel=6217c9f76a41e80017a44adf
 
 > dfhwze translations
 * "Simple Fun #247: To And From (6 kyu)" https://www.codewars.com/kumite/62058ce50619d30016bc5512?sel=62058ce50619d30016bc5512
