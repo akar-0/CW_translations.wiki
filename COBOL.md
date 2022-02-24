@@ -76,6 +76,7 @@
 * "Tank truck" https://www.codewars.com/kumite/62178304dcbccd00586f8620?sel=62178304dcbccd00586f8620 (rounding issue)
 * "Disguised sequence (II)" https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/discuss/python
 * "Rule 30" https://www.codewars.com/kumite/62179c1f67623b001fbe085e?sel=62179c1f67623b001fbe085e
+* "Filter Long Words" https://www.codewars.com/kumite/6217b0855985a60016c37657?sel=6217b0855985a60016c37657
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
