@@ -72,6 +72,7 @@
 * "Playing with digits" https://www.codewars.com/kumite/62168eacbd1aca00496cced9?sel=62168eacbd1aca00496cced9
 * "Sort Santa's Reindeer" https://www.codewars.com/kumite/62169ed95985a60057c35417?sel=62169ed95985a60057c35417
 * "simple equation reversal" https://www.codewars.com/kumite/6216d80d5985a60057c35bd7?sel=6216d80d5985a60057c35bd7
+* "Are the numbers in order?" https://www.codewars.com/kumite/621765d69b566e000e3ef4fb?sel=621765d69b566e000e3ef4fb
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
