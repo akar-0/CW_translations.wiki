@@ -79,6 +79,7 @@
 * "Sort two arrays" https://www.codewars.com/kumite/6217bcb367623b0015be0d15?sel=6217bcb367623b0015be0d15
 * "Moduli number system" https://www.codewars.com/kumite/6217d4e46a41e80017a44c56?sel=6217d4e46a41e80017a44c56
 * "Strings mix" https://www.codewars.com/kumite/6217db895985a6003dc38038?sel=6217db895985a6003dc38038
+* "Exes and Ohs" https://www.codewars.com/kumite/6217fa815985a6000ec38388?sel=6217fa815985a6000ec38388
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
