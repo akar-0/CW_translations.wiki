@@ -74,6 +74,7 @@
 * "simple equation reversal" https://www.codewars.com/kumite/6216d80d5985a60057c35bd7?sel=6216d80d5985a60057c35bd7
 * "Are the numbers in order?" https://www.codewars.com/kumite/621765d69b566e000e3ef4fb?sel=621765d69b566e000e3ef4fb
 * "Rectangle into squares" https://www.codewars.com/kumite/6217773967623b004abe0221?sel=6217773967623b004abe0221
+* "Tank truck" https://www.codewars.com/kumite/62178304dcbccd00586f8620?sel=62178304dcbccd00586f8620 (rounding issue)
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
