@@ -55,7 +55,6 @@
 * "It is written in the stars" https://www.codewars.com/kumite/62128c681db30300297b8a57?sel=62128c681db30300297b8a57
 * "Target Date" https://www.codewars.com/kata/569218bc919ccba77000000b/discuss#6212a1daabf047003e3a6f2b
 * "Nth Root of a Number" https://www.codewars.com/kumite/61a5f1e21b3bc9001a247509?sel=61a5f1e21b3bc9001a247509
-* "Sequence classifier" https://www.codewars.com/kumite/61b53876aefb7b000e7fcb09?sel=61b53876aefb7b000e7fcb09
 * "Calculate Variance" https://www.codewars.com/kumite/62154c83fd8a33000f8a553d?sel=621617aabd1aca00166cba93
 * "Nth power rules them all!" https://www.codewars.com/kumite/62145f5ee0bb220022c9e22d?sel=62145f5ee0bb220022c9e22d
 * "How many are smaller than me?" https://www.codewars.com/kumite/621469eeabf04700653aac35?sel=621469eeabf04700653aac35
