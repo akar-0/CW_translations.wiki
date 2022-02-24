@@ -69,7 +69,6 @@
 * "Highest and Lowest" https://www.codewars.com/kumite/62164c6fbd1aca00276cc47d?sel=62164c6fbd1aca00276cc47d
 * "Calculate String Rotation" https://www.codewars.com/kumite/62165863914143001f16d842?sel=62165863914143001f16d842
 * "Repeated Substring" https://www.codewars.com/kumite/621671d9bd1aca00596cca8c?sel=621671d9bd1aca00596cca8c
-* "Weight for weight" https://www.codewars.com/kumite/621682f8914143000f16dd66?sel=621682f8914143000f16dd66
 * "Playing with digits" https://www.codewars.com/kumite/62168eacbd1aca00496cced9?sel=62168eacbd1aca00496cced9
 * "Sort Santa's Reindeer" https://www.codewars.com/kumite/62169ed95985a60057c35417?sel=62169ed95985a60057c35417
 * "simple equation reversal" https://www.codewars.com/kumite/6216d80d5985a60057c35bd7?sel=6216d80d5985a60057c35bd7
