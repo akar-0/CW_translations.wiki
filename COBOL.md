@@ -79,6 +79,7 @@
 * "Exes and Ohs" https://www.codewars.com/kumite/6217fa815985a6000ec38388?sel=6217fa815985a6000ec38388
 * "Pyramid Slide Down" https://www.codewars.com/kumite/6218096adcbccd000f6f9a70?sel=6218096adcbccd000f6f9a70
 * "A Man and his Umbrellas" https://www.codewars.com/kumite/6218f51967623b0052be31b1?sel=6218f51967623b0052be31b1
+* "Valid Chess Moves" https://www.codewars.com/kumite/62195e3667623b001fbe443e?sel=62195e3667623b001fbe443e
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
