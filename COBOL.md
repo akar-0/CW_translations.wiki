@@ -84,7 +84,7 @@
 * "Last digit of a large number" https://www.codewars.com/kumite/621a03b98a729a00172fb078?sel=621a03b98a729a00172fb078
 * "A Simple Music Encoder" https://www.codewars.com/kumite/621a1a836a8e62002ff90ad4?sel=621a1a836a8e62002ff90ad4
 * "Kooka-Counter" https://www.codewars.com/kumite/621a3308ed3743000edf077d?sel=621a3308ed3743000edf077d
-
+* "Thinking & Testing : How many "word"?" https://www.codewars.com/kumite/621a3c5e6a8e620017f90fef?sel=621a3c5e6a8e620017f90fef
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
 
