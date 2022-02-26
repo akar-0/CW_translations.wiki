@@ -81,6 +81,7 @@
 * "A Simple Music Encoder" https://www.codewars.com/kumite/621a1a836a8e62002ff90ad4?sel=621a1a836a8e62002ff90ad4
 * "Kooka-Counter" https://www.codewars.com/kumite/621a3308ed3743000edf077d?sel=621a3308ed3743000edf077d
 * "Thinking & Testing : How many "word"?" https://www.codewars.com/kumite/621a3c5e6a8e620017f90fef?sel=621a3c5e6a8e620017f90fef
+* "Determine the date by the day number" https://www.codewars.com/kumite/621aaa868a729a00242fc74a?sel=621aaa868a729a00242fc74a
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
