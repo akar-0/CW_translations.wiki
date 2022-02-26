@@ -1,4 +1,3 @@
-* "Simple Fun #176: Reverse Letter" https://www.codewars.com/kumite/61dcfceba30303000761d5af?sel=61dcfceba30303000761d5af
 * "Non-even substrings" https://www.codewars.com/kumite/61dd09643d9294001b007c7a?sel=61dd09643d9294001b007c7a
 * "Find the vowels" https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=61dd14e63d9294002708da2b
 * "Sum of differences between products and LCMs" https://www.codewars.com/kumite/61dd6faca30303000e6fe4d8?sel=61dd6faca30303000e6fe4d8
