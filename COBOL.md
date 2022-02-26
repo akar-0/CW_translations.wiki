@@ -85,6 +85,7 @@
 * "A small difference" https://www.codewars.com/kumite/6219ba8adcbccd006a6fc6bf?sel=6219ba8adcbccd006a6fc6bf
 * "Count IP Addresses" https://www.codewars.com/kumite/6219dd75ed37430016defd1c?sel=6219dd75ed37430016defd1c
 * "Sort with a sorting array" https://www.codewars.com/kumite/6219f0fe6a8e620024f90576?sel=6219f0fe6a8e620024f90576
+* "Last digit of a large number" https://www.codewars.com/kumite/621a03b98a729a00172fb078?sel=621a03b98a729a00172fb078
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
