@@ -80,6 +80,7 @@
 * "Pyramid Slide Down" https://www.codewars.com/kumite/6218096adcbccd000f6f9a70?sel=6218096adcbccd000f6f9a70
 * "A Man and his Umbrellas" https://www.codewars.com/kumite/6218f51967623b0052be31b1?sel=6218f51967623b0052be31b1
 * "Valid Chess Moves" https://www.codewars.com/kumite/62195e3667623b001fbe443e?sel=62195e3667623b001fbe443e
+* "Divided We Stand" https://www.codewars.com/kumite/621978f55985a60064c3b3a1?sel=621978f55985a60064c3b3a1
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
