@@ -83,7 +83,8 @@
 * "Day of the Year" https://www.codewars.com/kumite/6219888f5985a6004ac3b198?sel=6219888f5985a6004ac3b198
 * "List of Presents" https://www.codewars.com/kumite/6219a00ddcbccd00246fcba9?sel=6219a00ddcbccd00246fcba9
 * "A small difference" https://www.codewars.com/kumite/6219ba8adcbccd006a6fc6bf?sel=6219ba8adcbccd006a6fc6bf
-* "Count IP Addresses" translated: https://www.codewars.com/kumite/6219dd75ed37430016defd1c?sel=6219dd75ed37430016defd1c
+* "Count IP Addresses" https://www.codewars.com/kumite/6219dd75ed37430016defd1c?sel=6219dd75ed37430016defd1c
+* "Sort with a sorting array" https://www.codewars.com/kumite/6219f0fe6a8e620024f90576?sel=6219f0fe6a8e620024f90576
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
