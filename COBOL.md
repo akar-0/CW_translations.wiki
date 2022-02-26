@@ -83,6 +83,7 @@
 * "Divided We Stand" https://www.codewars.com/kumite/621978f55985a60064c3b3a1?sel=621978f55985a60064c3b3a1
 * "Day of the Year" https://www.codewars.com/kumite/6219888f5985a6004ac3b198?sel=6219888f5985a6004ac3b198
 * "List of Presents" https://www.codewars.com/kumite/6219a00ddcbccd00246fcba9?sel=6219a00ddcbccd00246fcba9
+* "A small difference" https://www.codewars.com/kumite/6219ba8adcbccd006a6fc6bf?sel=6219ba8adcbccd006a6fc6bf
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
