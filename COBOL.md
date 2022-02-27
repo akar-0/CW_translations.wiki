@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "SevenAte9" https://www.codewars.com/kumite/61eb74ca0fdbed00202be89b?sel=61eb74ca0fdbed00202be89b
 * "ONE ONe One one" translated: https://www.codewars.com/kumite/61eb81810fdbed003b2be940?sel=61eb81810fdbed003b2be940
 * "Add new item (collections are passed by reference)" https://www.codewars.com/kumite/61eb936e0fdbed00202bea6a?sel=61eb936e0fdbed00202bea6a
 * "All Star Code Challenge #22" https://www.codewars.com/kumite/61eba720bc89ef001424e737?sel=61eba720bc89ef001424e737
