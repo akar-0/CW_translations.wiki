@@ -1,6 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "Rot13" https://www.codewars.com/kumite/61e713d6c7af9e0148e1bf69?sel=61e713d6c7af9e0148e1bf69
-* "Srot the inner ctonnet in dsnnieedcg oredr" https://www.codewars.com/kumite/61e7b48841c45e002cb8bfc4?sel=61e7b48841c45e002cb8bfc4
 * "Duplicate Encoder" https://www.codewars.com/kumite/61e7cf69af1452002c101548?sel=61e7cf69af1452002c101548
 * "int32 to IPv4" https://www.codewars.com/kumite/61e92dc607b3ee00380e27e4?sel=61e92dc607b3ee00380e27e4
 * "SevenAte9" https://www.codewars.com/kumite/61eb74ca0fdbed00202be89b?sel=61eb74ca0fdbed00202be89b
