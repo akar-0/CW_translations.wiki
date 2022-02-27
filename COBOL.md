@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "Scramblies" https://www.codewars.com/kumite/61e2bae4f41a42002de796b2?sel=61e2bae4f41a42002de796b2
 * "Change it up" https://www.codewars.com/kumite/61e2d3cded0d77001193a6fa?sel=61e2d3cded0d77001193a6fa
 * "V A P O R C O D E" https://www.codewars.com/kumite/61e2d763f41a420050e799ea?sel=61e2d763f41a420050e799ea
 * "Change two-dimensional array" https://www.codewars.com/kumite/61e2e4f3ed0d77001193aaa7?sel=61e2e4f3ed0d77001193aaa7
