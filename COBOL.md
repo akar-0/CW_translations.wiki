@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "Change two-dimensional array" https://www.codewars.com/kumite/61e2e4f3ed0d77001193aaa7?sel=61e2e4f3ed0d77001193aaa7
 * "sPoNgEbOb MeMe" https://www.codewars.com/kumite/61e3443bf41a420058e7a78f?sel=61e3443bf41a420058e7a78f
 * "Scoring Tests" https://www.codewars.com/kumite/61e3f73bf41a42000ee7b5c5?sel=61e3f73bf41a42000ee7b5c5
 * "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
