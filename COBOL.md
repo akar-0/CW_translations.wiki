@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "Counting DNA Nucleotides" https://www.codewars.com/kumite/61e43e30af28c2001357cff0?sel=61e43e30af28c2001357cff0
 * "Sorting on planet Twisted-3-7" https://www.codewars.com/kumite/61e708e5c7af9e0014e1bf78?sel=61e708e5c7af9e0014e1bf78
 * "Rot13" https://www.codewars.com/kumite/61e713d6c7af9e0148e1bf69?sel=61e713d6c7af9e0148e1bf69
 * "Srot the inner ctonnet in dsnnieedcg oredr" https://www.codewars.com/kumite/61e7b48841c45e002cb8bfc4?sel=61e7b48841c45e002cb8bfc4
