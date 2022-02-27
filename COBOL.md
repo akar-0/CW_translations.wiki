@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "Draw a line" https://www.codewars.com/kumite/61ed37accc5f2500297f92a7?sel=61ed37accc5f2500297f92a7
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
 * "Your order, please" https://www.codewars.com/kumite/61f02befc2ecc1005346dc42?sel=61f02befc2ecc1005346dc42
 * "Find the unique string" https://www.codewars.com/kumite/61ed1075577f050016b13dc8?sel=61ed1075577f050016b13dc8
