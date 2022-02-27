@@ -1,4 +1,5 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
+* "Rot13" https://www.codewars.com/kumite/61e713d6c7af9e0148e1bf69?sel=61e713d6c7af9e0148e1bf69
 * "Srot the inner ctonnet in dsnnieedcg oredr" https://www.codewars.com/kumite/61e7b48841c45e002cb8bfc4?sel=61e7b48841c45e002cb8bfc4
 * "Duplicate Encoder" https://www.codewars.com/kumite/61e7cf69af1452002c101548?sel=61e7cf69af1452002c101548
 * "int32 to IPv4" https://www.codewars.com/kumite/61e92dc607b3ee00380e27e4?sel=61e92dc607b3ee00380e27e4
@@ -74,6 +75,7 @@
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
+* https://www.codewars.com/kumite/61e117e9fbf3bd004529c1c4?sel=621b641e4d8b7b0016e12d7a
 
 > dfhwze translations
 * "Simple Fun #247: To And From (6 kyu)" https://www.codewars.com/kumite/62058ce50619d30016bc5512?sel=62058ce50619d30016bc5512
