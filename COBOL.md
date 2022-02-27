@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "Exclamation marks series #9: Remove or add a exclamation mark at the end of words of the sentence" https://www.codewars.com/kumite/61e295b2ed0d77001693996b?sel=61e295b2ed0d77001693996b
 * "shorter concat [reverse longer]" https://www.codewars.com/kumite/61e2a623af28c2001357a9a3?sel=61e2a623af28c2001357a9a3
 * "Scramblies" https://www.codewars.com/kumite/61e2bae4f41a42002de796b2?sel=61e2bae4f41a42002de796b2
 * "Change it up" https://www.codewars.com/kumite/61e2d3cded0d77001193a6fa?sel=61e2d3cded0d77001193a6fa
