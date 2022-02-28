@@ -65,6 +65,7 @@
 * "Pirates!! Are the Cannons ready!??" https://www.codewars.com/kumite/621cd7eade40c303fd4e55e8?sel=621cd7eade40c303fd4e55e8
 * "String incrementer" https://www.codewars.com/kumite/621cede3de40c303fd4e5994?sel=621cede3de40c303fd4e5994
 * "A Strange Trip to the Market" https://www.codewars.com/kumite/621cffddbdbe480050813ef4?sel=621cffddbdbe480050813ef4
+* "Numerology" https://www.codewars.com/kumite/621d12e7bdbe4800508141a1?sel=621d12e7bdbe4800508141a1
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
