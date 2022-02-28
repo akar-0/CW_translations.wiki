@@ -26,7 +26,6 @@
 * "Simple string matching" https://www.codewars.com/kumite/62122ca71db303004b7b804b?sel=62122ca71db303004b7b804b
 * "Substring fun" https://www.codewars.com/kumite/62127a6f1d5475003d61f376?sel=62127a6f1d5475003d61f376
 * "It is written in the stars" https://www.codewars.com/kumite/62128c681db30300297b8a57?sel=62128c681db30300297b8a57
-* "Target Date" https://www.codewars.com/kata/569218bc919ccba77000000b/discuss#6212a1daabf047003e3a6f2b
 * "Nth Root of a Number" https://www.codewars.com/kumite/61a5f1e21b3bc9001a247509?sel=61a5f1e21b3bc9001a247509
 * "Nth power rules them all!" https://www.codewars.com/kumite/62145f5ee0bb220022c9e22d?sel=62145f5ee0bb220022c9e22d
 * "How many are smaller than me?" https://www.codewars.com/kumite/621469eeabf04700653aac35?sel=621469eeabf04700653aac35
@@ -64,8 +63,6 @@
 *"Friday the 13ths" https://www.codewars.com/kumite/621bfb234b5cb500650da3f5?sel=621bfb234b5cb500650da3f5
 * "Pirates!! Are the Cannons ready!??" https://www.codewars.com/kumite/621cd7eade40c303fd4e55e8?sel=621cd7eade40c303fd4e55e8
 * "String incrementer" https://www.codewars.com/kumite/621cede3de40c303fd4e5994?sel=621cede3de40c303fd4e5994
-* "A Strange Trip to the Market" https://www.codewars.com/kumite/621cffddbdbe480050813ef4?sel=621cffddbdbe480050813ef4
-* "Numerology" https://www.codewars.com/kumite/621d12e7bdbe4800508141a1?sel=621d12e7bdbe4800508141a1
 * "Tribonacci" https://www.codewars.com/kumite/621d217bbdbe48000f814327?sel=621d217bbdbe48000f814327
 * "Pascal's Triangle" https://www.codewars.com/kumite/621d400f98afab003d28bf22?sel=621d400f98afab003d28bf22
 
