@@ -61,7 +61,6 @@
 * "Determine the date by the day number" https://www.codewars.com/kumite/621aaa868a729a00242fc74a?sel=621aaa868a729a00242fc74a
 * "Valid Parentheses" https://www.codewars.com/kumite/621ac3f1ed37430067df187f?sel=621ac3f1ed37430067df187f
 *"Friday the 13ths" https://www.codewars.com/kumite/621bfb234b5cb500650da3f5?sel=621bfb234b5cb500650da3f5
-* "Pirates!! Are the Cannons ready!??" https://www.codewars.com/kumite/621cd7eade40c303fd4e55e8?sel=621cd7eade40c303fd4e55e8
 * "String incrementer" https://www.codewars.com/kumite/621cede3de40c303fd4e5994?sel=621cede3de40c303fd4e5994
 * "Tribonacci" https://www.codewars.com/kumite/621d217bbdbe48000f814327?sel=621d217bbdbe48000f814327
 * "Pascal's Triangle" https://www.codewars.com/kumite/621d400f98afab003d28bf22?sel=621d400f98afab003d28bf22
