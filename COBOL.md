@@ -60,9 +60,7 @@
 *"Friday the 13ths" https://www.codewars.com/kumite/621bfb234b5cb500650da3f5?sel=621bfb234b5cb500650da3f5
 * "String incrementer" https://www.codewars.com/kumite/621cede3de40c303fd4e5994?sel=621cede3de40c303fd4e5994
 * "Tribonacci" https://www.codewars.com/kumite/621d217bbdbe48000f814327?sel=621d217bbdbe48000f814327
-* "Pascal's Triangle" https://www.codewars.com/kumite/621d400f98afab003d28bf22?sel=621d400f98afab003d28bf22
 * "Extract the domain name from a URL" https://www.codewars.com/kumite/621d598698afab004a28c00e?sel=621d598698afab004a28c00e
-* "Hello, Name or World!" https://www.codewars.com/kumite/621dfdea98afab003d28d456?sel=621dfdea98afab003d28d456
 
 > forks
 * https://www.codewars.com/kumite/62141b23abf04700243aa95f?sel=62142329abf047004b3aa5ff
