@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "Simple Fun #166: Best Match" https://www.codewars.com/kumite/61eda8accc5f2500297fa6bf?sel=61eda8accc5f2500297fa6bf
 * "Don't give me five!" https://www.codewars.com/kumite/61f2d95b928506004adb1222?sel=61f2d95b928506004adb1222
 * "Number Pairs" https://www.codewars.com/kumite/61f3ecb17c4cb10065b8dd90?sel=61f3ecb17c4cb10065b8dd90
 * "Heads and Legs" https://www.codewars.com/kumite/61f5221c7c4cb10065b901e2?sel=61f5221c7c4cb10065b901e2
