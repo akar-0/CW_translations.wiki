@@ -62,6 +62,7 @@
 * "Tribonacci" https://www.codewars.com/kumite/621d217bbdbe48000f814327?sel=621d217bbdbe48000f814327
 * "Extract the domain name from a URL" https://www.codewars.com/kumite/621d598698afab004a28c00e?sel=621d598698afab004a28c00e
 * "Aspect Ratio Cropping - Part 1" https://www.codewars.com/kumite/621e762898afab004a28e743?sel=621e762898afab004a28e743
+* "Sum The Strings" https://www.codewars.com/kumite/621e7c0498afab003d28e9de?sel=621e7c0498afab003d28e9de
 
 > forks
 * 
