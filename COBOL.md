@@ -57,9 +57,6 @@
 * "Enumerable Magic #25 - Take the First N Elements" https://www.codewars.com/kumite/621f708d0e88a5000e660417?sel=621f708d0e88a5000e660417
 * "Beginner - Lost Without a Map" https://www.codewars.com/kumite/621f779154f441003fb59fdf?sel=621f779154f441003fb59fdf
 * "Sum of positive" https://www.codewars.com/kumite/621f7b2394d4e30030b99d87?sel=621f7b2394d4e30030b99d87
-* "Is it even?" https://www.codewars.com/kumite/621f89aa0e88a50057660b0c?sel=621f89aa0e88a50057660b0c
-* "Reverse List Order" https://www.codewars.com/kumite/621f91f852dd0c004c413b4f?sel=621f91f852dd0c004c413b4f
-* "USD => CNY" https://www.codewars.com/kumite/621f9c5852dd0c0056413d07?sel=621f9c5852dd0c0056413d07
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
 * "Area of a Square" https://www.codewars.com/kumite/621fb25e52dd0c001741417a?sel=621fb25e52dd0c001741417a
 
