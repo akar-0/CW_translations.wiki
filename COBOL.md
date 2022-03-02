@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "Exclamation marks series #1: Remove an exclamation mark from the end of string" https://www.codewars.com/kumite/6200c4e2778de200453ef04b?sel=6200c4e2778de200453ef04b
 * "Simple assembler interpreter" https://www.codewars.com/kumite/6201a705ea6813fa122c8e9a?sel=6201a705ea6813fa122c8e9a
 * "Reverse polish notation calculator" https://www.codewars.com/kata/52f78966747862fc9a0009ae/discuss/python
 * "Remove the minimum" https://www.codewars.com/kumite/6209e85c57240a0057310d65?sel=6209e85c57240a0057310d65
