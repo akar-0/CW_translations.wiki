@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "The Supermarket Queue" https://www.codewars.com/kumite/61fc0dc831469b78cbe86912?sel=61fc0dc831469b78cbe86912
 * "Data Reverse" https://www.codewars.com/kumite/61fc43a931469b78cbe8719b?sel=61fc43a931469b78cbe8719b
 * "Exclamation marks series #1: Remove an exclamation mark from the end of string" https://www.codewars.com/kumite/6200c4e2778de200453ef04b?sel=6200c4e2778de200453ef04b
 * "Simple assembler interpreter" https://www.codewars.com/kumite/6201a705ea6813fa122c8e9a?sel=6201a705ea6813fa122c8e9a
