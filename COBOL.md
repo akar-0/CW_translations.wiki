@@ -1,5 +1,4 @@
 * "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
-* "Factorial decomposition" https://www.codewars.com/kumite/61f545f024fe410066d080d1?sel=61f545f024fe410066d080d1
 * "Is the date today" https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=61f57db9e3436d1a01cf917f
 * "Consecutive strings" https://www.codewars.com/kumite/61fb9e0373900100166c1bfd?sel=61fb9e0373900100166c1bfd
 * "The Supermarket Queue" https://www.codewars.com/kumite/61fc0dc831469b78cbe86912?sel=61fc0dc831469b78cbe86912
