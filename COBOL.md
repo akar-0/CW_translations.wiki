@@ -59,6 +59,7 @@
 * "Sum of positive" https://www.codewars.com/kumite/621f7b2394d4e30030b99d87?sel=621f7b2394d4e30030b99d87
 * "Is it even?" https://www.codewars.com/kumite/621f89aa0e88a50057660b0c?sel=621f89aa0e88a50057660b0c
 * "Reverse List Order" https://www.codewars.com/kumite/621f91f852dd0c004c413b4f?sel=621f91f852dd0c004c413b4f
+* "USD => CNY" https://www.codewars.com/kumite/621f9c5852dd0c0056413d07?sel=621f9c5852dd0c0056413d07
 
 > forks
 * https://www.codewars.com/kumite/61ed37accc5f2500297f92a7?sel=621f516a52dd0c0024413081
