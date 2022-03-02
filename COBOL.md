@@ -60,6 +60,7 @@
 * "Is it even?" https://www.codewars.com/kumite/621f89aa0e88a50057660b0c?sel=621f89aa0e88a50057660b0c
 * "Reverse List Order" https://www.codewars.com/kumite/621f91f852dd0c004c413b4f?sel=621f91f852dd0c004c413b4f
 * "USD => CNY" https://www.codewars.com/kumite/621f9c5852dd0c0056413d07?sel=621f9c5852dd0c0056413d07
+* "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
 
 > forks
 * https://www.codewars.com/kumite/61ed37accc5f2500297f92a7?sel=621f516a52dd0c0024413081
