@@ -60,6 +60,7 @@
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
 * "Area of a Square" https://www.codewars.com/kumite/621fb25e52dd0c001741417a?sel=621fb25e52dd0c001741417a
 * "Returning Strings" https://www.codewars.com/kumite/621fba2694d4e30048b9a524?sel=621fba2694d4e30048b9a524
+* "Find Maximum and Minimum Values of a List" https://www.codewars.com/kumite/621fc9960e88a5000e661226?sel=621fc9960e88a5000e661226
 
 > forks
 * 
