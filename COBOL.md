@@ -55,6 +55,7 @@
 * "Aspect Ratio Cropping - Part 1" https://www.codewars.com/kumite/621e762898afab004a28e743?sel=621e762898afab004a28e743
 * "Parse nice int from char problem" https://www.codewars.com/kumite/621e86c9e45df90066084f53?sel=621e86c9e45df90066084f53
 * "Enumerable Magic #25 - Take the First N Elements" https://www.codewars.com/kumite/621f708d0e88a5000e660417?sel=621f708d0e88a5000e660417
+* "Beginner - Lost Without a Map" https://www.codewars.com/kumite/621f779154f441003fb59fdf?sel=621f779154f441003fb59fdf
 
 > forks
 * https://www.codewars.com/kumite/61ed37accc5f2500297f92a7?sel=621f516a52dd0c0024413081
