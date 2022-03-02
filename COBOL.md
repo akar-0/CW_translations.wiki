@@ -59,6 +59,7 @@
 * "Sum of positive" https://www.codewars.com/kumite/621f7b2394d4e30030b99d87?sel=621f7b2394d4e30030b99d87
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
 * "Area of a Square" https://www.codewars.com/kumite/621fb25e52dd0c001741417a?sel=621fb25e52dd0c001741417a
+* "Returning Strings" https://www.codewars.com/kumite/621fba2694d4e30048b9a524?sel=621fba2694d4e30048b9a524
 
 > forks
 * 
