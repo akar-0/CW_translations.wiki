@@ -3,7 +3,6 @@
 * "Reverse polish notation calculator" https://www.codewars.com/kata/52f78966747862fc9a0009ae/discuss/python
 * "Remove the minimum" https://www.codewars.com/kumite/6209e85c57240a0057310d65?sel=6209e85c57240a0057310d65
 * "Clock in Mirror" https://www.codewars.com/kumite/620d696bd2b930003d140c38?sel=620d696bd2b930003d140c38
-* "Take a Ten Minute Walk" https://www.codewars.com/kumite/620d92f7945107003eda6a00?sel=620d92f7945107003eda6a00
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/620ea69058fc26000eed827c?sel=620ea69058fc26000eed827c
 * "Derivatives of type x^n" https://www.codewars.com/kumite/620e16205af574006405cd52?sel=620e16205af574006405cd52
 * "Permutations" https://www.codewars.com/kumite/620fdae54023eb0046a84337?sel=620fdae54023eb0046a84337
