@@ -60,6 +60,7 @@
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
 * "Will you make it?" https://www.codewars.com/kumite/621fec5652dd0c00174149a3?sel=621fec5652dd0c00174149a3
 * "Difference of Volumes of Cuboids" https://www.codewars.com/kumite/621ff4de52dd0c004c4149fd?sel=621ff4de52dd0c004c4149fd
+* "Filter out the geese" https://www.codewars.com/kumite/621ffef952dd0c0024414aaf?sel=621ffef952dd0c0024414aaf
 
 > forks
 * 
