@@ -56,7 +56,7 @@
 * "Will you make it?" https://www.codewars.com/kumite/621fec5652dd0c00174149a3?sel=621fec5652dd0c00174149a3
 
 > forks
-*  
+*  https://www.codewars.com/kumite/61f3ecb17c4cb10065b8dd90?sel=6220b8f511ca2f002434e796 (already approved, just to follow up the issue)
 
 > dfhwze translations
 * "Simple Fun #247: To And From (6 kyu)" https://www.codewars.com/kumite/62058ce50619d30016bc5512?sel=62058ce50619d30016bc5512
