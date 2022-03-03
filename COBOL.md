@@ -57,6 +57,7 @@
 * "Ant Bridge" https://www.codewars.com/kumite/6220c45c11ca2f000f34e9a4?sel=6220c45c11ca2f000f34e9a4
 * "The Hunger Games - Zoo Disaster!" https://www.codewars.com/kumite/6220e21c0e88a5004a6639d7?sel=6220e21c0e88a5004a6639d7
 * "Sentence Smash" https://www.codewars.com/kumite/62210e100e88a50067663d1e?sel=62210e100e88a50067663d1e
+* "Is it a palindrome?" https://www.codewars.com/kumite/622120fb11ca2f003e34f80a?sel=622120fb11ca2f003e34f80a
 
 > forks
 *  
