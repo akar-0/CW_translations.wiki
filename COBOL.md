@@ -5,7 +5,6 @@
 * "Clock in Mirror" https://www.codewars.com/kumite/620d696bd2b930003d140c38?sel=620d696bd2b930003d140c38
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/620ea69058fc26000eed827c?sel=620ea69058fc26000eed827c
 * "Derivatives of type x^n" https://www.codewars.com/kumite/620e16205af574006405cd52?sel=620e16205af574006405cd52
-* "Permutations" https://www.codewars.com/kumite/620fdae54023eb0046a84337?sel=620fdae54023eb0046a84337
 * "Multiplying numbers as strings" https://www.codewars.com/kumite/62102a2bdda8a70023646eac?sel=62102a2bdda8a70023646eac
 * "Divide integers as strings" https://www.codewars.com/kumite/6210c2b0abf04700653a30f4?sel=6210c2b0abf04700653a30f4
 * "Simple string matching" https://www.codewars.com/kumite/62122ca71db303004b7b804b?sel=62122ca71db303004b7b804b
