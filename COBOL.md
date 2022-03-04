@@ -58,6 +58,7 @@
 * "Sentence Smash" https://www.codewars.com/kumite/62210e100e88a50067663d1e?sel=62210e100e88a50067663d1e
 * "Is it a palindrome?" https://www.codewars.com/kumite/622120fb11ca2f003e34f80a?sel=622120fb11ca2f003e34f80a
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
+* "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
 
 > forks
 *  
