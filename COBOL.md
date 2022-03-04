@@ -60,6 +60,7 @@
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
 * "Decimal to Factorial and Back" https://www.codewars.com/kumite/622259bc21816f002e4aece6?sel=622259bc21816f002e4aece6
+* "Big to Little Endian" https://www.codewars.com/kumite/6222856a213533004ac6877b?sel=6222856a213533004ac6877b
 
 > forks
 *  
