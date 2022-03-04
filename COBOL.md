@@ -61,6 +61,7 @@
 * "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
 * "Decimal to Factorial and Back" https://www.codewars.com/kumite/622259bc21816f002e4aece6?sel=622259bc21816f002e4aece6
 * "Big to Little Endian" https://www.codewars.com/kumite/6222856a213533004ac6877b?sel=6222856a213533004ac6877b
+* "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
 
 > forks
 *  
