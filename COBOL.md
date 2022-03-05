@@ -54,6 +54,7 @@
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
 * "Freudian translator " https://www.codewars.com/kumite/622384182fc0c7003e079108?sel=622384182fc0c7003e079108
 * "Base -2" https://www.codewars.com/kumite/62239d29e974d200567990e6?sel=62239d29e974d200567990e6
+* "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
 
 > forks
 *  
