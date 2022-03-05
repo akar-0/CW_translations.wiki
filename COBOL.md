@@ -57,7 +57,6 @@
 * "The Hunger Games - Zoo Disaster!" https://www.codewars.com/kumite/6220e21c0e88a5004a6639d7?sel=6220e21c0e88a5004a6639d7
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
-* "Decimal to Factorial and Back" https://www.codewars.com/kumite/622259bc21816f002e4aece6?sel=622259bc21816f002e4aece6
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
 
