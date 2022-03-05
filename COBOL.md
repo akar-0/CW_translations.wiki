@@ -62,6 +62,7 @@
 * "Decimal to Factorial and Back" https://www.codewars.com/kumite/622259bc21816f002e4aece6?sel=622259bc21816f002e4aece6
 * "Big to Little Endian" https://www.codewars.com/kumite/6222856a213533004ac6877b?sel=6222856a213533004ac6877b
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
+* "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
 
 > forks
 *  
