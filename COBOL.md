@@ -7,7 +7,6 @@
 * "Divide integers as strings" https://www.codewars.com/kumite/6210c2b0abf04700653a30f4?sel=6210c2b0abf04700653a30f4
 * "Simple string matching" https://www.codewars.com/kumite/62122ca71db303004b7b804b?sel=62122ca71db303004b7b804b
 * "Substring fun" https://www.codewars.com/kumite/62127a6f1d5475003d61f376?sel=62127a6f1d5475003d61f376
-* "How many are smaller than me?" https://www.codewars.com/kumite/621469eeabf04700653aac35?sel=621469eeabf04700653aac35
 * "Nice Array" https://www.codewars.com/kumite/621556041db30300647bf7da?sel=621556041db30300647bf7da
 * "Guess the Sequence" https://www.codewars.com/kumite/6215925be0bb220058ca18b4?sel=6215925be0bb220058ca18b4
 * "Filter unused digits" https://www.codewars.com/kumite/621599cee0bb220058ca1946?sel=621599cee0bb220058ca1946
