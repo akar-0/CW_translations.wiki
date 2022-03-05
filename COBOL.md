@@ -55,7 +55,6 @@
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
 * "Will you make it?" https://www.codewars.com/kumite/621fec5652dd0c00174149a3?sel=621fec5652dd0c00174149a3
 * "The Hunger Games - Zoo Disaster!" https://www.codewars.com/kumite/6220e21c0e88a5004a6639d7?sel=6220e21c0e88a5004a6639d7
-* "Sentence Smash" https://www.codewars.com/kumite/62210e100e88a50067663d1e?sel=62210e100e88a50067663d1e
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
 * "Decimal to Factorial and Back" https://www.codewars.com/kumite/622259bc21816f002e4aece6?sel=622259bc21816f002e4aece6
