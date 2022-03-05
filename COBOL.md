@@ -53,6 +53,7 @@
 * "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
+* "Age in days" https://www.codewars.com/kata/5803753aab6c2099e600000e/discuss/python
 
 > forks
 *  
