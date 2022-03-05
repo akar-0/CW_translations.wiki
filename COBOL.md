@@ -47,7 +47,6 @@
 * "Sum of positive" https://www.codewars.com/kumite/621f7b2394d4e30030b99d87?sel=621f7b2394d4e30030b99d87
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
 * "Will you make it?" https://www.codewars.com/kumite/621fec5652dd0c00174149a3?sel=621fec5652dd0c00174149a3
-* "The Hunger Games - Zoo Disaster!" https://www.codewars.com/kumite/6220e21c0e88a5004a6639d7?sel=6220e21c0e88a5004a6639d7
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
