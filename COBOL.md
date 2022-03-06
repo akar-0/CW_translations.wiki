@@ -59,8 +59,7 @@
 * "The Primes as a Result of the Longest Consecutive Sum I " https://www.codewars.com/kumite/622456054d2eff0063a740d3?sel=622456054d2eff0063a740d3
 
 > forks
-*   https://www.codewars.com/kumite/61f57db9e3436d1a01cf917f?sel=62241c691366ee00235ef801
-* https://www.codewars.com/kumite/622369ac1366ee000e5edfa3?sel=62246c694d2eff004ea742b5
+*
 
 > dfhwze translations
 * "Simple Fun #247: To And From (6 kyu)" https://www.codewars.com/kumite/62058ce50619d30016bc5512?sel=62058ce50619d30016bc5512
