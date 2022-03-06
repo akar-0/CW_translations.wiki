@@ -6,7 +6,6 @@
 * "Simple string matching" https://www.codewars.com/kumite/62122ca71db303004b7b804b?sel=62122ca71db303004b7b804b
 * "Substring fun" https://www.codewars.com/kumite/62127a6f1d5475003d61f376?sel=62127a6f1d5475003d61f376
 * "Nice Array" https://www.codewars.com/kumite/621556041db30300647bf7da?sel=621556041db30300647bf7da
-* "Guess the Sequence" https://www.codewars.com/kumite/6215925be0bb220058ca18b4?sel=6215925be0bb220058ca18b4
 * "Filter unused digits" https://www.codewars.com/kumite/621599cee0bb220058ca1946?sel=621599cee0bb220058ca1946
 * "Multiplying numbers as strings: Part II" https://www.codewars.com/kumite/62111c7de0bb22003ec97df2?sel=62111c7de0bb22003ec97df2
 * "binary pyramid 101" https://www.codewars.com/kumite/62163d11dcbccd00486f537c?sel=62163d11dcbccd00486f537c
