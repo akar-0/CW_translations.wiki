@@ -1,4 +1,3 @@
-* "Sum of Minimums!" https://www.codewars.com/kumite/61e05f7ae8c73e004b941dcf?sel=61e05f7ae8c73e004b941dcf (wait author)
 * "Simple assembler interpreter" https://www.codewars.com/kumite/6201a705ea6813fa122c8e9a?sel=6201a705ea6813fa122c8e9a
 * "Reverse polish notation calculator" https://www.codewars.com/kata/52f78966747862fc9a0009ae/discuss/python
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/620ea69058fc26000eed827c?sel=620ea69058fc26000eed827c
