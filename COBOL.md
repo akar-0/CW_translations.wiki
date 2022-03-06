@@ -57,6 +57,7 @@
 * "Simple Fun #144: Distinct Digit Year" https://www.codewars.com/kumite/6223b6382fc0c70017079954?sel=6223b6382fc0c70017079954
 * "Dot calculator" https://www.codewars.com/kumite/6223ce392fc0c70036079d5f?sel=6223ce392fc0c70036079d5f
 * "Area of largest rectangle in grid" https://www.codewars.com/kumite/6223e52ce974d2005c7997c6?sel=6223e52ce974d2005c7997c6
+* "T.T.T.10: The largest square" https://www.codewars.com/kumite/622403b72fc0c7000f07a2b7?sel=622403b72fc0c7000f07a2b7
 
 > forks
 *  
