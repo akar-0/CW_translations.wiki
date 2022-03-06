@@ -51,7 +51,6 @@
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
 * "Freudian translator " https://www.codewars.com/kumite/622384182fc0c7003e079108?sel=622384182fc0c7003e079108
-* "Base -2" https://www.codewars.com/kumite/62239d29e974d200567990e6?sel=62239d29e974d200567990e6
 * "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
 * "Simple Fun #144: Distinct Digit Year" https://www.codewars.com/kumite/6223b6382fc0c70017079954?sel=6223b6382fc0c70017079954
 * "Dot calculator" https://www.codewars.com/kumite/6223ce392fc0c70036079d5f?sel=6223ce392fc0c70036079d5f
