@@ -60,7 +60,7 @@
 * "Numerical Palindrome #3 " https://www.codewars.com/kumite/6225aa344d2eff0063a76648?sel=6225aa344d2eff0063a76648
 * "Numerical Palindrome #3.5" https://www.codewars.com/kumite/6225b007d1931400239752da?sel=6225b007d1931400239752da
 * "Numerical Palindrome #1.5" https://www.codewars.com/kumite/6225ee0774551c003ddd0caa?sel=6225ee0774551c003ddd0caa
-* "Numerical Palindrome #1.5" https://www.codewars.com/kata/58e26b5d92d04c7a4f00020a/discuss/javascript
+* "Numerical Palindrome #5" https://www.codewars.com/kata/58e26b5d92d04c7a4f00020a/discuss/javascript
 
 > forks
 *
