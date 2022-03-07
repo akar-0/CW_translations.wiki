@@ -54,6 +54,7 @@
 * "Area of largest rectangle in grid" https://www.codewars.com/kumite/6223e52ce974d2005c7997c6?sel=6223e52ce974d2005c7997c6
 * "T.T.T.10: The largest square" https://www.codewars.com/kumite/622403b72fc0c7000f07a2b7?sel=622403b72fc0c7000f07a2b7
 * "If you can't sleep, just count sheep!!" https://www.codewars.com/kumite/622573014d2eff004ea762e1?sel=622573014d2eff004ea762e1
+* "Numerical Palindrome #4" https://www.codewars.com/kumite/62257cae74551c0016dcff2e?sel=62257cae74551c0016dcff2e
 
 > forks
 *
