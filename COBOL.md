@@ -62,6 +62,7 @@
 * "Numerical Palindrome #5" https://www.codewars.com/kata/58e26b5d92d04c7a4f00020a/discuss/javascript
 * "Lario and Muigi Pipe Problem" https://www.codewars.com/kumite/6225f7254d2eff0063a77299?sel=6225f7254d2eff0063a77299
 * "#9 Matrices: Adding diagonal products" https://www.codewars.com/kumite/622644ae74551c0064dd1fc5?sel=622644ae74551c0064dd1fc5
+* "Basics 10: Shifting Bits, left...?"  https://www.codewars.com/kumite/6226dcad248ce1003ecdc3f7?sel=6226dcad248ce1003ecdc3f7
 
 > forks
 *
