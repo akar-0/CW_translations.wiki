@@ -68,6 +68,7 @@
 * "Help the Elite Squad of Brazilian forces BOPE" https://www.codewars.com/kumite/622838b61eb5d90015fd726f?sel=622838b61eb5d90015fd726f
 * "Enumerable Magic #20 - Cascading Subsets" https://www.codewars.com/kumite/62274a03f6c169000e79f768?sel=62274a03f6c169000e79f768
 * "Tap Code Translation" https://www.codewars.com/kumite/62284c6c1eb5d9000efd73ca?sel=62284c6c1eb5d9000efd73ca
+* "Alphabet symmetry" https://www.codewars.com/kumite/62285717d207f6006587fee0?sel=62285717d207f6006587fee0
 
 > forks
 *
