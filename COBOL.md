@@ -66,6 +66,7 @@
 * "Give me a Diamond" https://www.codewars.com/kumite/6226e7102bd7a20058cdb10e?sel=6226e7102bd7a20058cdb10e
 * "Simple Fun #266: K Bits Digits" https://www.codewars.com/kumite/6226fc602bd7a21a60cdaff2?sel=6226fc602bd7a21a60cdaff2
 * "Help the Elite Squad of Brazilian forces BOPE" https://www.codewars.com/kumite/622838b61eb5d90015fd726f?sel=622838b61eb5d90015fd726f
+* "Enumerable Magic #20 - Cascading Subsets" https://www.codewars.com/kumite/62274a03f6c169000e79f768?sel=62274a03f6c169000e79f768
 
 > forks
 *
