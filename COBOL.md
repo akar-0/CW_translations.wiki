@@ -71,6 +71,7 @@
 * "Alphabet symmetry" https://www.codewars.com/kumite/62285717d207f6006587fee0?sel=62285717d207f6006587fee0
 * "Binomial Expansion" https://www.codewars.com/kumite/6228937566b26a0064b9e9fb?sel=6228937566b26a0064b9e9fb
 * "Arabian String" https://www.codewars.com/kumite/62293921d207f60065882396?sel=62293921d207f60065882396
+* "Composing squared strings" https://www.codewars.com/kumite/6229499466b26a003eba03f5?sel=6229499466b26a003eba03f5
 
 > forks
 * https://www.codewars.com/kumite/6215925be0bb220058ca18b4?sel=62295575ede7130049ed7fef
