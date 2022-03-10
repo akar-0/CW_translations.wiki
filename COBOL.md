@@ -73,7 +73,7 @@
 * "What century is it?" https://www.codewars.com/kumite/622980e6ede7130058ed8242?sel=622980e6ede7130058ed8242
 
 > forks
-* https://www.codewars.com/kumite/6215925be0bb220058ca18b4?sel=62295575ede7130049ed7fef
+* 
 
 > dfhwze translations
 * "Simple Fun #247: To And From (6 kyu)" https://www.codewars.com/kumite/62058ce50619d30016bc5512?sel=62058ce50619d30016bc5512
