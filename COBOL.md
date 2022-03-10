@@ -70,6 +70,7 @@
 * "Tap Code Translation" https://www.codewars.com/kumite/62284c6c1eb5d9000efd73ca?sel=62284c6c1eb5d9000efd73ca
 * "Alphabet symmetry" https://www.codewars.com/kumite/62285717d207f6006587fee0?sel=62285717d207f6006587fee0
 * "Binomial Expansion" https://www.codewars.com/kumite/6228937566b26a0064b9e9fb?sel=6228937566b26a0064b9e9fb
+* "Arabian String" https://www.codewars.com/kumite/62293921d207f60065882396?sel=62293921d207f60065882396
 
 > forks
 *
