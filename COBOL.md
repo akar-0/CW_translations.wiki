@@ -73,7 +73,7 @@
 * "Arabian String" https://www.codewars.com/kumite/62293921d207f60065882396?sel=62293921d207f60065882396
 
 > forks
-*
+* https://www.codewars.com/kumite/6215925be0bb220058ca18b4?sel=62295575ede7130049ed7fef
 
 > dfhwze translations
 * "Simple Fun #247: To And From (6 kyu)" https://www.codewars.com/kumite/62058ce50619d30016bc5512?sel=62058ce50619d30016bc5512
