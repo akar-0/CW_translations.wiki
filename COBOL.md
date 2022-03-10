@@ -73,6 +73,7 @@
 * "Arabian String" https://www.codewars.com/kumite/62293921d207f60065882396?sel=62293921d207f60065882396
 * "Composing squared strings" https://www.codewars.com/kumite/6229499466b26a003eba03f5?sel=6229499466b26a003eba03f5
 * "Sum of the first nth term of Series" https://www.codewars.com/kumite/62295e8fede713000fed804a?sel=62295e8fede713000fed804a
+* "What century is it?" https://www.codewars.com/kumite/622980e6ede7130058ed8242?sel=622980e6ede7130058ed8242
 
 > forks
 * https://www.codewars.com/kumite/6215925be0bb220058ca18b4?sel=62295575ede7130049ed7fef
