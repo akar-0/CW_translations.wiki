@@ -1,4 +1,3 @@
-* "Reverse polish notation calculator" https://www.codewars.com/kata/52f78966747862fc9a0009ae/discuss/python
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/620ea69058fc26000eed827c?sel=620ea69058fc26000eed827c
 * "Multiplying numbers as strings" https://www.codewars.com/kumite/62102a2bdda8a70023646eac?sel=62102a2bdda8a70023646eac
 * "Divide integers as strings" https://www.codewars.com/kumite/6210c2b0abf04700653a30f4?sel=6210c2b0abf04700653a30f4
