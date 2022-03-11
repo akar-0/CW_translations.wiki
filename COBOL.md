@@ -75,6 +75,7 @@
 * "Roman Numerals Encoder" https://www.codewars.com/kumite/622af0bfdb3671005348da2a?sel=622af0bfdb3671005348da2a
 * "Find the divisors! " https://www.codewars.com/kumite/622b3cd6db3671000f48e778?sel=622b3cd6db3671000f48e778
 * "Count Odd Numbers below n" https://www.codewars.com/kumite/622b8cc1d85eb90017ae6685?sel=622b8cc1d85eb90017ae6685
+* "IP Address to Number" https://www.codewars.com/kumite/622b49ec15fbf70058580991?sel=622b49ec15fbf70058580991
 
 > forks
 * 
