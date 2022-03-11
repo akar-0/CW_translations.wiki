@@ -59,7 +59,6 @@
 * "Numerical Palindrome #1.5" https://www.codewars.com/kumite/6225ee0774551c003ddd0caa?sel=6225ee0774551c003ddd0caa
 * "Numerical Palindrome #5" https://www.codewars.com/kata/58e26b5d92d04c7a4f00020a/discuss/javascript
 * "Lario and Muigi Pipe Problem" https://www.codewars.com/kumite/6225f7254d2eff0063a77299?sel=6225f7254d2eff0063a77299
-* "#9 Matrices: Adding diagonal products" https://www.codewars.com/kumite/622644ae74551c0064dd1fc5?sel=622644ae74551c0064dd1fc5
 * "Basics 10: Shifting Bits, left...?"  https://www.codewars.com/kumite/6226dcad248ce1003ecdc3f7?sel=6226dcad248ce1003ecdc3f7
 * "Give me a Diamond" https://www.codewars.com/kumite/6226e7102bd7a20058cdb10e?sel=6226e7102bd7a20058cdb10e
 * "Simple Fun #266: K Bits Digits" https://www.codewars.com/kumite/6226fc602bd7a21a60cdaff2?sel=6226fc602bd7a21a60cdaff2
