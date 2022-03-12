@@ -1,4 +1,3 @@
-* "Multiplying numbers as strings" https://www.codewars.com/kumite/62102a2bdda8a70023646eac?sel=62102a2bdda8a70023646eac
 * "Divide integers as strings" https://www.codewars.com/kumite/6210c2b0abf04700653a30f4?sel=6210c2b0abf04700653a30f4
 * "Simple string matching" https://www.codewars.com/kumite/62122ca71db303004b7b804b?sel=62122ca71db303004b7b804b
 * "Substring fun" https://www.codewars.com/kumite/62127a6f1d5475003d61f376?sel=62127a6f1d5475003d61f376
