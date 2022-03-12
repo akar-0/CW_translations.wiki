@@ -75,6 +75,7 @@
 * "Count Odd Numbers below n" https://www.codewars.com/kumite/622b8cc1d85eb90017ae6685?sel=622b8cc1d85eb90017ae6685
 * "IP Address to Number" https://www.codewars.com/kumite/622bd192db3671001b48fe1b?sel=622bd192db3671001b48fe1b
 * "Pull your words together, man!" https://www.codewars.com/kumite/622c8015848dbd0017b81667?sel=622c8015848dbd0017b81667
+* "Simple Pig Latin" https://www.codewars.com/kumite/622cb5ec143254002de8f81c?sel=622cb5ec143254002de8f81c
 
 > forks
 * 
