@@ -74,6 +74,7 @@
 * "Find the divisors! " https://www.codewars.com/kumite/622b3cd6db3671000f48e778?sel=622b3cd6db3671000f48e778
 * "Count Odd Numbers below n" https://www.codewars.com/kumite/622b8cc1d85eb90017ae6685?sel=622b8cc1d85eb90017ae6685
 * "IP Address to Number" https://www.codewars.com/kumite/622bd192db3671001b48fe1b?sel=622bd192db3671001b48fe1b
+* "Pull your words together, man!" https://www.codewars.com/kumite/622c8015848dbd0017b81667?sel=622c8015848dbd0017b81667
 
 > forks
 * 
