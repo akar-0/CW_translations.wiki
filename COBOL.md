@@ -1,6 +1,5 @@
 * "Divide integers as strings" https://www.codewars.com/kumite/6210c2b0abf04700653a30f4?sel=6210c2b0abf04700653a30f4
 * "Simple string matching" https://www.codewars.com/kumite/62122ca71db303004b7b804b?sel=62122ca71db303004b7b804b
-* "Filter unused digits" https://www.codewars.com/kumite/621599cee0bb220058ca1946?sel=621599cee0bb220058ca1946
 * "Multiplying numbers as strings: Part II" https://www.codewars.com/kumite/62111c7de0bb22003ec97df2?sel=62111c7de0bb22003ec97df2
 * "binary pyramid 101" https://www.codewars.com/kumite/62163d11dcbccd00486f537c?sel=62163d11dcbccd00486f537c
 * "Repeated Substring" https://www.codewars.com/kumite/621671d9bd1aca00596cca8c?sel=621671d9bd1aca00596cca8c
