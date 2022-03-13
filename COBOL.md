@@ -6,7 +6,6 @@
 * "Sort Santa's Reindeer" https://www.codewars.com/kumite/62169ed95985a60057c35417?sel=62169ed95985a60057c35417
 * "simple equation reversal" https://www.codewars.com/kumite/6216d80d5985a60057c35bd7?sel=6216d80d5985a60057c35bd7
 * "Are the numbers in order?" https://www.codewars.com/kumite/621765d69b566e000e3ef4fb?sel=621765d69b566e000e3ef4fb
-* "Tank truck" https://www.codewars.com/kumite/62178304dcbccd00586f8620?sel=62178304dcbccd00586f8620 (rounding issue)
 * "Disguised sequence (II)" https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/discuss/python
 * "Filter Long Words" https://www.codewars.com/kumite/6217b0855985a60016c37657?sel=6217b0855985a60016c37657
 * "Sort two arrays" https://www.codewars.com/kumite/6217bcb367623b0015be0d15?sel=6217bcb367623b0015be0d15
