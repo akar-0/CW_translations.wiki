@@ -77,6 +77,7 @@
 * "'x' marks the spot." https://www.codewars.com/kumite/622dc9a728bf330065cd67bb?sel=622dc9a728bf330065cd67bb
 * "Sum of Multiples" https://www.codewars.com/kumite/622dfd90d81e86003dfd67b1?sel=622dfd90d81e86003dfd67b1
 * "Simple Fun #1: Seats in Theater" https://www.codewars.com/kumite/622f2d9785b48900165b914a?sel=622f2d9785b48900165b914a
+* "Most Frequent Weekdays" https://www.codewars.com/kumite/622f3621cdd705004830ddf0?sel=622f3621cdd705004830ddf0
 
 > forks
 * 
