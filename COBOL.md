@@ -80,6 +80,7 @@
 * "Suzuki needs help lining up his students!" https://www.codewars.com/kumite/622fc2cc630a4300439f99dc?sel=622fc2cc630a4300439f99dc
 * "Help Suzuki count his vegetables...." https://www.codewars.com/kumite/62304b680954eb000e17edb3?sel=62304b680954eb000e17edb3
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/6230c5b6d190c40016be9520?sel=6230c5b6d190c40016be9520
+* "Help Suzuki pack his coal basket!" https://www.codewars.com/kumite/6230e5da36d9be00484e6d94?sel=6230e5da36d9be00484e6d94
 
 > forks
 * 
