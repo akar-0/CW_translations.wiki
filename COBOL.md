@@ -79,6 +79,7 @@
 * "Simple Fun #1: Seats in Theater" https://www.codewars.com/kumite/622f2d9785b48900165b914a?sel=622f2d9785b48900165b914a
 * "Suzuki needs help lining up his students!" https://www.codewars.com/kumite/622fc2cc630a4300439f99dc?sel=622fc2cc630a4300439f99dc
 * "Help Suzuki count his vegetables...." https://www.codewars.com/kumite/62304b680954eb000e17edb3?sel=62304b680954eb000e17edb3
+* "Help Suzuki rake his garden!" https://www.codewars.com/kumite/6230c5b6d190c40016be9520?sel=6230c5b6d190c40016be9520
 
 > forks
 * 
