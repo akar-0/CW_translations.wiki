@@ -77,6 +77,7 @@
 * "'x' marks the spot." https://www.codewars.com/kumite/622dc9a728bf330065cd67bb?sel=622dc9a728bf330065cd67bb
 * "Sum of Multiples" https://www.codewars.com/kumite/622dfd90d81e86003dfd67b1?sel=622dfd90d81e86003dfd67b1
 * "Simple Fun #1: Seats in Theater" https://www.codewars.com/kumite/622f2d9785b48900165b914a?sel=622f2d9785b48900165b914a
+* "Suzuki needs help lining up his students!" https://www.codewars.com/kumite/622fc2cc630a4300439f99dc?sel=622fc2cc630a4300439f99dc
 
 > forks
 * 
