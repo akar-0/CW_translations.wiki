@@ -82,6 +82,7 @@
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/6230c5b6d190c40016be9520?sel=6230c5b6d190c40016be9520
 * "Help Suzuki pack his coal basket!" https://www.codewars.com/kumite/6230e5da36d9be00484e6d94?sel=6230e5da36d9be00484e6d94
 * "Valid Braces" https://www.codewars.com/kumite/6231870b0954eb00231815b4?sel=6231870b0954eb00231815b4
+* "String Integer Greater-than" https://www.codewars.com/kumite/6231d896be554b0031dfe4e9?sel=6231d896be554b0031dfe4e9
 
 > forks
 * 
