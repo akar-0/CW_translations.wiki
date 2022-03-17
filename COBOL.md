@@ -83,7 +83,6 @@
 * "Help Suzuki pack his coal basket!" https://www.codewars.com/kumite/6230e5da36d9be00484e6d94?sel=6230e5da36d9be00484e6d94
 * "Valid Braces" https://www.codewars.com/kumite/6231870b0954eb00231815b4?sel=6231870b0954eb00231815b4
 * "String Integer Greater-than" https://www.codewars.com/kumite/6231d896be554b0031dfe4e9?sel=6231d896be554b0031dfe4e9
-* "Tetration" https://www.codewars.com/kumite/6232c20325eff400290fd460?sel=6232c20325eff400290fd460
 * ""Center yourself", says the monk." https://www.codewars.com/kumite/6232d604e4fb58002d549c0c?sel=6232d604e4fb58002d549c0c
 * "Sum of pairs" https://www.codewars.com/kumite/6232f916f079cd004acc405f?sel=6232f916f079cd004acc405f
 * "Battle of the characters (Easy)" https://www.codewars.com/kumite/62337e41f079cd002fcc57a6?sel=62337e41f079cd002fcc57a6
