@@ -84,6 +84,7 @@
 * "Valid Braces" https://www.codewars.com/kumite/6231870b0954eb00231815b4?sel=6231870b0954eb00231815b4
 * "String Integer Greater-than" https://www.codewars.com/kumite/6231d896be554b0031dfe4e9?sel=6231d896be554b0031dfe4e9
 * "Tetration" https://www.codewars.com/kumite/6232c20325eff400290fd460?sel=6232c20325eff400290fd460
+* ""Center yourself", says the monk." https://www.codewars.com/kumite/6232d604e4fb58002d549c0c?sel=6232d604e4fb58002d549c0c
 
 > forks
 * 
