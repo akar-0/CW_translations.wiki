@@ -86,6 +86,7 @@
 * "Tetration" https://www.codewars.com/kumite/6232c20325eff400290fd460?sel=6232c20325eff400290fd460
 * ""Center yourself", says the monk." https://www.codewars.com/kumite/6232d604e4fb58002d549c0c?sel=6232d604e4fb58002d549c0c
 * "Sum of pairs" https://www.codewars.com/kumite/6232f916f079cd004acc405f?sel=6232f916f079cd004acc405f
+* "Battle of the characters (Easy)" https://www.codewars.com/kumite/62337e41f079cd002fcc57a6?sel=62337e41f079cd002fcc57a6
 
 > forks
 * 
