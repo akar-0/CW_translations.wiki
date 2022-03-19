@@ -86,7 +86,6 @@
 * "Battle of the characters (Easy)" https://www.codewars.com/kumite/62337e41f079cd002fcc57a6?sel=62337e41f079cd002fcc57a6
 * "Modulus 11 - Check Digit" https://www.codewars.com/kumite/62339122e4fb58002d54bae9?sel=62339122e4fb58002d54bae9
 * "Not very secure" https://www.codewars.com/kumite/62355014be76bc005f078b48?sel=62355014be76bc005f078b48
-* "Conway's Game of Life" https://www.codewars.com/kumite/6235f943e78fea00238fd61f?sel=6235f943e78fea00238fd61f
 
 > forks
 * 
