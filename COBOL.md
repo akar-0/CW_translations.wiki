@@ -88,6 +88,7 @@
 * "Modulus 11 - Check Digit" https://www.codewars.com/kumite/62339122e4fb58002d54bae9?sel=62339122e4fb58002d54bae9
 * "Not very secure" https://www.codewars.com/kumite/62355014be76bc005f078b48?sel=62355014be76bc005f078b48
 * "Prime in numbers" https://www.codewars.com/kumite/62355acbf2a8d20056abc197?sel=62355acbf2a8d20056abc197
+* "Is the King in check ?" https://www.codewars.com/kumite/623572dabe76bc0046078dd6?sel=623572dabe76bc0046078dd6
 
 > forks
 * 
