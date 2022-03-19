@@ -87,6 +87,7 @@
 * "Modulus 11 - Check Digit" https://www.codewars.com/kumite/62339122e4fb58002d54bae9?sel=62339122e4fb58002d54bae9
 * "Not very secure" https://www.codewars.com/kumite/62355014be76bc005f078b48?sel=62355014be76bc005f078b48
 * "Convert PascalCase string into snake_case" https://www.codewars.com/kumite/62363813be76bc004607a716?sel=62363813be76bc004607a716
+* "Convert string to camel case" https://www.codewars.com/kumite/6236425af2a8d20013abe08c?sel=6236425af2a8d20013abe08c
 
 > forks
 * 
