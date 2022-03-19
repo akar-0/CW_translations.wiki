@@ -89,7 +89,7 @@
 * "Convert PascalCase string into snake_case" https://www.codewars.com/kumite/62363813be76bc004607a716?sel=62363813be76bc004607a716
 * "Convert string to camel case" https://www.codewars.com/kumite/6236425af2a8d20013abe08c?sel=6236425af2a8d20013abe08c
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/62364b23f2a8d2003dabe29d?sel=62364b23f2a8d2003dabe29d
-
+* "Typist" translated: https://www.codewars.com/kumite/62365bedbe76bc003907abd5?sel=62365bedbe76bc003907abd5
 > forks
 * 
 
