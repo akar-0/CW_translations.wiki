@@ -1,5 +1,4 @@
 * "Multiplying numbers as strings: Part II" https://www.codewars.com/kumite/62111c7de0bb22003ec97df2?sel=62111c7de0bb22003ec97df2
-* "Are the numbers in order?" https://www.codewars.com/kumite/621765d69b566e000e3ef4fb?sel=621765d69b566e000e3ef4fb
 * "Disguised sequence (II)" https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/discuss/python
 * "Filter Long Words" https://www.codewars.com/kumite/6217b0855985a60016c37657?sel=6217b0855985a60016c37657
 * "Sort two arrays" https://www.codewars.com/kumite/6217bcb367623b0015be0d15?sel=6217bcb367623b0015be0d15
