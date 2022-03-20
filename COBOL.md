@@ -85,6 +85,7 @@
 * "Typist" https://www.codewars.com/kumite/62365bedbe76bc003907abd5?sel=62365bedbe76bc003907abd5
 * "Simple Fun #74: Growing Plant" https://www.codewars.com/kumite/62370ad9e78fea000e8ff4cc?sel=62370ad9e78fea000e8ff4cc
 * "Maximum subarray sum" https://www.codewars.com/kumite/623727adf2a8d2003dabfa2f?sel=623727adf2a8d2003dabfa2f
+* "Tic-Tac-Toe Checker" https://www.codewars.com/kumite/62373c8fbe76bc000f07bfcc?sel=62373c8fbe76bc000f07bfcc
 
 > forks
 * 
