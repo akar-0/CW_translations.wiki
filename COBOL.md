@@ -1,5 +1,4 @@
 * "Multiplying numbers as strings: Part II" https://www.codewars.com/kumite/62111c7de0bb22003ec97df2?sel=62111c7de0bb22003ec97df2
-* "binary pyramid 101" https://www.codewars.com/kumite/62163d11dcbccd00486f537c?sel=62163d11dcbccd00486f537c
 * "Repeated Substring" https://www.codewars.com/kumite/621671d9bd1aca00596cca8c?sel=621671d9bd1aca00596cca8c
 * "Sort Santa's Reindeer" https://www.codewars.com/kumite/62169ed95985a60057c35417?sel=62169ed95985a60057c35417
 * "simple equation reversal" https://www.codewars.com/kumite/6216d80d5985a60057c35bd7?sel=6216d80d5985a60057c35bd7
