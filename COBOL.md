@@ -87,6 +87,7 @@
 * "Maximum subarray sum" https://www.codewars.com/kumite/623727adf2a8d2003dabfa2f?sel=623727adf2a8d2003dabfa2f
 * "Tic-Tac-Toe Checker" https://www.codewars.com/kumite/62373c8fbe76bc000f07bfcc?sel=62373c8fbe76bc000f07bfcc
 * "The Poet And The Pendulum" https://www.codewars.com/kumite/62377adbbe76bc001707c805?sel=62377adbbe76bc001707c805
+* "Jaden Casing Strings" https://www.codewars.com/kumite/62381a64e78fea00649015e2?sel=62381a64e78fea00649015e2
 
 > forks
 * 
