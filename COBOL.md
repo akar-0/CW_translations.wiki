@@ -90,6 +90,7 @@
 * "Jaden Casing Strings" https://www.codewars.com/kumite/62381a64e78fea00649015e2?sel=62381a64e78fea00649015e2
 * "Anagram Detection" https://www.codewars.com/kumite/623865c2f2a8d20013ac1fd6?sel=623865c2f2a8d20013ac1fd6
 * "New Cashier Does Not Know About Space or Shift " https://www.codewars.com/kumite/6238dc9c7a20b20017ea3fe4?sel=6238dc9c7a20b20017ea3fe4
+* "Battleship field validator" https://www.codewars.com/kata/571ec81d7e8954ce1400014f
 
 > forks
 * 
