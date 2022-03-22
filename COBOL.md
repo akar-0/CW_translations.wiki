@@ -92,6 +92,7 @@
 * "New Cashier Does Not Know About Space or Shift " https://www.codewars.com/kumite/6238dc9c7a20b20017ea3fe4?sel=6238dc9c7a20b20017ea3fe4
 * "Battleship field validator" https://www.codewars.com/kata/571ec81d7e8954ce1400014f
 * "The Hashtag Generator" https://www.codewars.com/kumite/623a23d38b8365004aa68f6d?sel=623a23d38b8365004aa68f6d
+* "Gambling Game Joker" https://www.codewars.com/kumite/623a332272df87000e0e1f66?sel=623a332272df87000e0e1f66
 
 > forks
 * 
