@@ -91,6 +91,7 @@
 * "Anagram Detection" https://www.codewars.com/kumite/623865c2f2a8d20013ac1fd6?sel=623865c2f2a8d20013ac1fd6
 * "New Cashier Does Not Know About Space or Shift " https://www.codewars.com/kumite/6238dc9c7a20b20017ea3fe4?sel=6238dc9c7a20b20017ea3fe4
 * "Battleship field validator" https://www.codewars.com/kata/571ec81d7e8954ce1400014f
+* "The Hashtag Generator" https://www.codewars.com/kumite/623a23d38b8365004aa68f6d?sel=623a23d38b8365004aa68f6d
 
 > forks
 * 
