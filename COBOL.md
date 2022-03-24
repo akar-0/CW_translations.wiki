@@ -19,13 +19,9 @@
 * "String incrementer" https://www.codewars.com/kumite/621cede3de40c303fd4e5994?sel=621cede3de40c303fd4e5994
 * "Tribonacci" https://www.codewars.com/kumite/621d217bbdbe48000f814327?sel=621d217bbdbe48000f814327
 * "Extract the domain name from a URL" https://www.codewars.com/kumite/621d598698afab004a28c00e?sel=621d598698afab004a28c00e
-* "Aspect Ratio Cropping - Part 1" https://www.codewars.com/kumite/621e762898afab004a28e743?sel=621e762898afab004a28e743
-* "Parse nice int from char problem" https://www.codewars.com/kumite/621e86c9e45df90066084f53?sel=621e86c9e45df90066084f53
 * "Enumerable Magic #25 - Take the First N Elements" https://www.codewars.com/kumite/621f708d0e88a5000e660417?sel=621f708d0e88a5000e660417
-* "Beginner - Lost Without a Map" https://www.codewars.com/kumite/621f779154f441003fb59fdf?sel=621f779154f441003fb59fdf
 * "Sum of positive" https://www.codewars.com/kumite/621f7b2394d4e30030b99d87?sel=621f7b2394d4e30030b99d87
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
-* "Will you make it?" https://www.codewars.com/kumite/621fec5652dd0c00174149a3?sel=621fec5652dd0c00174149a3
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
