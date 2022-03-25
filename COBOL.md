@@ -1,7 +1,6 @@
 * "Multiplying numbers as strings: Part II" https://www.codewars.com/kumite/62111c7de0bb22003ec97df2?sel=62111c7de0bb22003ec97df2
 * "Disguised sequence (II)" https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/discuss/python
 * "Exes and Ohs" https://www.codewars.com/kumite/6217fa815985a6000ec38388?sel=6217fa815985a6000ec38388
-* "Pyramid Slide Down" https://www.codewars.com/kumite/6218096adcbccd000f6f9a70?sel=6218096adcbccd000f6f9a70
 * "A Man and his Umbrellas" https://www.codewars.com/kumite/6218f51967623b0052be31b1?sel=6218f51967623b0052be31b1
 * "Valid Chess Moves" https://www.codewars.com/kumite/62195e3667623b001fbe443e?sel=62195e3667623b001fbe443e
 * "Divided We Stand" https://www.codewars.com/kumite/621978f55985a60064c3b3a1?sel=621978f55985a60064c3b3a1
