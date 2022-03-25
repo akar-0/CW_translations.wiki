@@ -92,7 +92,7 @@
 * "Detect Pangram" https://www.codewars.com/kumite/623b8723b30f0e0041a477e7?sel=623b8723b30f0e0041a477e7
 
 > forks
-*  https://www.codewars.com/kumite/623c94537c262c003e7adc66?sel=623d614071064200288f573a
+* 
 
 > dfhwze translations
 * "Simple Fun #354: Lonely Frog III (6 kyu)" https://www.codewars.com/kumite/62067e160619d30030bc722f?sel=62067e160619d30030bc722f
