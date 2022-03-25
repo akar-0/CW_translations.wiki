@@ -89,7 +89,6 @@
 * "Gambling Game Joker" https://www.codewars.com/kumite/623a332272df87000e0e1f66?sel=623a332272df87000e0e1f66
 * "Reverse every other word in the string" https://www.codewars.com/kumite/623b7cf3e8d3bf0049b07bf1?sel=623b7cf3e8d3bf0049b07bf1
 * "Detect Pangram" https://www.codewars.com/kumite/623b8723b30f0e0041a477e7?sel=623b8723b30f0e0041a477e7
-* "How many pages in a book?" https://www.codewars.com/kumite/623dfb6d1c70c10017235ae3?sel=623dfb6d1c70c10017235ae3
 * "Parse a linked list from a string" https://www.codewars.com/kumite/623d661e4cc8d800315d41ef?sel=623e1b4f6435cf003a50fd3f
 
 > forks
