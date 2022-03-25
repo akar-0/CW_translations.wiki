@@ -91,7 +91,6 @@
 * "Gambling Game Joker" https://www.codewars.com/kumite/623a332272df87000e0e1f66?sel=623a332272df87000e0e1f66
 * "Reverse every other word in the string" https://www.codewars.com/kumite/623b7cf3e8d3bf0049b07bf1?sel=623b7cf3e8d3bf0049b07bf1
 * "Detect Pangram" https://www.codewars.com/kumite/623b8723b30f0e0041a477e7?sel=623b8723b30f0e0041a477e7
-* "Merge two sorted arrays into one" https://www.codewars.com/kumite/623c94537c262c003e7adc66?sel=623c94537c262c003e7adc66
 
 > forks
 *  https://www.codewars.com/kumite/623c94537c262c003e7adc66?sel=623d614071064200288f573a
