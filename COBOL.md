@@ -1,5 +1,4 @@
 * "Disguised sequence (II)" https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/discuss/python
-* "Sort with a sorting array" https://www.codewars.com/kumite/6219f0fe6a8e620024f90576?sel=6219f0fe6a8e620024f90576
 * "Last digit of a large number" https://www.codewars.com/kumite/621a03b98a729a00172fb078?sel=621a03b98a729a00172fb078
 * "Thinking & Testing : How many "word"?" https://www.codewars.com/kumite/621a3c5e6a8e620017f90fef?sel=621a3c5e6a8e620017f90fef
 * "Determine the date by the day number" https://www.codewars.com/kumite/621aaa868a729a00242fc74a?sel=621aaa868a729a00242fc74a
