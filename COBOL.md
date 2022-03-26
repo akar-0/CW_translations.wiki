@@ -81,6 +81,7 @@
 * "Simple Interest and Compound Interest" https://www.codewars.com/kumite/623f513958ad06002563eb21?sel=623f513958ad06002563eb21
 * "Decibel Scale" https://www.codewars.com/kumite/623f5dbc58ad06003263ee60?sel=623f5dbc58ad06003263ee60
 * "Alphabetical Grid" https://www.codewars.com/kumite/623f69a158ad06001063f10c?sel=623f69a158ad06001063f10c
+* "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/623f7ad8faee90003d282eff?sel=623f7ad8faee90003d282eff
 
 > forks
 * 
