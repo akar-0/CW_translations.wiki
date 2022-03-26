@@ -81,7 +81,6 @@
 * "Detect Pangram" https://www.codewars.com/kumite/623b8723b30f0e0041a477e7?sel=623b8723b30f0e0041a477e7
 * "Parse a linked list from a string" https://www.codewars.com/kumite/623d661e4cc8d800315d41ef?sel=623e1b4f6435cf003a50fd3f
 * "The observed PIN" https://www.codewars.com/kumite/62386f94f2a8d2000eac23e2?sel=62386f94f2a8d2000eac23e2
-* "Find the first non-consecutive number" https://www.codewars.com/kumite/623f1b0c6c8469004c81baba?sel=623f1b0c6c8469004c81baba
 
 > forks
 * 
