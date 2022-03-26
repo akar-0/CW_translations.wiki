@@ -1,4 +1,4 @@
-* "Disguised sequence (II)" https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/discuss/python
+* "Disguised sequence (II)" https://www.codewars.com/kumite/62178dff5985a60057c37303?sel=62178dff5985a60057c37303
 * "Friday the 13ths" https://www.codewars.com/kumite/621bfb234b5cb500650da3f5?sel=621bfb234b5cb500650da3f5
 * "String incrementer" https://www.codewars.com/kumite/621cede3de40c303fd4e5994?sel=621cede3de40c303fd4e5994
 * "Tribonacci" https://www.codewars.com/kumite/621d217bbdbe48000f814327?sel=621d217bbdbe48000f814327
