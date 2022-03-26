@@ -80,6 +80,7 @@
 * "Large Factorials" https://www.codewars.com/kumite/623f360b45722700105bcc0d?sel=623f360b45722700105bcc0d
 * "Simple Interest and Compound Interest" https://www.codewars.com/kumite/623f513958ad06002563eb21?sel=623f513958ad06002563eb21
 * "Decibel Scale" https://www.codewars.com/kumite/623f5dbc58ad06003263ee60?sel=623f5dbc58ad06003263ee60
+* "Alphabetical Grid" https://www.codewars.com/kumite/623f69a158ad06001063f10c?sel=623f69a158ad06001063f10c
 
 > forks
 * 
