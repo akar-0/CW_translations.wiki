@@ -1,5 +1,4 @@
 * "Disguised sequence (II)" https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/discuss/python
-* "Determine the date by the day number" https://www.codewars.com/kumite/621aaa868a729a00242fc74a?sel=621aaa868a729a00242fc74a
 * "Valid Parentheses" https://www.codewars.com/kumite/621ac3f1ed37430067df187f?sel=621ac3f1ed37430067df187f
 *"Friday the 13ths" https://www.codewars.com/kumite/621bfb234b5cb500650da3f5?sel=621bfb234b5cb500650da3f5
 * "String incrementer" https://www.codewars.com/kumite/621cede3de40c303fd4e5994?sel=621cede3de40c303fd4e5994
