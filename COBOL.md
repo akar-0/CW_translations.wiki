@@ -1,5 +1,4 @@
 * "Disguised sequence (II)" https://www.codewars.com/kata/56fe17fcc25bf3e19a000292/discuss/python
-* "Valid Chess Moves" https://www.codewars.com/kumite/62195e3667623b001fbe443e?sel=62195e3667623b001fbe443e
 * "Divided We Stand" https://www.codewars.com/kumite/621978f55985a60064c3b3a1?sel=621978f55985a60064c3b3a1
 * "Day of the Year" https://www.codewars.com/kumite/6219888f5985a6004ac3b198?sel=6219888f5985a6004ac3b198
 * "List of Presents" https://www.codewars.com/kumite/6219a00ddcbccd00246fcba9?sel=6219a00ddcbccd00246fcba9
