@@ -5,7 +5,6 @@
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
 * "Freudian translator " https://www.codewars.com/kumite/622384182fc0c7003e079108?sel=622384182fc0c7003e079108
 * "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
-* "Numerical Palindrome #4" https://www.codewars.com/kumite/62257cae74551c0016dcff2e?sel=62257cae74551c0016dcff2e
 * "Numerical Palindrome #5" https://www.codewars.com/kata/58e26b5d92d04c7a4f00020a/discuss/javascript
 * "Lario and Muigi Pipe Problem" https://www.codewars.com/kumite/6225f7254d2eff0063a77299?sel=6225f7254d2eff0063a77299
 * "Basics 10: Shifting Bits, left...?"  https://www.codewars.com/kumite/6226dcad248ce1003ecdc3f7?sel=6226dcad248ce1003ecdc3f7
