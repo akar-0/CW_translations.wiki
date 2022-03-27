@@ -1,6 +1,4 @@
 * "Disguised sequence (II)" https://www.codewars.com/kumite/62178dff5985a60057c37303?sel=62178dff5985a60057c37303
-* "Extract the domain name from a URL" https://www.codewars.com/kumite/621d598698afab004a28c00e?sel=621d598698afab004a28c00e
-* "Enumerable Magic #25 - Take the First N Elements" https://www.codewars.com/kumite/621f708d0e88a5000e660417?sel=621f708d0e88a5000e660417
 * "Sum of positive" https://www.codewars.com/kumite/621f7b2394d4e30030b99d87?sel=621f7b2394d4e30030b99d87
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
