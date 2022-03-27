@@ -5,7 +5,6 @@
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
 * "Freudian translator " https://www.codewars.com/kumite/622384182fc0c7003e079108?sel=622384182fc0c7003e079108
 * "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
-* "If you can't sleep, just count sheep!!" https://www.codewars.com/kumite/622573014d2eff004ea762e1?sel=622573014d2eff004ea762e1
 * "Numerical Palindrome #4" https://www.codewars.com/kumite/62257cae74551c0016dcff2e?sel=62257cae74551c0016dcff2e
 * "Numerical Palindrome #1" https://www.codewars.com/kumite/6225817a4d2eff0011a764ee?sel=6225817a4d2eff0011a764ee
 * "Numerical Palindrome #2 " https://www.codewars.com/kumite/6225a5294d2eff004ea76598?sel=6225a5294d2eff004ea76598
