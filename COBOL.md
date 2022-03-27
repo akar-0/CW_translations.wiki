@@ -5,7 +5,6 @@
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
 * "Freudian translator " https://www.codewars.com/kumite/622384182fc0c7003e079108?sel=622384182fc0c7003e079108
 * "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
-* "Area of largest rectangle in grid" https://www.codewars.com/kumite/6223e52ce974d2005c7997c6?sel=6223e52ce974d2005c7997c6
 * "T.T.T.10: The largest square" https://www.codewars.com/kumite/622403b72fc0c7000f07a2b7?sel=622403b72fc0c7000f07a2b7
 * "If you can't sleep, just count sheep!!" https://www.codewars.com/kumite/622573014d2eff004ea762e1?sel=622573014d2eff004ea762e1
 * "Numerical Palindrome #4" https://www.codewars.com/kumite/62257cae74551c0016dcff2e?sel=62257cae74551c0016dcff2e
