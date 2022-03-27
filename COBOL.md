@@ -62,6 +62,7 @@
 * "Alphabetical Grid" https://www.codewars.com/kumite/623f69a158ad06001063f10c?sel=623f69a158ad06001063f10c
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/623f7ad8faee90003d282eff?sel=623f7ad8faee90003d282eff
 * "Reverse or Rotate" https://www.codewars.com/kumite/6240423858ad060010640851?sel=6240423858ad060010640851
+* "Ping Pong" https://www.codewars.com/kumite/62405ab96c8469003281d8de?sel=62405ab96c8469003281d8de
 
 > forks
 * 
