@@ -1,4 +1,5 @@
 * "Disguised sequence (II)" https://www.codewars.com/kumite/62178dff5985a60057c37303?sel=62178dff5985a60057c37303
+* "Extract the domain name from a URL" https://www.codewars.com/kumite/621d598698afab004a28c00e?sel=621d598698afab004a28c00e
 * "Enumerable Magic #25 - Take the First N Elements" https://www.codewars.com/kumite/621f708d0e88a5000e660417?sel=621f708d0e88a5000e660417
 * "Sum of positive" https://www.codewars.com/kumite/621f7b2394d4e30030b99d87?sel=621f7b2394d4e30030b99d87
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
@@ -75,6 +76,7 @@
 * "Large Factorials" https://www.codewars.com/kumite/623f360b45722700105bcc0d?sel=623f360b45722700105bcc0d
 * "Alphabetical Grid" https://www.codewars.com/kumite/623f69a158ad06001063f10c?sel=623f69a158ad06001063f10c
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/623f7ad8faee90003d282eff?sel=623f7ad8faee90003d282eff
+* "Remove All The Marked Elements of a List" https://www.codewars.com/kumite/6240235558ad060032640427?sel=6240235558ad060032640427
 
 > forks
 * https://www.codewars.com/kumite/623f513958ad06002563eb21?sel=623f513958ad06002563eb21
