@@ -81,7 +81,7 @@
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/623f7ad8faee90003d282eff?sel=623f7ad8faee90003d282eff
 
 > forks
-* 
+* https://www.codewars.com/kumite/623f513958ad06002563eb21?sel=623f513958ad06002563eb21
 
 > dfhwze translations
 * "Simple Fun #354: Lonely Frog III (6 kyu)" https://www.codewars.com/kumite/62067e160619d30030bc722f?sel=62067e160619d30030bc722f
