@@ -6,7 +6,6 @@
 * "Freudian translator " https://www.codewars.com/kumite/622384182fc0c7003e079108?sel=622384182fc0c7003e079108
 * "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
 * "Numerical Palindrome #4" https://www.codewars.com/kumite/62257cae74551c0016dcff2e?sel=62257cae74551c0016dcff2e
-* "Numerical Palindrome #3 " https://www.codewars.com/kumite/6225aa344d2eff0063a76648?sel=6225aa344d2eff0063a76648
 * "Numerical Palindrome #3.5" https://www.codewars.com/kumite/6225b007d1931400239752da?sel=6225b007d1931400239752da
 * "Numerical Palindrome #5" https://www.codewars.com/kata/58e26b5d92d04c7a4f00020a/discuss/javascript
 * "Lario and Muigi Pipe Problem" https://www.codewars.com/kumite/6225f7254d2eff0063a77299?sel=6225f7254d2eff0063a77299
