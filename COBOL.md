@@ -79,7 +79,7 @@
 * "Remove All The Marked Elements of a List" https://www.codewars.com/kumite/6240235558ad060032640427?sel=6240235558ad060032640427
 
 > forks
-* https://www.codewars.com/kumite/623f513958ad06002563eb21?sel=623f513958ad06002563eb21
+* 
 
 > dfhwze translations
 * "Simple Fun #354: Lonely Frog III (6 kyu)" https://www.codewars.com/kumite/62067e160619d30030bc722f?sel=62067e160619d30030bc722f
