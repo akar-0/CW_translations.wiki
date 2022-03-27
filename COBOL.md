@@ -1,5 +1,4 @@
 * "Disguised sequence (II)" https://www.codewars.com/kumite/62178dff5985a60057c37303?sel=62178dff5985a60057c37303
-* "String incrementer" https://www.codewars.com/kumite/621cede3de40c303fd4e5994?sel=621cede3de40c303fd4e5994
 * "Tribonacci" https://www.codewars.com/kumite/621d217bbdbe48000f814327?sel=621d217bbdbe48000f814327
 * "Extract the domain name from a URL" https://www.codewars.com/kumite/621d598698afab004a28c00e?sel=621d598698afab004a28c00e
 * "Enumerable Magic #25 - Take the First N Elements" https://www.codewars.com/kumite/621f708d0e88a5000e660417?sel=621f708d0e88a5000e660417
