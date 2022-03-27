@@ -1,5 +1,4 @@
 * "Disguised sequence (II)" https://www.codewars.com/kumite/62178dff5985a60057c37303?sel=62178dff5985a60057c37303
-* "Sum of positive" https://www.codewars.com/kumite/621f7b2394d4e30030b99d87?sel=621f7b2394d4e30030b99d87
 * "Convert a string to an array" https://www.codewars.com/kumite/621fa7b154f4410065b5a6ba?sel=621fa7b154f4410065b5a6ba
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
