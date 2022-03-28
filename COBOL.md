@@ -59,7 +59,6 @@
 * "Parse a linked list from a string" https://www.codewars.com/kumite/623d661e4cc8d800315d41ef?sel=623e1b4f6435cf003a50fd3f
 * "The observed PIN" https://www.codewars.com/kumite/62386f94f2a8d2000eac23e2?sel=62386f94f2a8d2000eac23e2
 * "Large Factorials" https://www.codewars.com/kumite/623f360b45722700105bcc0d?sel=623f360b45722700105bcc0d
-* "Alphabetical Grid" https://www.codewars.com/kumite/623f69a158ad06001063f10c?sel=623f69a158ad06001063f10c
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/623f7ad8faee90003d282eff?sel=623f7ad8faee90003d282eff
 * "Reverse or Rotate" https://www.codewars.com/kumite/6240423858ad060010640851?sel=6240423858ad060010640851
 * "Ping Pong" https://www.codewars.com/kumite/62405ab96c8469003281d8de?sel=62405ab96c8469003281d8de
