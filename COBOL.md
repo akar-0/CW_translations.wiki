@@ -64,6 +64,7 @@
 * "Ping Pong" https://www.codewars.com/kumite/62405ab96c8469003281d8de?sel=62405ab96c8469003281d8de
 * "Merged String Checker" https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=62407e4a45722700255bf4fc
 * "Basic Mathematical Operations" https://www.codewars.com/kumite/6242a611a8fca9004a469eaa?sel=6242a611a8fca9004a469eaa
+* "Cross Product of Vectors" https://www.codewars.com/kumite/6243295da8fca9003d46b576?sel=6243295da8fca9003d46b576
 
 > forks
 * 
