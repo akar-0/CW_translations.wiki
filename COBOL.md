@@ -1,4 +1,3 @@
-* "Disguised sequence (II)" https://www.codewars.com/kumite/62178dff5985a60057c37303?sel=62178dff5985a60057c37303
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "The Cantor ternary set" https://www.codewars.com/kumite/62223b3921816f00514ae7bd?sel=62223b3921816f00514ae7bd
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
