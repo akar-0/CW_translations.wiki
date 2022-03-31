@@ -66,6 +66,7 @@
 * "Basic Mathematical Operations" https://www.codewars.com/kumite/6242a611a8fca9004a469eaa?sel=6242a611a8fca9004a469eaa
 * "Cross Product of Vectors" https://www.codewars.com/kumite/6243295da8fca9003d46b576?sel=6243295da8fca9003d46b576
 * "Conways game of life on a toroidal array" https://www.codewars.com/kumite/6245277f58ad06001864b4ba?sel=6245277f58ad06001864b4ba
+* "Pete, the baker" https://www.codewars.com/kumite/62453fb6a8fca9005746fe08?sel=62453fb6a8fca9005746fe08
 
 > forks
 * 
