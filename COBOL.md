@@ -65,6 +65,7 @@
 * "Merged String Checker" https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=62407e4a45722700255bf4fc
 * "Basic Mathematical Operations" https://www.codewars.com/kumite/6242a611a8fca9004a469eaa?sel=6242a611a8fca9004a469eaa
 * "Cross Product of Vectors" https://www.codewars.com/kumite/6243295da8fca9003d46b576?sel=6243295da8fca9003d46b576
+* "Conways game of life on a toroidal array" https://www.codewars.com/kumite/6245277f58ad06001864b4ba?sel=6245277f58ad06001864b4ba
 
 > forks
 * 
