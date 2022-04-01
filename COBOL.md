@@ -66,6 +66,7 @@
 * "Cross Product of Vectors" https://www.codewars.com/kumite/6243295da8fca9003d46b576?sel=6243295da8fca9003d46b576
 * "Conways game of life on a toroidal array" https://www.codewars.com/kumite/6245277f58ad06001864b4ba?sel=6245277f58ad06001864b4ba
 * "Pete, the baker" https://www.codewars.com/kumite/62453fb6a8fca9005746fe08?sel=62453fb6a8fca9005746fe08
+* "Frank's Sticky Calculator " https://www.codewars.com/kumite/6247213d40005b003d0f0e44?sel=6247213d40005b003d0f0e44
 
 > forks
 * 
