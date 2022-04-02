@@ -71,6 +71,4 @@
 * 
 
 > dfhwze translations
-* "Simple Fun #354: Lonely Frog III (6 kyu)" https://www.codewars.com/kumite/62067e160619d30030bc722f?sel=62067e160619d30030bc722f
-
-
+* 
