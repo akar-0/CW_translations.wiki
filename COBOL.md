@@ -1,7 +1,6 @@
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
-* "Freudian translator " https://www.codewars.com/kumite/622384182fc0c7003e079108?sel=622384182fc0c7003e079108
 * "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
 * "Lario and Muigi Pipe Problem" https://www.codewars.com/kumite/6225f7254d2eff0063a77299?sel=6225f7254d2eff0063a77299
 * "Basics 10: Shifting Bits, left...?"  https://www.codewars.com/kumite/6226dcad248ce1003ecdc3f7?sel=6226dcad248ce1003ecdc3f7
