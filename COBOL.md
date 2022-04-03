@@ -69,7 +69,6 @@
 * "Convert ISBN-10 to ISBN-13" https://www.codewars.com/kumite/624974fda8fca9003d477351?sel=624974fda8fca9003d477351
 
 > forks
-* https://www.codewars.com/kumite/623f69a158ad06001063f10c?sel=6249594858ad06b6c6648acc
 * https://www.codewars.com/kumite/6225f33874551c003ddd0db8?sel=62495c2d58ad060010654d4b
 
 > dfhwze translations
