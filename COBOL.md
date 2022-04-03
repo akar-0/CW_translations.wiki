@@ -64,6 +64,7 @@
 
 > forks
 * https://www.codewars.com/kumite/6225f33874551c003ddd0db8?sel=62495c2d58ad060010654d4b
+* https://www.codewars.com/kumite/623dfb6d1c70c10017235ae3?sel=6249da8722c354004b0f7294
 
 > dfhwze translations
 * 
