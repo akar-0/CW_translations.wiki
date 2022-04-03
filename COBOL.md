@@ -68,7 +68,7 @@
 * "Frank's Sticky Calculator " https://www.codewars.com/kumite/6247213d40005b003d0f0e44?sel=6247213d40005b003d0f0e44
 
 > forks
-* 
+* https://www.codewars.com/kumite/623f69a158ad06001063f10c?sel=6249594858ad06b6c6648acc
 
 > dfhwze translations
 * 
