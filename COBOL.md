@@ -2,7 +2,6 @@
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
 * "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
-* "Lario and Muigi Pipe Problem" https://www.codewars.com/kumite/6225f7254d2eff0063a77299?sel=6225f7254d2eff0063a77299
 * "Basics 10: Shifting Bits, left...?"  https://www.codewars.com/kumite/6226dcad248ce1003ecdc3f7?sel=6226dcad248ce1003ecdc3f7
 * "Give me a Diamond" https://www.codewars.com/kumite/6226e7102bd7a20058cdb10e?sel=6226e7102bd7a20058cdb10e
 * "Simple Fun #266: K Bits Digits" https://www.codewars.com/kumite/6226fc602bd7a21a60cdaff2?sel=6226fc602bd7a21a60cdaff2
