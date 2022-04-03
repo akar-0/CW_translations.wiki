@@ -3,7 +3,6 @@
 * "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
 * "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
 * "Simple Fun #266: K Bits Digits" https://www.codewars.com/kumite/6226fc602bd7a21a60cdaff2?sel=6226fc602bd7a21a60cdaff2
-* "Enumerable Magic #20 - Cascading Subsets" https://www.codewars.com/kumite/62274a03f6c169000e79f768?sel=62274a03f6c169000e79f768
 * "Alphabet symmetry" https://www.codewars.com/kumite/62285717d207f6006587fee0?sel=62285717d207f6006587fee0
 * "Binomial Expansion" https://www.codewars.com/kumite/6228937566b26a0064b9e9fb?sel=6228937566b26a0064b9e9fb
 * "Arabian String" https://www.codewars.com/kumite/62293921d207f60065882396?sel=62293921d207f60065882396
