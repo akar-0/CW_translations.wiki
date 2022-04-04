@@ -61,6 +61,7 @@
 * "Pete, the baker" https://www.codewars.com/kumite/62453fb6a8fca9005746fe08?sel=62453fb6a8fca9005746fe08
 * "Frank's Sticky Calculator " https://www.codewars.com/kumite/6247213d40005b003d0f0e44?sel=6247213d40005b003d0f0e44
 * "Convert ISBN-10 to ISBN-13" https://www.codewars.com/kumite/624974fda8fca9003d477351?sel=624974fda8fca9003d477351
+* "ISBN-10 Validation" https://www.codewars.com/kumite/624b1d6722c35400570faa05?sel=624b1d6722c35400570faa05
 
 > forks
 * 
