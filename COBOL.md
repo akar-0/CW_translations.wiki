@@ -66,6 +66,7 @@
 * "Find the middle element" https://www.codewars.com/kumite/624c1efea686cf00582cc671?sel=624c1efea686cf00582cc671
 * "Find the capitals" https://www.codewars.com/kumite/624c271020938b0024326bbd?sel=624c271020938b0024326bbd
 * "Removing Elements" https://www.codewars.com/kumite/624c662d529f2a0045ef1164?sel=624c662d529f2a0045ef1164
+* "ASCII letters from Number" https://www.codewars.com/kumite/624c709866c14900584fc51b?sel=624c709866c14900584fc51b
 
 > forks
 * 
