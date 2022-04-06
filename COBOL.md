@@ -70,6 +70,7 @@
 * "Binary Representation of an Integer" https://www.codewars.com/kumite/624cff19c0da4c003e4b3892?sel=624cff19c0da4c003e4b3892
 * "Float Precision" https://www.codewars.com/kumite/624d09ce48a8be0050ec058f?sel=624d09ce48a8be0050ec058f
 * "Find Multiples of a Number" https://www.codewars.com/kumite/624d10d53e1d7b0024585b6e?sel=624d10d53e1d7b0024585b6e
+* "Credit Card Mask" https://www.codewars.com/kumite/624d1e2cc0da4c00174b3aed?sel=624d1e2cc0da4c00174b3aed
 
 > forks
 * 
