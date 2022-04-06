@@ -68,6 +68,7 @@
 * "Removing Elements" https://www.codewars.com/kumite/624c662d529f2a0045ef1164?sel=624c662d529f2a0045ef1164
 * "ASCII letters from Number" https://www.codewars.com/kumite/624c709866c14900584fc51b?sel=624c709866c14900584fc51b
 * "Binary Representation of an Integer" https://www.codewars.com/kumite/624cff19c0da4c003e4b3892?sel=624cff19c0da4c003e4b3892
+* "Float Precision" https://www.codewars.com/kumite/624d09ce48a8be0050ec058f?sel=624d09ce48a8be0050ec058f
 
 > forks
 * 
