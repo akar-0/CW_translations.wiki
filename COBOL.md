@@ -74,7 +74,7 @@
 * "Insert dashes" https://www.codewars.com/kumite/624de0b67ee0d2001e7ad2cb?sel=624de0b67ee0d2001e7ad2cb
 
 > forks
-* 
+* https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=624de9f43e1d7b000f587d2a
 
 > dfhwze translations
 * 
