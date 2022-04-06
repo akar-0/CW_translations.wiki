@@ -67,6 +67,7 @@
 * "Find the capitals" https://www.codewars.com/kumite/624c271020938b0024326bbd?sel=624c271020938b0024326bbd
 * "Removing Elements" https://www.codewars.com/kumite/624c662d529f2a0045ef1164?sel=624c662d529f2a0045ef1164
 * "ASCII letters from Number" https://www.codewars.com/kumite/624c709866c14900584fc51b?sel=624c709866c14900584fc51b
+* "Binary Representation of an Integer" https://www.codewars.com/kumite/624cff19c0da4c003e4b3892?sel=624cff19c0da4c003e4b3892
 
 > forks
 * 
