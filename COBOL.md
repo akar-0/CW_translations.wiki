@@ -74,6 +74,7 @@
 * "Insert dashes" https://www.codewars.com/kumite/624de0b67ee0d2001e7ad2cb?sel=624de0b67ee0d2001e7ad2cb
 * "Stringy strings" https://www.codewars.com/kumite/624deb503e1d7b0024587f64?sel=624deb503e1d7b0024587f64
 * "Find the nth Digit of a Number" https://www.codewars.com/kumite/624df1897ee0d2001e7ad583?sel=624df1897ee0d2001e7ad583
+* "String cleaning" https://www.codewars.com/kata/57e1e61ba396b3727c000251/discuss/c
 
 > forks
 * https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=624de9f43e1d7b000f587d2a
