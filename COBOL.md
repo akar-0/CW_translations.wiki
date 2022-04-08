@@ -78,6 +78,7 @@
 * "Number-Star ladder" https://www.codewars.com/kumite/624f18f048a8be0065ec5378?sel=624f18f048a8be0065ec5378
 * "Fun with lists: indexOf" https://www.codewars.com/kumite/624f0506881dac004a73dc35?sel=624f0506881dac004a73dc35
 * "Linked Lists - Get Nth Node" https://www.codewars.com/kumite/61e915c207b3ee47b90e0f40?sel=61e915c207b3ee47b90e0f40
+* "Fun with lists: LastIndexOf" https://www.codewars.com/kumite/6250107d06823f00317c2ab6?sel=6250107d06823f00317c2ab6
 
 > forks
 * https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=624de9f43e1d7b000f587d2a
