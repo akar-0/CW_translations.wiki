@@ -76,6 +76,7 @@
 * "Find the nth Digit of a Number" https://www.codewars.com/kumite/624df1897ee0d2001e7ad583?sel=624df1897ee0d2001e7ad583
 * "ASCII Shift Encryption/Decryption" https://www.codewars.com/kumite/624ec5bd48a8be003eec4b34?sel=624ec5bd48a8be003eec4b34
 * "Number-Star ladder" https://www.codewars.com/kumite/624f18f048a8be0065ec5378?sel=624f18f048a8be0065ec5378
+* "Fun with lists: indexOf" https://www.codewars.com/kumite/624f0506881dac004a73dc35?sel=624f0506881dac004a73dc35
 
 > forks
 * https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=624de9f43e1d7b000f587d2a
