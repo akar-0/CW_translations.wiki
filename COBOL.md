@@ -81,6 +81,7 @@
 * "Fun with lists: LastIndexOf" https://www.codewars.com/kumite/6250107d06823f00317c2ab6?sel=6250107d06823f00317c2ab6
 * "Playing with passphrases" https://www.codewars.com/kumite/6251451d983b3500238fd7d5?sel=6251451d983b3500238fd7d5
 * "Dead Ants" https://www.codewars.com/kumite/62515764983b3500168fd971?sel=62515764983b3500168fd971
+* "makeBackronym" https://www.codewars.com/kumite/62516ef06bd6e80048b8dc23?sel=62516ef06bd6e80048b8dc23
 
 > forks
 * https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=624de9f43e1d7b000f587d2a
