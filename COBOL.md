@@ -83,6 +83,7 @@
 * "Dead Ants" https://www.codewars.com/kumite/62515764983b3500168fd971?sel=62515764983b3500168fd971
 * "makeBackronym" https://www.codewars.com/kumite/62516ef06bd6e80048b8dc23?sel=62516ef06bd6e80048b8dc23
 * "RGB To Hex Conversion" https://www.codewars.com/kumite/625182a441fde900657bb74e?sel=625182a441fde900657bb74e
+* "Calculate Parity bit!" https://www.codewars.com/kumite/62519e2141fde9004b7bb986?sel=62519e2141fde9004b7bb986
 
 > forks
 * https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=624de9f43e1d7b000f587d2a
