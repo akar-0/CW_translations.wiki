@@ -80,6 +80,7 @@
 * "Linked Lists - Get Nth Node" https://www.codewars.com/kumite/61e915c207b3ee47b90e0f40?sel=61e915c207b3ee47b90e0f40
 * "Fun with lists: LastIndexOf" https://www.codewars.com/kumite/6250107d06823f00317c2ab6?sel=6250107d06823f00317c2ab6
 * "Playing with passphrases" https://www.codewars.com/kumite/6251451d983b3500238fd7d5?sel=6251451d983b3500238fd7d5
+* "Dead Ants" https://www.codewars.com/kumite/62515764983b3500168fd971?sel=62515764983b3500168fd971
 
 > forks
 * https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=624de9f43e1d7b000f587d2a
