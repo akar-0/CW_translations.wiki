@@ -88,7 +88,6 @@
 * "ATM" https://www.codewars.com/kumite/6252961d6bd6e8000fb8fe77?sel=6252961d6bd6e8000fb8fe77
 * "Name Shuffler" https://www.codewars.com/kumite/62529afe6bd6e80048b9011f?sel=62529afe6bd6e80048b9011f
 * "Dropcaps" https://www.codewars.com/kumite/6252b5726bd6e80039b903c9?sel=6252b5726bd6e80039b903c9
-* "Maximum Length Difference" https://www.codewars.com/kumite/6252c291629507b6b8043aaf?sel=6252c291629507b6b8043aaf
 * "Write Number in Expanded Form" https://www.codewars.com/kumite/6252d1036bd6e80039b90878?sel=6252d1036bd6e80039b90878
 * "String Merge!" https://www.codewars.com/kumite/6252d87b82160a000f7dbbf5?sel=6252d87b82160a000f7dbbf5
 
