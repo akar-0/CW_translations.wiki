@@ -85,6 +85,7 @@
 * "RGB To Hex Conversion" https://www.codewars.com/kumite/625182a441fde900657bb74e?sel=625182a441fde900657bb74e
 * "Calculate Parity bit!" https://www.codewars.com/kumite/62519e2141fde9004b7bb986?sel=62519e2141fde9004b7bb986
 * "Convert Integer to Binary" https://www.codewars.com/kumite/6251af6c983b3500648fe855?sel=6251af6c983b3500648fe855
+* "ATM" https://www.codewars.com/kumite/6252961d6bd6e8000fb8fe77?sel=6252961d6bd6e8000fb8fe77
 
 > forks
 * https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=624de9f43e1d7b000f587d2a
