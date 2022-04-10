@@ -90,7 +90,7 @@
 * "Dropcaps" https://www.codewars.com/kumite/6252b5726bd6e80039b903c9?sel=6252b5726bd6e80039b903c9
 
 > forks
-* https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=624de9f43e1d7b000f587d2a
+* 
 
 > dfhwze translations
 * 
