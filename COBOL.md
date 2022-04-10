@@ -77,7 +77,6 @@
 * "ASCII Shift Encryption/Decryption" https://www.codewars.com/kumite/624ec5bd48a8be003eec4b34?sel=624ec5bd48a8be003eec4b34
 * "Number-Star ladder" https://www.codewars.com/kumite/624f18f048a8be0065ec5378?sel=624f18f048a8be0065ec5378
 * "Fun with lists: indexOf" https://www.codewars.com/kumite/624f0506881dac004a73dc35?sel=624f0506881dac004a73dc35
-* "Linked Lists - Get Nth Node" https://www.codewars.com/kumite/61e915c207b3ee47b90e0f40?sel=61e915c207b3ee47b90e0f40
 * "Fun with lists: LastIndexOf" https://www.codewars.com/kumite/6250107d06823f00317c2ab6?sel=6250107d06823f00317c2ab6
 * "Playing with passphrases" https://www.codewars.com/kumite/6251451d983b3500238fd7d5?sel=6251451d983b3500238fd7d5
 * "Dead Ants" https://www.codewars.com/kumite/62515764983b3500168fd971?sel=62515764983b3500168fd971
