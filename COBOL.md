@@ -90,6 +90,7 @@
 * "Write Number in Expanded Form" https://www.codewars.com/kumite/6252d1036bd6e80039b90878?sel=6252d1036bd6e80039b90878
 * "String Merge!" https://www.codewars.com/kumite/6252d87b82160a000f7dbbf5?sel=6252d87b82160a000f7dbbf5
 * "Sum up the random string" https://www.codewars.com/kumite/6252f142629507b675043bc2?sel=6252f142629507b675043bc2
+* "Binary Tree Search (not BST)" https://www.codewars.com/kumite/62540d9de5b26d0030426358?sel=62540d9de5b26d0030426358
 
 > forks
 * 
