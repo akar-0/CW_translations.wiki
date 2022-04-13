@@ -93,6 +93,7 @@
 * "Binary Tree Search (not BST)" https://www.codewars.com/kumite/62540d9de5b26d0030426358?sel=62540d9de5b26d0030426358
 * "Short Long Short" https://www.codewars.com/kumite/625664c5ea4e7f003079f909?sel=625664c5ea4e7f003079f909
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62566ff5db61150063617fba?sel=62566ff5db61150063617fba
+* "Write out numbers" https://www.codewars.com/kumite/6256d143ea4e7f00577a046f?sel=6256d143ea4e7f00577a046f
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
