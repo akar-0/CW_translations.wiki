@@ -95,7 +95,8 @@
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62566ff5db61150063617fba?sel=62566ff5db61150063617fba
 
 > forks
-* 
+* https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
+* https://www.codewars.com/kumite/61af4b583a27fa001bffa379?sel=6256798bc548fa000f9b6966
 
 > dfhwze translations
 * 
