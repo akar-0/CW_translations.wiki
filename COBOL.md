@@ -95,6 +95,7 @@
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62566ff5db61150063617fba?sel=62566ff5db61150063617fba
 * "Write out numbers" https://www.codewars.com/kumite/6256d143ea4e7f00577a046f?sel=6256d143ea4e7f00577a046f
 * "Two fighters, one winner." https://www.codewars.com/kumite/6256c821c548fa00249b75fe?sel=6256c821c548fa00249b75fe
+* "max diff - easy" https://www.codewars.com/kumite/6256f9ac3ee51a004646a386?sel=6256f9ac3ee51a004646a386
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
