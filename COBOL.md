@@ -91,6 +91,7 @@
 * "String Merge!" https://www.codewars.com/kumite/6252d87b82160a000f7dbbf5?sel=6252d87b82160a000f7dbbf5
 * "Sum up the random string" https://www.codewars.com/kumite/6252f142629507b675043bc2?sel=6252f142629507b675043bc2
 * "Binary Tree Search (not BST)" https://www.codewars.com/kumite/62540d9de5b26d0030426358?sel=62540d9de5b26d0030426358
+* "Short Long Short" https://www.codewars.com/kumite/625664c5ea4e7f003079f909?sel=625664c5ea4e7f003079f909
 
 > forks
 * 
