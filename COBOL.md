@@ -100,6 +100,7 @@
 * "Find amplitude of a binary tree" https://www.codewars.com/kumite/6257f93fc7eedf006989e634?sel=6257f93fc7eedf006989e634
 * "Binary Tree Compare" https://www.codewars.com/kumite/6258d40da07121003ec865eb?sel=6258d40da07121003ec865eb
 * "Linked Lists - Remove Duplicates" https://www.codewars.com/kumite/6258fa9643cbf6004a04637d?sel=6258fa9643cbf6004a04637d
+* "Linked Lists - Sorted Merge" https://www.codewars.com/kumite/625a037643cbf60057048f5b?sel=625a037643cbf60057048f5b
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
