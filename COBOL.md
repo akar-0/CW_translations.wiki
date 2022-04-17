@@ -103,6 +103,7 @@
 * "Linked Lists - Sorted Merge" https://www.codewars.com/kumite/625a037643cbf60057048f5b?sel=625a037643cbf60057048f5b
 * "You Got Change?" https://www.codewars.com/kumite/625ab8a143cbf6003904a157?sel=625ab8a143cbf6003904a157
 * "Value of x" https://www.codewars.com/kumite/625c01b3c7eedf00168a5661?sel=625c01b3c7eedf00168a5661
+* "String Suffixes" https://www.codewars.com/kumite/625c2ed5a071210020c8dddb?sel=625c2ed5a071210020c8dddb
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
