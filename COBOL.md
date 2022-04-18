@@ -107,6 +107,7 @@
 * "Binary sXORe" https://www.codewars.com/kumite/625d288c2f6c2c00640d9933?sel=625d288c2f6c2c00640d9933
 * "Binary scORe" https://www.codewars.com/kumite/625d47efc7eedf00288a8824?sel=625d47efc7eedf00288a8824
 * "Barista problem" https://www.codewars.com/kumite/625d79e0303f54000fa06398?sel=625d79e0303f54000fa06398
+* "Simple string characters" https://www.codewars.com/kumite/625d80d286a2d50063f86f8d?sel=625d80d286a2d50063f86f8d
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
