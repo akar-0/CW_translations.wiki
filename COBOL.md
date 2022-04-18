@@ -105,6 +105,7 @@
 * "Value of x" https://www.codewars.com/kumite/625c01b3c7eedf00168a5661?sel=625c01b3c7eedf00168a5661
 * "String Suffixes" https://www.codewars.com/kumite/625c2ed5a071210020c8dddb?sel=625c2ed5a071210020c8dddb
 * "Binary sXORe" https://www.codewars.com/kumite/625d288c2f6c2c00640d9933?sel=625d288c2f6c2c00640d9933
+* "Binary scORe" https://www.codewars.com/kumite/625d47efc7eedf00288a8824?sel=625d47efc7eedf00288a8824
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
