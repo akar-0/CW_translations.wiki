@@ -108,6 +108,7 @@
 * "Binary scORe" https://www.codewars.com/kumite/625d47efc7eedf00288a8824?sel=625d47efc7eedf00288a8824
 * "Simple string characters" https://www.codewars.com/kumite/625d80d286a2d50063f86f8d?sel=625d80d286a2d50063f86f8d
 * "Barista Manager" https://www.codewars.com/kumite/625f6c7d3b6ad40044bbd8d1?sel=625f6c7d3b6ad40044bbd8d1
+* "ROT13" https://www.codewars.com/kumite/625fe89d528c24005a38146e?sel=625fe89d528c24005a38146e
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
