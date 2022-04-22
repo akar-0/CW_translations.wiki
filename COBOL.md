@@ -110,7 +110,8 @@
 * "ROT13" https://www.codewars.com/kumite/625fe89d528c24005a38146e?sel=625fe89d528c24005a38146e
 * "Turn with a Compass" https://www.codewars.com/kumite/626231ef9eeaac55f072166e?sel=626231ef9eeaac55f072166e
 * "Bin to Decimal" https://www.codewars.com/kata/57a5c31ce298a7e6b7000334/discuss/dart
-* "" https://www.codewars.com/kumite/626240ccd13ea6569b066055?sel=626240ccd13ea6569b066055
+* "chmod calculator in octal." https://www.codewars.com/kumite/626240ccd13ea6569b066055?sel=626240ccd13ea6569b066055
+
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
 * https://www.codewars.com/kumite/61af4b583a27fa001bffa379?sel=6256798bc548fa000f9b6966
