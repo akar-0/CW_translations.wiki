@@ -108,8 +108,6 @@
 * "Binary scORe" https://www.codewars.com/kumite/625d47efc7eedf00288a8824?sel=625d47efc7eedf00288a8824
 * "Simple string characters" https://www.codewars.com/kumite/625d80d286a2d50063f86f8d?sel=625d80d286a2d50063f86f8d
 * "ROT13" https://www.codewars.com/kumite/625fe89d528c24005a38146e?sel=625fe89d528c24005a38146e
-* "Turn with a Compass" https://www.codewars.com/kumite/626231ef9eeaac55f072166e?sel=626231ef9eeaac55f072166e
-* "Bin to Decimal" https://www.codewars.com/kata/57a5c31ce298a7e6b7000334/discuss/dart
 * "chmod calculator in octal." https://www.codewars.com/kumite/626240ccd13ea6569b066055?sel=626240ccd13ea6569b066055
 
 > forks
