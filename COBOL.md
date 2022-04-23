@@ -111,6 +111,7 @@
 * "chmod calculator in octal." https://www.codewars.com/kumite/626240ccd13ea6569b066055?sel=626240ccd13ea6569b066055
 * "Sort binary tree by levels" https://www.codewars.com/kumite/62639731d13ea6788f0665d8?sel=62639731d13ea6788f0665d8
 * "Dbftbs Djqifs" https://www.codewars.com/kumite/6263ded9d13ea63262065f12?sel=6263ded9d13ea63262065f12
+* "Simple Fun #154: Zero And One" https://www.codewars.com/kumite/62641fd295a38a36991945a3?sel=62641fd295a38a36991945a3
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
