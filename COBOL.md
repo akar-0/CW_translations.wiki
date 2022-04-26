@@ -113,7 +113,6 @@
 * "Dbftbs Djqifs" https://www.codewars.com/kumite/6263ded9d13ea63262065f12?sel=6263ded9d13ea63262065f12
 * "Simple Fun #154: Zero And One" https://www.codewars.com/kumite/62641fd295a38a36991945a3?sel=62641fd295a38a36991945a3
 * "Time Math" https://www.codewars.com/kumite/6267001d11cd44a0dea75272?sel=6267001d11cd44a0dea75272
-* "Kingdoms Ep1: Jousting" https://www.codewars.com/kata/6138ee916cb50f00227648d9/discuss/javascript
 * "Last man standing" https://www.codewars.com/kumite/6267300f0fe6dbf9a9a67d1b?sel=6267300f0fe6dbf9a9a67d1b
 
 > forks
