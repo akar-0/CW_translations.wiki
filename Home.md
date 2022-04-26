@@ -1,5 +1,7 @@
-*[[COBOL]]
+* [[COBOL]]
 
-*[[Ejini]]
+* [[Python]]
 
-*[[draft.cbl]]
+* [[Ejini]]
+
+* [[draft.cbl]]
