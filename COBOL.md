@@ -115,7 +115,6 @@
 * "Time Math" https://www.codewars.com/kumite/6267001d11cd44a0dea75272?sel=6267001d11cd44a0dea75272
 * "Last man standing" https://www.codewars.com/kumite/6267300f0fe6dbf9a9a67d1b?sel=6267300f0fe6dbf9a9a67d1b
 * "Odd March Bits 8 bits" https://www.codewars.com/kumite/626871c714c0146d65e0e7ca?sel=626871c714c0146d65e0e7ca
-* "Find the total white and black areas in a strange chessboard" https://www.codewars.com/kumite/62691f268a33fe2c0bad9827?sel=62691f268a33fe2c0bad9827
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
