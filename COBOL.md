@@ -118,6 +118,7 @@
 * "Highest Scoring Word" https://www.codewars.com/kumite/62694c7a8b0ba72d7351d0ab?sel=62694c7a8b0ba72d7351d0ab
 * "Fold an array" https://www.codewars.com/kumite/626975438a33fe35c7ada5f8?sel=626975438a33fe35c7ada5f8
 * "Numbers with this digit inside" https://www.codewars.com/kumite/6269891b8a33fe2cb5adacdd?sel=6269891b8a33fe2cb5adacdd
+* "The Pyramid of Cubes" https://www.codewars.com/kumite/626ba64049cb3c358c63519a?sel=626ba64049cb3c358c63519a
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
