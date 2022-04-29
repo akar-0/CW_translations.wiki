@@ -114,7 +114,6 @@
 * "Simple Fun #154: Zero And One" https://www.codewars.com/kumite/62641fd295a38a36991945a3?sel=62641fd295a38a36991945a3
 * "Time Math" https://www.codewars.com/kumite/6267001d11cd44a0dea75272?sel=6267001d11cd44a0dea75272
 * "Last man standing" https://www.codewars.com/kumite/6267300f0fe6dbf9a9a67d1b?sel=6267300f0fe6dbf9a9a67d1b
-* "Odd March Bits 8 bits" https://www.codewars.com/kumite/626871c714c0146d65e0e7ca?sel=626871c714c0146d65e0e7ca
 * "Highest Scoring Word" https://www.codewars.com/kumite/62694c7a8b0ba72d7351d0ab?sel=62694c7a8b0ba72d7351d0ab
 * "Fold an array" https://www.codewars.com/kumite/626975438a33fe35c7ada5f8?sel=626975438a33fe35c7ada5f8
 * "Numbers with this digit inside" https://www.codewars.com/kumite/6269891b8a33fe2cb5adacdd?sel=6269891b8a33fe2cb5adacdd
