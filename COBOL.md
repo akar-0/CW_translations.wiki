@@ -119,6 +119,7 @@
 * "Numbers with this digit inside" https://www.codewars.com/kumite/6269891b8a33fe2cb5adacdd?sel=6269891b8a33fe2cb5adacdd
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/626ba64049cb3c358c63519a?sel=626ba64049cb3c358c63519a
 * "Remove String Spaces" https://www.codewars.com/kumite/626c42f1882af27875495081?sel=626c42f1882af27875495081
+* "Number abbreviation" https://www.codewars.com/kumite/626d145c56f97e4c0302db90?sel=626d145c56f97e4c0302db90
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
