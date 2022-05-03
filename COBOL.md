@@ -114,11 +114,9 @@
 * "Simple Fun #154: Zero And One" https://www.codewars.com/kumite/62641fd295a38a36991945a3?sel=62641fd295a38a36991945a3
 * "Time Math" https://www.codewars.com/kumite/6267001d11cd44a0dea75272?sel=6267001d11cd44a0dea75272
 * "Last man standing" https://www.codewars.com/kumite/6267300f0fe6dbf9a9a67d1b?sel=6267300f0fe6dbf9a9a67d1b
-* "Highest Scoring Word" https://www.codewars.com/kumite/62694c7a8b0ba72d7351d0ab?sel=62694c7a8b0ba72d7351d0ab
 * "Fold an array" https://www.codewars.com/kumite/626975438a33fe35c7ada5f8?sel=626975438a33fe35c7ada5f8
 * "Numbers with this digit inside" https://www.codewars.com/kumite/6269891b8a33fe2cb5adacdd?sel=6269891b8a33fe2cb5adacdd
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/626ba64049cb3c358c63519a?sel=626ba64049cb3c358c63519a
-* "Remove String Spaces" https://www.codewars.com/kumite/626c42f1882af27875495081?sel=626c42f1882af27875495081
 * "Number abbreviation" https://www.codewars.com/kumite/626d145c56f97e4c0302db90?sel=626d145c56f97e4c0302db90
 
 > forks
