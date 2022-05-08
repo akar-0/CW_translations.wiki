@@ -119,6 +119,7 @@
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/626ba64049cb3c358c63519a?sel=626ba64049cb3c358c63519a
 * "Number abbreviation" https://www.codewars.com/kumite/626d145c56f97e4c0302db90?sel=626d145c56f97e4c0302db90
 * "Bingo ( Or Not )" https://www.codewars.com/kumite/6277e3082c2881b018504456?sel=6277e3082c2881b018504456
+* "Remove First and Last Character Part Two" https://www.codewars.com/kumite/6277ec6113844d003000052a?sel=6277ec6113844d003000052a
 
 
 > forks
