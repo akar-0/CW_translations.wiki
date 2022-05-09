@@ -126,6 +126,7 @@
 * "From..To..Series #1: from m to n. Find the maximum range" https://www.codewars.com/kumite/6278f19d2c2881e3f9503eb1?sel=6278f19d2c2881e3f9503eb1
 * "Land perimeter" https://www.codewars.com/kumite/62794da7c16c9a47af937abd?sel=62794da7c16c9a47af937abd
 * "Hanging the curtains" https://www.codewars.com/kumite/627963e471359ac3a44517a4?sel=627963e471359ac3a44517a4
+* "Count letters in string" https://www.codewars.com/kumite/62796e17ad2ea6004b6d498f?sel=62796e17ad2ea6004b6d498f
 
 
 > forks
