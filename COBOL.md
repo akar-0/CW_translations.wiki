@@ -136,6 +136,7 @@
 * "Simple Fun #347: Bulb Maze I" https://www.codewars.com/kumite/627be0b310a76e3a6063dc01?sel=627be0b310a76e3a6063dc01
 * "Triangle type" https://www.codewars.com/kumite/627beeccf28c62cc753e4e90?sel=627beeccf28c62cc753e4e90
 * "Pythagorean Triplets" https://www.codewars.com/kumite/627c033123750b0050313ed1?sel=627c033123750b0050313ed1
+* "Blocks in an Irregular Pyramid" https://www.codewars.com/kumite/627c145923750b00293140ed?sel=627c145923750b00293140ed
 
 
 > forks
