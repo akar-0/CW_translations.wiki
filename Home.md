@@ -1,6 +1,10 @@
 * [[COBOL]]
 
+* [[Go]]
+
 * [[Python]]
+
+* [[Rust]]
 
 * [[Ejini]]
 
