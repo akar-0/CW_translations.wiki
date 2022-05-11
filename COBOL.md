@@ -129,6 +129,7 @@
 * "Count letters in string" https://www.codewars.com/kumite/62796e17ad2ea6004b6d498f?sel=62796e17ad2ea6004b6d498f
 * "Infix to Postfix Converter" https://www.codewars.com/kata/52e864d1ffb6ac25db00017f/discuss/python
 * "Is the string uppercase?" https://www.codewars.com/kumite/627b49ec23750b001f501e72?sel=627b49ec23750b001f501e72
+* "Odd or Even? Determine that!" https://www.codewars.com/kumite/627b525523750b12ea501ce2?sel=627b525523750b12ea501ce2
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
