@@ -135,6 +135,7 @@
 * "Simple Fun #79: Delete a Digit" https://www.codewars.com/kumite/627bcdaf9adf1c5f73ee4a58?sel=627bcdaf9adf1c5f73ee4a58
 * "Simple Fun #347: Bulb Maze I" https://www.codewars.com/kumite/627be0b310a76e3a6063dc01?sel=627be0b310a76e3a6063dc01
 * "Triangle type" https://www.codewars.com/kumite/627beeccf28c62cc753e4e90?sel=627beeccf28c62cc753e4e90
+* "Pythagorean Triplets" https://www.codewars.com/kumite/627c033123750b0050313ed1?sel=627c033123750b0050313ed1
 
 
 > forks
