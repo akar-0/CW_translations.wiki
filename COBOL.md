@@ -131,6 +131,7 @@
 * "Is the string uppercase?" https://www.codewars.com/kumite/627b49ec23750b001f501e72?sel=627b49ec23750b001f501e72
 * "Odd or Even? Determine that!" https://www.codewars.com/kumite/627b525523750b12ea501ce2?sel=627b525523750b12ea501ce2
 * "Enumerable Magic #18 - All Items Except the First..." https://www.codewars.com/kumite/627b5a6cf28c62000e3e513c?sel=627b5a6cf28c62000e3e513c
+* "Add All" https://www.codewars.com/kumite/627b933e23750b0069502b7b?sel=627b933e23750b0069502b7b
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
