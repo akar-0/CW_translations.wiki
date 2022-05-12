@@ -139,6 +139,7 @@
 * "Blocks in an Irregular Pyramid" https://www.codewars.com/kumite/627c145923750b00293140ed?sel=627c145923750b00293140ed
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/627c953d549cae00577cee93?sel=627c953d549cae00577cee93
 * "Ordinal Numbers" https://www.codewars.com/kumite/627ca9bb7fa6260064335126?sel=627ca9bb7fa6260064335126
+* "Counting power sets" https://www.codewars.com/kata/54381f0b6f032f933c000108/discuss/java
 
 
 > forks
