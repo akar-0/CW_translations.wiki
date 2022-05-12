@@ -137,6 +137,7 @@
 * "Triangle type" https://www.codewars.com/kumite/627beeccf28c62cc753e4e90?sel=627beeccf28c62cc753e4e90
 * "Pythagorean Triplets" https://www.codewars.com/kumite/627c033123750b0050313ed1?sel=627c033123750b0050313ed1
 * "Blocks in an Irregular Pyramid" https://www.codewars.com/kumite/627c145923750b00293140ed?sel=627c145923750b00293140ed
+* "Mastermind Hint Pegs" https://www.codewars.com/kumite/627c953d549cae00577cee93?sel=627c953d549cae00577cee93
 
 
 > forks
