@@ -140,7 +140,7 @@
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/627c953d549cae00577cee93?sel=627c953d549cae00577cee93
 * "Ordinal Numbers" https://www.codewars.com/kumite/627ca9bb7fa6260064335126?sel=627ca9bb7fa6260064335126
 * "Counting power sets" https://www.codewars.com/kata/54381f0b6f032f933c000108/discuss/java
-
+* "Convert a Boolean to a String" https://www.codewars.com/kumite/627cb9867fa62600163352ee?sel=627cb9867fa62600163352ee
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
