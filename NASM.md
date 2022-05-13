@@ -1,0 +1,1 @@
+* "Integer depth" https://www.codewars.com/kumite/627e9a62ffea1067f8dd30f7?sel=627e9a62ffea1067f8dd30f7
