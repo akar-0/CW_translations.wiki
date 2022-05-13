@@ -1,2 +1,3 @@
 * "Simple Fun #79: Delete a Digit" https://www.codewars.com/kumite/627bdc378cb04191ab2319de?sel=627bdc378cb04191ab2319de
 * "GCD" https://www.codewars.com/kumite/627ebed6ffea1073bbdd33c2?sel=627ebed6ffea1073bbdd33c2
+* "Two Joggers" https://www.codewars.com/kumite/627ec2793bd57380eee782cc?sel=627ec2793bd57380eee782cc
