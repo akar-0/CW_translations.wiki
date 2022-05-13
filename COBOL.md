@@ -145,6 +145,7 @@
 * "Strip Comments" https://www.codewars.com/kumite/627de33f3bd57300649f7312?sel=627de33f3bd57300649f7312
 * "+1 Array" https://www.codewars.com/kumite/627e39dc3bd573004be77fc0?sel=627e39dc3bd573004be77fc0
 * "Who Took The Car Key?" https://www.codewars.com/kumite/627eaa7986d37f9379f5b72f?sel=627eaa7986d37f9379f5b72f
+* "Two Joggers" https://www.codewars.com/kumite/627eb6b686d37f49f0f5bfc3?sel=627eb6b686d37f49f0f5bfc3
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
