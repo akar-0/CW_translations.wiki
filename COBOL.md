@@ -143,6 +143,7 @@
 * "Remove the parentheses" https://www.codewars.com/kumite/627cc5bf549cae00237cf4a6?sel=627cc5bf549cae00237cf4a6
 * "Knight vs King" https://www.codewars.com/kumite/627ddb7e86d37f0017bb972f?sel=627ddb7e86d37f0017bb972f
 * "Strip Comments" https://www.codewars.com/kumite/627de33f3bd57300649f7312?sel=627de33f3bd57300649f7312
+* "+1 Array" https://www.codewars.com/kumite/627e39dc3bd573004be77fc0?sel=627e39dc3bd573004be77fc0
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
