@@ -141,6 +141,7 @@
 * "Ordinal Numbers" https://www.codewars.com/kumite/627ca9bb7fa6260064335126?sel=627ca9bb7fa6260064335126
 * "Counting power sets" https://www.codewars.com/kata/54381f0b6f032f933c000108/discuss/java
 * "Remove the parentheses" https://www.codewars.com/kumite/627cc5bf549cae00237cf4a6?sel=627cc5bf549cae00237cf4a6
+* "Knight vs King" https://www.codewars.com/kumite/627ddb7e86d37f0017bb972f?sel=627ddb7e86d37f0017bb972f
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
