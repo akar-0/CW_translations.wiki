@@ -2,3 +2,4 @@
 * "Efficient Power Modulo n" https://www.codewars.com/kumite/627f657c3bd5736ca1e77a92?sel=627f657c3bd5736ca1e77a92
 * "Paginating a huge book" https://www.codewars.com/kumite/627f6bd086d37f9104f5b2cc?sel=627f6bd086d37f9104f5b2cc
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
+* "Pascal's Diagonals" https://www.codewars.com/kumite/627fb25da2670b004876fc0d?sel=627fb25da2670b004876fc0d
