@@ -1,2 +1,2 @@
 * "Simple Fun #79: Delete a Digit" https://www.codewars.com/kumite/627bd65923750b001f5037c4?sel=627bd65923750b001f5037c4
-* "Greatest common divisor" https://www.codewars.com/kumite/627ebd8886d37f48a5f5bfcd?sel=627ebd8886d37f48a5f5bfcd
+* "Efficient Power Modulo n" https://www.codewars.com/kumite/627f657c3bd5736ca1e77a92?sel=627f657c3bd5736ca1e77a92
