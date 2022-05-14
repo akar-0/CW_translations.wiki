@@ -146,6 +146,7 @@
 * "+1 Array" https://www.codewars.com/kumite/627e39dc3bd573004be77fc0?sel=627e39dc3bd573004be77fc0
 * "Who Took The Car Key?" https://www.codewars.com/kumite/627eaa7986d37f9379f5b72f?sel=627eaa7986d37f9379f5b72f
 * "Cancer cells" https://www.codewars.com/kumite/627f4d2f86d37fd881f5bd68?sel=627f4d2f86d37fd881f5bd68
+* "Consecutive items" https://www.codewars.com/kumite/627f59213bd5736e6ce778e9?sel=627f59213bd5736e6ce778e9
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
