@@ -3,3 +3,5 @@
 * "Paginating a huge book" https://www.codewars.com/kumite/627f6bd086d37f9104f5b2cc?sel=627f6bd086d37f9104f5b2cc
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
 * "Pascal's Diagonals" https://www.codewars.com/kumite/627fb25da2670b004876fc0d?sel=627fb25da2670b004876fc0d
+* "Barista manager" https://www.codewars.com/kumite/627ff49fcc175300575e1cd8?sel=627ff49fcc175300575e1cd8
+* "Barista problem" https://www.codewars.com/kumite/627fee33a2670b003d770250?sel=627fee33a2670b003d770250
