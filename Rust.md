@@ -5,3 +5,4 @@
 * "Pascal's Diagonals" https://www.codewars.com/kumite/627fb25da2670b004876fc0d?sel=627fb25da2670b004876fc0d
 * "Barista manager" https://www.codewars.com/kumite/627ff49fcc175300575e1cd8?sel=627ff49fcc175300575e1cd8
 * "Barista problem" https://www.codewars.com/kumite/627fee33a2670b003d770250?sel=627fee33a2670b003d770250
+* "Simple Fun #178: Faulty Odometer" https://www.codewars.com/kumite/627ffdc0a2670b003d770406?sel=627ffdc0a2670b003d770406
