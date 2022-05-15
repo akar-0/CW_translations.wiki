@@ -8,3 +8,4 @@
 * "Simple Fun #178: Faulty Odometer" https://www.codewars.com/kumite/627ffdc0a2670b003d770406?sel=627ffdc0a2670b003d770406
 * "Euler's totient" https://www.codewars.com/kumite/6280036ff1b9ed54e4b7d1c1?sel=6280036ff1b9ed54e4b7d1c1
 * "Beeramid" https://www.codewars.com/kumite/62800869cc175300305e208f?sel=62800869cc175300305e208f
+* "Count ones in a segment" https://www.codewars.com/kumite/62806349cc1753c8895e0ca1?sel=62806349cc1753c8895e0ca1
