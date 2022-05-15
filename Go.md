@@ -6,3 +6,4 @@
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/6280ac39cc175300575e30df?sel=6280ac39cc175300575e30df
 * "Totient" https://www.codewars.com/kumite/6280b7c5cc175300575e324e?sel=6280b7c5cc175300575e324e
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/6280e393f1b9edb55bb7dbc2?sel=6280e393f1b9edb55bb7dbc2
+* "Simple Fun #178: Faulty Odometer" https://www.codewars.com/kumite/6280e8bff1b9edb55bb7dc6a?sel=6280e8bff1b9edb55bb7dc6a
