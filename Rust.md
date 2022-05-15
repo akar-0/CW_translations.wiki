@@ -11,3 +11,4 @@
 * "Count ones in a segment" https://www.codewars.com/kumite/62806349cc1753c8895e0ca1?sel=62806349cc1753c8895e0ca1
 * "Can you really count divisors?" https://www.codewars.com/kumite/62806b53e5f29c941d28611b?sel=62806b53e5f29c941d28611b
 * "Hamming Numbers" https://www.codewars.com/kumite/62807514cc1753c8895e0e12?sel=62807514cc1753c8895e0e12
+* "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62807b58cc17534ea05e1ebe?sel=62807b58cc17534ea05e1ebe
