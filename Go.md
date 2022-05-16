@@ -11,3 +11,4 @@
 * "Feynman's square question" https://www.codewars.com/kumite/6281d1ab17c6bf5d1a966f44?sel=6281d1ab17c6bf5d1a966f44
 * "Game - Electrons around the cores" https://www.codewars.com/kumite/6281d4c8b8a3ef6cacc50f8d?sel=6281d4c8b8a3ef6cacc50f8d
 * "Array.diff" https://www.codewars.com/kumite/6281da4617c6bf5d8a967030?sel=6281da4617c6bf5d8a967030
+* "barista manager" https://www.codewars.com/kumite/628275e6eb1e777d87e9c116?sel=628275e6eb1e777d87e9c116
