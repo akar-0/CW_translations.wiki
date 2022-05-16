@@ -9,3 +9,4 @@
 * "Simple Fun #178: Faulty Odometer" https://www.codewars.com/kumite/6280e8bff1b9edb55bb7dc6a?sel=6280e8bff1b9edb55bb7dc6a
 * "Mutual Recursion" https://www.codewars.com/kumite/6281b873b8a3ef0058c5123b?sel=6281b873b8a3ef0058c5123b
 * "Feynman's square question" https://www.codewars.com/kumite/6281d1ab17c6bf5d1a966f44?sel=6281d1ab17c6bf5d1a966f44
+* "Game - Electrons around the cores" https://www.codewars.com/kumite/6281d4c8b8a3ef6cacc50f8d?sel=6281d4c8b8a3ef6cacc50f8d
