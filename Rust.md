@@ -16,3 +16,4 @@
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/6280df46e5f29c5ab6285a75?sel=6280df46e5f29c5ab6285a75
 * "Mutual recursion" https://www.codewars.com/kumite/6281be56eb1e77267be9ae6d?sel=6281be56eb1e77267be9ae6d
 * "Feynman's square question" https://www.codewars.com/kumite/6281ce1917c6bf5d4c966ee7?sel=6281ce1917c6bf5d4c966ee7
+* "Primes with Even Digits" https://www.codewars.com/kumite/62828efbeb1e7753a0e9cb3c?sel=62828efbeb1e7753a0e9cb3c
