@@ -15,3 +15,4 @@
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62809d72cc1753c8895e1184?sel=62809d72cc1753c8895e1184
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/6280df46e5f29c5ab6285a75?sel=6280df46e5f29c5ab6285a75
 * "Mutual recursion" https://www.codewars.com/kumite/6281be56eb1e77267be9ae6d?sel=6281be56eb1e77267be9ae6d
+* "Feynman's square question" https://www.codewars.com/kumite/6281ce1917c6bf5d4c966ee7?sel=6281ce1917c6bf5d4c966ee7
