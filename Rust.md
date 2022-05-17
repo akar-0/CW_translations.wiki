@@ -22,3 +22,4 @@
 * "Diagonals" https://www.codewars.com/kumite/6283310e84bbe5000e738e53?sel=6283310e84bbe5000e738e53
 * "Number of measurements to spot the counterfeit coinshortest steps to a number" https://www.codewars.com/kumite/6283570684bbe500577393e3?sel=6283570684bbe500577393e3
 * "" https://www.codewars.com/kumite/62837c7f84bbe5004a739ad6?sel=62837c7f84bbe5004a739ad6
+* "Pentabonacci" https://www.codewars.com/kumite/628384b60f20ad522141a55b?sel=628384b60f20ad522141a55b
