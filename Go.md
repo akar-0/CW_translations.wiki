@@ -15,3 +15,4 @@
 * "Primes with Even Digits" https://www.codewars.com/kumite/62829c412acc3f8fe3af7dae?sel=62829c412acc3f8fe3af7dae
 * "Shortest steps to a number" https://www.codewars.com/kumite/62835a0e0f20ad838441961d?sel=62835a0e0f20ad838441961d
 * "pentabonnacci" https://www.codewars.com/kumite/6283afc71569e6006aabfe37?sel=6283afc71569e6006aabfe37
+* "No arithmetic progressions" https://www.codewars.com/kumite/6283e44b0f20ad836241ad16?sel=6283e44b0f20ad836241ad16
