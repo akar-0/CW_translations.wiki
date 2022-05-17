@@ -19,3 +19,4 @@
 * "Primes with Even Digits" https://www.codewars.com/kumite/62828efbeb1e7753a0e9cb3c?sel=62828efbeb1e7753a0e9cb3c
 * "A Challenging Sequence." https://www.codewars.com/kumite/6282aa9fb8a3ef2bd1c515d6?sel=6282aa9fb8a3ef2bd1c515d6
 * "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
+* "Diagonals" https://www.codewars.com/kumite/6283310e84bbe5000e738e53?sel=6283310e84bbe5000e738e53
