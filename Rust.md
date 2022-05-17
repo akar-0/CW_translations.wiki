@@ -24,3 +24,4 @@
 * "" https://www.codewars.com/kumite/62837c7f84bbe5004a739ad6?sel=62837c7f84bbe5004a739ad6
 * "Pentabonacci" https://www.codewars.com/kumite/628384b60f20ad522141a55b?sel=628384b60f20ad522141a55b
 * "Count the divisible numbers" https://www.codewars.com/kumite/6283b77c515b50004bf8cb81?sel=6283b77c515b50004bf8cb81
+* "No arithmetic progressions" https://www.codewars.com/kumite/6283e00e1569e6000fac0225?sel=6283e00e1569e6000fac0225
