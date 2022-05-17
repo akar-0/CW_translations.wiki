@@ -13,3 +13,4 @@
 * "Array.diff" https://www.codewars.com/kumite/6281da4617c6bf5d8a967030?sel=6281da4617c6bf5d8a967030
 * "barista manager" https://www.codewars.com/kumite/628275e6eb1e777d87e9c116?sel=628275e6eb1e777d87e9c116
 * "Primes with Even Digits" https://www.codewars.com/kumite/62829c412acc3f8fe3af7dae?sel=62829c412acc3f8fe3af7dae
+* "Shortest steps to a number" https://www.codewars.com/kumite/62835a0e0f20ad838441961d?sel=62835a0e0f20ad838441961d
