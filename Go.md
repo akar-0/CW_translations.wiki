@@ -17,3 +17,4 @@
 * "pentabonnacci" https://www.codewars.com/kumite/6283afc71569e6006aabfe37?sel=6283afc71569e6006aabfe37
 * "No arithmetic progressions" https://www.codewars.com/kumite/6283e44b0f20ad836241ad16?sel=6283e44b0f20ad836241ad16
 * "Corner circle" https://www.codewars.com/kumite/6283f20984bbe5005773aafa?sel=6283f20984bbe5005773aafa
+* "Sixteen circles" https://www.codewars.com/kumite/6283f89784bbe5005e73ad52?sel=6283f89784bbe5005e73ad52
