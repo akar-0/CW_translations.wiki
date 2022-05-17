@@ -20,4 +20,5 @@
 * "A Challenging Sequence." https://www.codewars.com/kumite/6282aa9fb8a3ef2bd1c515d6?sel=6282aa9fb8a3ef2bd1c515d6
 * "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
 * "Diagonals" https://www.codewars.com/kumite/6283310e84bbe5000e738e53?sel=6283310e84bbe5000e738e53
-* "shortest steps to a number" https://www.codewars.com/kumite/6283570684bbe500577393e3?sel=6283570684bbe500577393e3
+* "Number of measurements to spot the counterfeit coinshortest steps to a number" https://www.codewars.com/kumite/6283570684bbe500577393e3?sel=6283570684bbe500577393e3
+* "" https://www.codewars.com/kumite/62837c7f84bbe5004a739ad6?sel=62837c7f84bbe5004a739ad6
