@@ -29,3 +29,4 @@
 * "Diagonals" https://www.codewars.com/kumite/6283310e84bbe5000e738e53?sel=6283310e84bbe5000e738e53
 * "Incrementer" https://www.codewars.com/kumite/628491472f9a233fc8f29791?sel=628491472f9a233fc8f29791
 * "chmod calculator in octal." https://www.codewars.com/kumite/62849a6ad42f6536610675b5?sel=62849a6ad42f6536610675b5
+* "Coprimes up to N" https://www.codewars.com/kumite/6284ec46f46db62d1cdab92f?sel=6284ec46f46db62d1cdab92f
