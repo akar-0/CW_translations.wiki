@@ -19,3 +19,5 @@
 * "Corner circle" https://www.codewars.com/kumite/6283f20984bbe5005773aafa?sel=6283f20984bbe5005773aafa
 * "Sixteen circles" https://www.codewars.com/kumite/6283f89784bbe5005e73ad52?sel=6283f89784bbe5005e73ad52
 * "Simple frequency sort" https://www.codewars.com/kumite/6283fcb6d918b3000ec0143e?sel=6283fcb6d918b3000ec0143e
+* "Incrementer" https://www.codewars.com/kumite/62849559f46db63866daaa6a?sel=62849559f46db63866daaa6a
+
