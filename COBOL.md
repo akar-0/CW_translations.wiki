@@ -148,6 +148,7 @@
 * "Cancer cells" https://www.codewars.com/kumite/627f4d2f86d37fd881f5bd68?sel=627f4d2f86d37fd881f5bd68
 * "Consecutive items" https://www.codewars.com/kumite/627f59213bd5736e6ce778e9?sel=627f59213bd5736e6ce778e9
 * "Simple frequency sort" https://www.codewars.com/kumite/6284012ad918b30042c011d6?sel=6284012ad918b30042c011d6
+* "Coprimes up to N" https://www.codewars.com/kumite/6284f59c0cc3a80064ad9d5a?sel=6284f59c0cc3a80064ad9d5a
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
