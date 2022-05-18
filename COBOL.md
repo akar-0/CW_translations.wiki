@@ -149,6 +149,8 @@
 * "Consecutive items" https://www.codewars.com/kumite/627f59213bd5736e6ce778e9?sel=627f59213bd5736e6ce778e9
 * "Simple frequency sort" https://www.codewars.com/kumite/6284012ad918b30042c011d6?sel=6284012ad918b30042c011d6
 * "Coprimes up to N" https://www.codewars.com/kumite/6284f59c0cc3a80064ad9d5a?sel=6284f59c0cc3a80064ad9d5a
+* "Run-length encoding" https://www.codewars.com/kumite/62854187e048120050884965?sel=62854187e048120050884965
+
 
 > forks
 * https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
