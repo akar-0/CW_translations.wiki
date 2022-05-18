@@ -2,6 +2,8 @@
 
 * [[Go]]
 
+* [[Haskell]]
+
 * [[NASM]]
 
 * [[Python]]
