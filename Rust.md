@@ -27,3 +27,4 @@
 * "No arithmetic progressions" https://www.codewars.com/kumite/6283e00e1569e6000fac0225?sel=6283e00e1569e6000fac0225
 * "Sixteen circles" https://www.codewars.com/kumite/6283eb3084bbe5005e73ab9b?sel=6283eb3084bbe5005e73ab9b
 * "Diagonals" https://www.codewars.com/kumite/6283310e84bbe5000e738e53?sel=6283310e84bbe5000e738e53
+* "Incrementer" https://www.codewars.com/kumite/628491472f9a233fc8f29791?sel=628491472f9a233fc8f29791
