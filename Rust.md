@@ -31,3 +31,4 @@
 * "chmod calculator in octal." https://www.codewars.com/kumite/62849a6ad42f6536610675b5?sel=62849a6ad42f6536610675b5
 * "Coprimes up to N" https://www.codewars.com/kumite/6284ec46f46db62d1cdab92f?sel=6284ec46f46db62d1cdab92f
 * "Run-length encoding" https://www.codewars.com/kumite/6285388cbfcfe0000fb35e5e?sel=6285388cbfcfe0000fb35e5e
+* "Special Multiples" https://www.codewars.com/kumite/62855a20a6143c00177df856?sel=62855a20a6143c00177df856
