@@ -21,3 +21,4 @@
 * "Simple frequency sort" https://www.codewars.com/kumite/6283fcb6d918b3000ec0143e?sel=6283fcb6d918b3000ec0143e
 * "Incrementer" https://www.codewars.com/kumite/62849559f46db63866daaa6a?sel=62849559f46db63866daaa6a
 * "chmod calculator in octal." https://www.codewars.com/kumite/6284ddc50c98370016f4c3a7?sel=6284ddc50c98370016f4c3a7
+* "Find Numbers with Same Amount of Divisors" https://www.codewars.com/kumite/6285e920ab61b757891609e6?sel=6285e920ab61b757891609e6
