@@ -33,3 +33,4 @@
 * "Run-length encoding" https://www.codewars.com/kumite/6285388cbfcfe0000fb35e5e?sel=6285388cbfcfe0000fb35e5e
 * "Special Multiples" https://www.codewars.com/kumite/62855a20a6143c00177df856?sel=62855a20a6143c00177df856
 * "Decompose a number" https://www.codewars.com/kumite/6285d94c9daaca3ba9936b5b?sel=6285d94c9daaca3ba9936b5b
+* "Find Numbers with Same Amount of Divisors" https://www.codewars.com/kumite/6285e451ab61b730be160dba?sel=6285e451ab61b730be160dba
