@@ -150,6 +150,7 @@
 * "Simple frequency sort" https://www.codewars.com/kumite/6284012ad918b30042c011d6?sel=6284012ad918b30042c011d6
 * "Coprimes up to N" https://www.codewars.com/kumite/6284f59c0cc3a80064ad9d5a?sel=6284f59c0cc3a80064ad9d5a
 * "Run-length encoding" https://www.codewars.com/kumite/62854187e048120050884965?sel=62854187e048120050884965
+* "Decompose a number" https://www.codewars.com/kumite/6285dbd96b05250037625754?sel=6285dbd96b05250037625754
 
 
 > forks
