@@ -37,3 +37,4 @@
 * "Closest pair of points in linearithmic time" https://www.codewars.com/kumite/6285f8c5fe313d00224e12a1?sel=6285f8c5fe313d00224e12a1
 * "How Many Numbers?" https://www.codewars.com/kumite/628735e4b04a53004a88e695?sel=628735e4b04a53004a88e695
 * "Triangular Treasure" https://www.codewars.com/kumite/6287684a2d911d02b2f559f1?sel=6287684a2d911d02b2f559f1
+* "Surrounding Primes for a value" https://www.codewars.com/kumite/6287b95a98ecb9004b640953?sel=6287b95a98ecb9004b640953
