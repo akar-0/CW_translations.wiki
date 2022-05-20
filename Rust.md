@@ -38,3 +38,4 @@
 * "How Many Numbers?" https://www.codewars.com/kumite/628735e4b04a53004a88e695?sel=628735e4b04a53004a88e695
 * "Triangular Treasure" https://www.codewars.com/kumite/6287684a2d911d02b2f559f1?sel=6287684a2d911d02b2f559f1
 * "Surrounding Primes for a value" https://www.codewars.com/kumite/6287b95a98ecb9004b640953?sel=6287b95a98ecb9004b640953
+* "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/6287c0d0ec2ea5440f423b2b?sel=6287c0d0ec2ea5440f423b2b
