@@ -36,3 +36,4 @@
 * "Find Numbers with Same Amount of Divisors" https://www.codewars.com/kumite/6285e451ab61b730be160dba?sel=6285e451ab61b730be160dba
 * "Closest pair of points in linearithmic time" https://www.codewars.com/kumite/6285f8c5fe313d00224e12a1?sel=6285f8c5fe313d00224e12a1
 * "How Many Numbers?" https://www.codewars.com/kumite/628735e4b04a53004a88e695?sel=628735e4b04a53004a88e695
+* "Triangular Treasure" https://www.codewars.com/kumite/6287684a2d911d02b2f559f1?sel=6287684a2d911d02b2f559f1
