@@ -23,3 +23,4 @@
 * "chmod calculator in octal." https://www.codewars.com/kumite/6284ddc50c98370016f4c3a7?sel=6284ddc50c98370016f4c3a7
 * "Find Numbers with Same Amount of Divisors" https://www.codewars.com/kumite/6285e920ab61b757891609e6?sel=6285e920ab61b757891609e6
 * "Find Numbers with Same Amount of Divisors" https://www.codewars.com/kumite/6285ec069daaca3b07936dc9?sel=6285ec069daaca3b07936dc9
+* "Sections" https://www.codewars.com/kumite/62877b394f91753474e6065e?sel=62877b394f91753474e6065e
