@@ -41,3 +41,4 @@
 * "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/6287c0d0ec2ea5440f423b2b?sel=6287c0d0ec2ea5440f423b2b
 * "What's a Perfect Power anyway?" https://www.codewars.com/kumite/6287cc890b56c3003276cf54?sel=6287cc890b56c3003276cf54
 * "Group Repeating Fractions" https://www.codewars.com/kumite/628806720687f700403f0a7b?sel=628806720687f700403f0a7b
+* "ISBN-10 Validation" https://www.codewars.com/kumite/62891f7eb7d0778ae2a88b48?sel=62891f7eb7d0778ae2a88b48
