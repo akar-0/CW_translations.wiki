@@ -26,3 +26,4 @@
 * "Sections" https://www.codewars.com/kumite/62877b394f91753474e6065e?sel=62877b394f91753474e6065e
 * "Sums of Parts" https://www.codewars.com/kumite/628781da4f917533f3e6075c?sel=628781da4f917533f3e6075c
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/628939e1ab7ede0031602f9f?sel=628939e1ab7ede0031602f9f
+* "Simple Fun #335: Two Programmers And Gold" https://www.codewars.com/kumite/628a6aca361c7869edf45e7e?sel=628a6aca361c7869edf45e7e
