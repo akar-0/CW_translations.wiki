@@ -47,3 +47,4 @@
 * "Formula 1 Race" https://www.codewars.com/kumite/62898d214a9bf86087db9f8d?sel=62898d214a9bf86087db9f8d
 * "Bananas" https://www.codewars.com/kumite/628a38db97efa50023249931?sel=628a38db97efa50023249931
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/628a51c84a9bf83f80dba12c?sel=628a51c84a9bf83f80dba12c
+* "Simple Fun #166: Best Match" https://www.codewars.com/kumite/628a5f924dda2f00177e475e?sel=628a5f924dda2f00177e475e
