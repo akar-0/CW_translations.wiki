@@ -151,6 +151,7 @@
 * "Coprimes up to N" https://www.codewars.com/kumite/6284f59c0cc3a80064ad9d5a?sel=6284f59c0cc3a80064ad9d5a
 * "Run-length encoding" https://www.codewars.com/kumite/62854187e048120050884965?sel=62854187e048120050884965
 * "Decompose a number" https://www.codewars.com/kumite/6285dbd96b05250037625754?sel=6285dbd96b05250037625754
+* "Formula 1 Race" https://www.codewars.com/kumite/628978bf4a9bf860d1db9e1f?sel=628978bf4a9bf860d1db9e1f
 
 
 > forks
