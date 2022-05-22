@@ -45,3 +45,4 @@
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/62892fdf6c67ece8bd6de038?sel=62892fdf6c67ece8bd6de038
 * "ants bridge" https://www.codewars.com/kumite/62895020b7d0770020a8a3b8?sel=62895020b7d0770020a8a3b8
 * "Formula 1 Race" https://www.codewars.com/kumite/62898d214a9bf86087db9f8d?sel=62898d214a9bf86087db9f8d
+* "Bananas" https://www.codewars.com/kumite/628a38db97efa50023249931?sel=628a38db97efa50023249931
