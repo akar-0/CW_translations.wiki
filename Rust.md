@@ -48,3 +48,4 @@
 * "Bananas" https://www.codewars.com/kumite/628a38db97efa50023249931?sel=628a38db97efa50023249931
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/628a51c84a9bf83f80dba12c?sel=628a51c84a9bf83f80dba12c
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/628a5f924dda2f00177e475e?sel=628a5f924dda2f00177e475e
+* " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/628a750e361c7869edf46002?sel=628a750e361c7869edf46002
