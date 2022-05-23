@@ -51,3 +51,4 @@
 * " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/628a750e361c7869edf46002?sel=628a750e361c7869edf46002
 * "A Man and his Umbrellas" https://www.codewars.com/kumite/628b16d84a9bf8962adba8aa?sel=628b16d84a9bf8962adba8aa
 * "Merged String Checker" https://www.codewars.com/kumite/628b70c2739c50004ad810fc?sel=628b70c2739c50004ad810fc
+* "Find the unique string" https://www.codewars.com/kumite/628bcf281306ee000fbbe660?sel=628bcf281306ee000fbbe660
