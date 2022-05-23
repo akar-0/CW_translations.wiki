@@ -50,3 +50,4 @@
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/628a5f924dda2f00177e475e?sel=628a5f924dda2f00177e475e
 * " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/628a750e361c7869edf46002?sel=628a750e361c7869edf46002
 * "A Man and his Umbrellas" https://www.codewars.com/kumite/628b16d84a9bf8962adba8aa?sel=628b16d84a9bf8962adba8aa
+* "Merged String Checker" https://www.codewars.com/kumite/628b70c2739c50004ad810fc?sel=628b70c2739c50004ad810fc
