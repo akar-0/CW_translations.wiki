@@ -33,3 +33,4 @@
 * "Surrounding Primes for a value" https://www.codewars.com/kumite/628c632b1174fd002b409310?sel=628c632b1174fd002b409310
 * "Bijective Binary" https://www.codewars.com/kumite/628c684fc5a3f30035e8dbdf?sel=628c684fc5a3f30035e8dbdf
 * "A Simple Music Encoder" https://www.codewars.com/kumite/628c89cefcbd190023d9e147?sel=628c89cefcbd190023d9e147
+* "Base64 Numeric Translator" https://www.codewars.com/kumite/628c9272c5a3f30028e8e146?sel=628c9272c5a3f30028e8e146
