@@ -56,4 +56,5 @@
 * "Reach Me and Sum my Digits" https://www.codewars.com/kumite/628c78524554220064546f27?sel=628c78524554220064546f27
 * "A Simple Music Encoder" https://www.codewars.com/kumite/628c8270fcbd190015d9dffd?sel=628c8270fcbd190015d9dffd
 * "Matrix Transpose" https://www.codewars.com/kumite/628cc1589ef3600044933225?sel=628cc1589ef3600044933225
+* "Rank Vector" https://www.codewars.com/kumite/628d3261b091df003c1f0f8c?sel=628d3261b091df003c1f0f8c
 
