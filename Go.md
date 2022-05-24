@@ -31,3 +31,4 @@
 * "A Man and his Umbrellas" https://www.codewars.com/kumite/628b20cc4a9bf88a6ddbac58?sel=628b20cc4a9bf88a6ddbac58
 * "Merged String Checker" https://www.codewars.com/kumite/628bbe1885a2d5004a9da8d3?sel=628bbe1885a2d5004a9da8d3
 * "Surrounding Primes for a value" https://www.codewars.com/kumite/628c632b1174fd002b409310?sel=628c632b1174fd002b409310
+* "Bijective Binary" https://www.codewars.com/kumite/628c684fc5a3f30035e8dbdf?sel=628c684fc5a3f30035e8dbdf
