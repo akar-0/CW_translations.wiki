@@ -58,4 +58,5 @@
 * "Matrix Transpose" https://www.codewars.com/kumite/628cc1589ef3600044933225?sel=628cc1589ef3600044933225
 * "Rank Vector" https://www.codewars.com/kumite/628d3261b091df003c1f0f8c?sel=628d3261b091df003c1f0f8c
 * "String incrementer" https://www.codewars.com/kumite/628dcc0645fef38508c663b7?sel=628dcc0645fef38508c663b7
+* "Base -2" https://www.codewars.com/kumite/628e15fcfba11f004b2f9214?sel=628e15fcfba11f004b2f9214
 
