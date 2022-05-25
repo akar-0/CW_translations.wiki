@@ -37,3 +37,4 @@
 * "Matrix Transpose" https://www.codewars.com/kumite/628cb9491174fd3cb14096ed?sel=628cb9491174fd3cb14096ed
 * "int32 to IPv4" https://www.codewars.com/kumite/628e43b8790b4a004b897345?sel=628e43b8790b4a004b897345
 * "Base -2" https://www.codewars.com/kumite/628e21082324190013cd8838?sel=628e21082324190013cd8838
+* "Rot13" https://www.codewars.com/kumite/628e4fa62324192cabcd8818?sel=628e4fa62324192cabcd8818
