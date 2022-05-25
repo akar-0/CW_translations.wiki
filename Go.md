@@ -35,3 +35,4 @@
 * "A Simple Music Encoder" https://www.codewars.com/kumite/628c89cefcbd190023d9e147?sel=628c89cefcbd190023d9e147
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/628c9272c5a3f30028e8e146?sel=628c9272c5a3f30028e8e146
 * "Matrix Transpose" https://www.codewars.com/kumite/628cb9491174fd3cb14096ed?sel=628cb9491174fd3cb14096ed
+* "int32 to IPv4" https://www.codewars.com/kumite/628e43b8790b4a004b897345?sel=628e43b8790b4a004b897345
