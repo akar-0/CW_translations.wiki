@@ -38,3 +38,4 @@
 * "int32 to IPv4" https://www.codewars.com/kumite/628e43b8790b4a004b897345?sel=628e43b8790b4a004b897345
 * "Base -2" https://www.codewars.com/kumite/628e21082324190013cd8838?sel=628e21082324190013cd8838
 * "Rot13" https://www.codewars.com/kumite/628e4fa62324192cabcd8818?sel=628e4fa62324192cabcd8818
+* "Scramblies" https://www.codewars.com/kumite/628e53a1b10f2f0027b5fa99?sel=628e53a1b10f2f0027b5fa99
