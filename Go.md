@@ -40,3 +40,4 @@
 * "Rot13" https://www.codewars.com/kumite/628e4fa62324192cabcd8818?sel=628e4fa62324192cabcd8818
 * "Scramblies" https://www.codewars.com/kumite/628e53a1b10f2f0027b5fa99?sel=628e53a1b10f2f0027b5fa99
 * "Simple Pig Latin" https://www.codewars.com/kumite/628e6515513d4f0064e6b84f?sel=628e6515513d4f0064e6b84f
+* "count '9's from 1 to n" https://www.codewars.com/kumite/628e72c3790b4a0016897995?sel=628e72c3790b4a0016897995
