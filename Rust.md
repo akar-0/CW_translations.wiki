@@ -64,3 +64,4 @@
 * "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/628e9a4f513d4f6f18e6b0f6?sel=628e9a4f513d4f6f18e6b0f6
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290ba241203ad0cd98ce56e?sel=6290ba241203ad0cd98ce56e
 * "Kids and candies" https://www.codewars.com/kumite/6290c93158d87b00308c8e74?sel=6290c93158d87b00308c8e74
+* "Fibonacci Rabbits" https://www.codewars.com/kumite/6290d0a36075a8005b1ffb68?sel=6290d0a36075a8005b1ffb68
