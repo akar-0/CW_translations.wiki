@@ -62,3 +62,4 @@
 * "Longest sequence with zero sum" https://www.codewars.com/kumite/628e81a3513d4f3296e6b6b1?sel=628e81a3513d4f3296e6b6b1
 * "Valid Chess Moves" https://www.codewars.com/kumite/628e945c513d4f002be6c030?sel=628e945c513d4f002be6c030
 * "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/628e9a4f513d4f6f18e6b0f6?sel=628e9a4f513d4f6f18e6b0f6
+* "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290ba241203ad0cd98ce56e?sel=6290ba241203ad0cd98ce56e
