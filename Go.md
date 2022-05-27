@@ -45,4 +45,5 @@
 * "Valid Chess Moves" https://www.codewars.com/kumite/628ef968b10f2fc2cab5fad9?sel=628ef968b10f2fc2cab5fad9
 * "Can you really count divisors?" https://www.codewars.com/kumite/62908247b951dd803fb31a31?sel=62908247b951dd803fb31a31
 * "Count ones in a segment" https://www.codewars.com/kumite/629097fe1bd1bb8723f7f8d6?sel=629097fe1bd1bb8723f7f8d6
+* "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290bd0358d87b17628c8aa3?sel=6290bd0358d87b17628c8aa3
 
