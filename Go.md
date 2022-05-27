@@ -44,4 +44,5 @@
 * "Human Readable Time" https://www.codewars.com/kumite/628e8d242324190041cd9bc3?sel=628e8d242324190041cd9bc3
 * "Valid Chess Moves" https://www.codewars.com/kumite/628ef968b10f2fc2cab5fad9?sel=628ef968b10f2fc2cab5fad9
 * "Can you really count divisors?" https://www.codewars.com/kumite/62908247b951dd803fb31a31?sel=62908247b951dd803fb31a31
+* "Count ones in a segment" https://www.codewars.com/kumite/629097fe1bd1bb8723f7f8d6?sel=629097fe1bd1bb8723f7f8d6
 
