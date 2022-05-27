@@ -4,6 +4,8 @@
 
 * [[Haskell]]
 
+* [[Julia]]
+
 * [[NASM]]
 
 * [[Python]]
