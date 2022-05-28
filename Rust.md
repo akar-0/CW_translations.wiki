@@ -66,6 +66,4 @@
 * "Kids and candies" https://www.codewars.com/kumite/6290c93158d87b00308c8e74?sel=6290c93158d87b00308c8e74
 * "Fibonacci Rabbits" https://www.codewars.com/kumite/6290d0a36075a8005b1ffb68?sel=6290d0a36075a8005b1ffb68
 * "The Hashtag Generator" https://www.codewars.com/kumite/6290e8b8b951dd004ab33c8d?sel=6290e8b8b951dd004ab33c8d
-* "I love you, a little , a lot, passionately ... not at all" https://www.codewars.com/kumite
-
-/62912d0258d87b00168c9f52?sel=62912d0258d87b00168c9f52
+* "Mastermind Hint Pegs" https://www.codewars.com/kumite/6291fac2eb816eb9573b85f9?sel=6291fac2eb816eb9573b85f9
