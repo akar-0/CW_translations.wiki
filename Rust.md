@@ -70,3 +70,4 @@
 * "Number of integer partitions with distinct parts" https://www.codewars.com/kumite/629203c6b5ee6a15449e4c47?sel=629203c6b5ee6a15449e4c47
 * "Detect Pangram" https://www.codewars.com/kumite/62922d9e38050cc07bfb8339?sel=62922d9e38050cc07bfb8339
 * "Sum of differences in array" https://www.codewars.com/kumite/62924489b5ee6a23c19e516b?sel=62924489b5ee6a23c19e516b
+* "Enumerable Magic #20 - Cascading Subsets" https://www.codewars.com/kumite/62924e0deb816eba143b910c?sel=62924e0deb816eba143b910c
