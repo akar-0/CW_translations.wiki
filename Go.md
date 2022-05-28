@@ -51,4 +51,5 @@
 * "Convert a String to a Number!" https://www.codewars.com/kumite/62920fbc38050c0028fb8844?sel=62920fbc38050c0028fb8844
 * "What is between?" https://www.codewars.com/kumite/62921247eb816ec51e3b877c?sel=62921247eb816ec51e3b877c
 * "Bin to Decimal" https://www.codewars.com/kumite/629215b938050ccf7cfb7f8e?sel=629215b938050ccf7cfb7f8e
+* "Detect Pangram" https://www.codewars.com/kumite/62923cb4eb816eb9573b8e83?sel=62923cb4eb816eb9573b8e83
 
