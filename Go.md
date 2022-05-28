@@ -54,4 +54,4 @@
 * "Detect Pangram" https://www.codewars.com/kumite/62923cb4eb816eb9573b8e83?sel=62923cb4eb816eb9573b8e83
 * "Enumerable Magic #20 - Cascading Subsets" https://www.codewars.com/kumite/6292544538050cc16bfb89b8?sel=6292544538050cc16bfb89b8
 * "The observed PIN" https://www.codewars.com/kumite/62927bb11bd1bb8c8adafe63?sel=62927bb11bd1bb8c8adafe63
-
+* "Permutations" https://www.codewars.com/kumite/629287c838050ccf7cfb8c76?sel=629287c838050ccf7cfb8c76
