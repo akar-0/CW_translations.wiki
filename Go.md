@@ -47,4 +47,5 @@
 * "Count ones in a segment" https://www.codewars.com/kumite/629097fe1bd1bb8723f7f8d6?sel=629097fe1bd1bb8723f7f8d6
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290bd0358d87b17628c8aa3?sel=6290bd0358d87b17628c8aa3
 * "Beeramid" https://www.codewars.com/kumite/6290d4de6075a800461ffb91?sel=6290d4de6075a800461ffb91
+* "Mastermind Hint Pegs" https://www.codewars.com/kumite/6291f0d7eb816eb9573b84a3?sel=6291f0d7eb816eb9573b84a3
 
