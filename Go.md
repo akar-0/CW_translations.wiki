@@ -48,4 +48,5 @@
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290bd0358d87b17628c8aa3?sel=6290bd0358d87b17628c8aa3
 * "Beeramid" https://www.codewars.com/kumite/6290d4de6075a800461ffb91?sel=6290d4de6075a800461ffb91
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/6291f0d7eb816eb9573b84a3?sel=6291f0d7eb816eb9573b84a3
+* "Convert a String to a Number!" https://www.codewars.com/kumite/62920fbc38050c0028fb8844?sel=62920fbc38050c0028fb8844
 
