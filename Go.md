@@ -52,4 +52,5 @@
 * "What is between?" https://www.codewars.com/kumite/62921247eb816ec51e3b877c?sel=62921247eb816ec51e3b877c
 * "Bin to Decimal" https://www.codewars.com/kumite/629215b938050ccf7cfb7f8e?sel=629215b938050ccf7cfb7f8e
 * "Detect Pangram" https://www.codewars.com/kumite/62923cb4eb816eb9573b8e83?sel=62923cb4eb816eb9573b8e83
+* "Enumerable Magic #20 - Cascading Subsets" https://www.codewars.com/kumite/6292544538050cc16bfb89b8?sel=6292544538050cc16bfb89b8
 
