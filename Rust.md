@@ -68,3 +68,4 @@
 * "The Hashtag Generator" https://www.codewars.com/kumite/6290e8b8b951dd004ab33c8d?sel=6290e8b8b951dd004ab33c8d
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/6291fac2eb816eb9573b85f9?sel=6291fac2eb816eb9573b85f9
 * "Number of integer partitions with distinct parts" https://www.codewars.com/kumite/629203c6b5ee6a15449e4c47?sel=629203c6b5ee6a15449e4c47
+* "Detect Pangram" https://www.codewars.com/kumite/62922d9e38050cc07bfb8339?sel=62922d9e38050cc07bfb8339
