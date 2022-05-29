@@ -62,4 +62,5 @@
 * "Pill Pusher" https://www.codewars.com/kumite/62936d5238050c778efb8bc9?sel=62936d5238050c778efb8bc9
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/629391201bd1bb34cfdb06a3?sel=629391201bd1bb34cfdb06a3
 * "The Supermarket Queue" https://www.codewars.com/kumite/6293c3a91bd1bb3549db1118?sel=6293c3a91bd1bb3549db1118
+* "Narcissistic Numbers " https://www.codewars.com/kumite/6293cf3fa2c92a004722aa02?sel=6293cf3fa2c92a004722aa02
 
