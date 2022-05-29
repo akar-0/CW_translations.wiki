@@ -75,3 +75,4 @@
 * "Matrix Determinant" https://www.codewars.com/kumite/62933655eb816ec51e3ba82d?sel=62933655eb816ec51e3ba82d
 * "Pill Pusher" https://www.codewars.com/kumite/62936b1c38050cc51cfb884b?sel=62936b1c38050cc51cfb884b
 * "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/6293724deb816eaec93b96aa?sel=6293724deb816eaec93b96aa
+* "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/62938ac8eb816e0a113b91ae?sel=62938ac8eb816e0a113b91ae
