@@ -74,3 +74,4 @@
 * "The observed PIN" https://www.codewars.com/kumite/62926d75751bb70024a306c9?sel=62926d75751bb70024a306c9
 * "Matrix Determinant" https://www.codewars.com/kumite/62933655eb816ec51e3ba82d?sel=62933655eb816ec51e3ba82d
 * "Pill Pusher" https://www.codewars.com/kumite/62936b1c38050cc51cfb884b?sel=62936b1c38050cc51cfb884b
+* "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/6293724deb816eaec93b96aa?sel=6293724deb816eaec93b96aa
