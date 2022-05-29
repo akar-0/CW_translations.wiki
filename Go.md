@@ -56,3 +56,4 @@
 * "The observed PIN" https://www.codewars.com/kumite/62927bb11bd1bb8c8adafe63?sel=62927bb11bd1bb8c8adafe63
 * "Permutations" https://www.codewars.com/kumite/629287c838050ccf7cfb8c76?sel=629287c838050ccf7cfb8c76
 * "Sum of Intervals" https://www.codewars.com/kumite/62929174eb816ec3ec3b97a7?sel=62929174eb816ec3ec3b97a7
+* "Matrix Determinant" https://www.codewars.com/kumite/62931adeeb816ec91e3b87b1?sel=62931adeeb816ec91e3b87b1
