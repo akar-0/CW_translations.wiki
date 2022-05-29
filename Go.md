@@ -58,3 +58,4 @@
 * "Sum of Intervals" https://www.codewars.com/kumite/62929174eb816ec3ec3b97a7?sel=62929174eb816ec3ec3b97a7
 * "Matrix Determinant" https://www.codewars.com/kumite/62931adeeb816ec91e3b87b1?sel=62931adeeb816ec91e3b87b1
 * "Pyramid Slide Down" https://www.codewars.com/kumite/629345c8eb816ec91e3b8d2a?sel=629345c8eb816ec91e3b8d2a
+* "Count the divisible numbers" https://www.codewars.com/kumite/62935864eb816eaef73b91da?sel=62935864eb816eaef73b91da
