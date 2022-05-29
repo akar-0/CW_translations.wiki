@@ -60,4 +60,5 @@
 * "Pyramid Slide Down" https://www.codewars.com/kumite/629345c8eb816ec91e3b8d2a?sel=629345c8eb816ec91e3b8d2a
 * "Count the divisible numbers" https://www.codewars.com/kumite/62935864eb816eaef73b91da?sel=62935864eb816eaef73b91da
 * "Pill Pusher" https://www.codewars.com/kumite/62936d5238050c778efb8bc9?sel=62936d5238050c778efb8bc9
-* "" https://www.codewars.com/kumite/629391201bd1bb34cfdb06a3?sel=629391201bd1bb34cfdb06a3
+* "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/629391201bd1bb34cfdb06a3?sel=629391201bd1bb34cfdb06a3
+
