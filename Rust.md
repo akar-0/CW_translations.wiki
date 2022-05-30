@@ -79,4 +79,5 @@
 * "Narcissistic Numbers " https://www.codewars.com/kumite/6293b1701bd1bb359ddb0c63?sel=6293b1701bd1bb359ddb0c63
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a151928c560014e335e1?sel=6294a151928c560014e335e1
 * "Handshake problem" https://www.codewars.com/kumite/6294e50b38050cc600fbafcf?sel=6294e50b38050cc600fbafcf
+* "Shortest Knight Path" https://www.codewars.com/kumite/6294f0b2fc848100356735cf?sel=6294f0b2fc848100356735cf
 
