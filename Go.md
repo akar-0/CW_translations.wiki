@@ -65,4 +65,6 @@
 * "Narcissistic Numbers " https://www.codewars.com/kumite/6293cf3fa2c92a004722aa02?sel=6293cf3fa2c92a004722aa02
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a3ae983b3e00162817e3?sel=6294a3ae983b3e00162817e3
 * "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/6294a6bd1bd1bb0626daf86f?sel=6294a6bd1bd1bb0626daf86f
+* "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62939dfaeb816eaef73b9ba8?sel=62939dfaeb816eaef73b9ba8
+
 
