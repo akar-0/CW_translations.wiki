@@ -63,4 +63,5 @@
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/629391201bd1bb34cfdb06a3?sel=629391201bd1bb34cfdb06a3
 * "The Supermarket Queue" https://www.codewars.com/kumite/6293c3a91bd1bb3549db1118?sel=6293c3a91bd1bb3549db1118
 * "Narcissistic Numbers " https://www.codewars.com/kumite/6293cf3fa2c92a004722aa02?sel=6293cf3fa2c92a004722aa02
+* "Fixed length palindromes" https://www.codewars.com/kumite/6294a3ae983b3e00162817e3?sel=6294a3ae983b3e00162817e3
 
