@@ -77,3 +77,4 @@
 * "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/6293724deb816eaec93b96aa?sel=6293724deb816eaec93b96aa
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/62938ac8eb816e0a113b91ae?sel=62938ac8eb816e0a113b91ae
 * "Narcissistic Numbers " https://www.codewars.com/kumite/6293b1701bd1bb359ddb0c63?sel=6293b1701bd1bb359ddb0c63
+* "Fixed length palindromes" https://www.codewars.com/kumite/6294a151928c560014e335e1?sel=6294a151928c560014e335e1
