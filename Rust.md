@@ -81,4 +81,5 @@
 * "Handshake problem" https://www.codewars.com/kumite/6294e50b38050cc600fbafcf?sel=6294e50b38050cc600fbafcf
 * "Shortest Knight Path" https://www.codewars.com/kumite/6294f0b2fc848100356735cf?sel=6294f0b2fc848100356735cf
 * "Smallest possible sum " https://www.codewars.com/kumite/6294fe8e3102cd005889b785?sel=6294fe8e3102cd005889b785
+* "All Balanced Parentheses" https://www.codewars.com/kumite/629511eb3102cd003e89b966?sel=629511eb3102cd003e89b966
 
