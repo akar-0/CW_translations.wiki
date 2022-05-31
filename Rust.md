@@ -83,4 +83,5 @@
 * "Smallest possible sum " https://www.codewars.com/kumite/6294fe8e3102cd005889b785?sel=6294fe8e3102cd005889b785
 * "All Balanced Parentheses" https://www.codewars.com/kumite/629511eb3102cd003e89b966?sel=629511eb3102cd003e89b966
 * "Exclamation marks series #7: Remove words from the sentence if it contains one exclamation mark " https://www.codewars.com/kumite/6295c0ba13690400315fe878?sel=6295c0ba13690400315fe878
+* "How many numbers III?" https://www.codewars.com/kumite/6295cd8afc636500631814d5?sel=6295cd8afc636500631814d5
 
