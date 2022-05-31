@@ -121,7 +121,6 @@
 * "Remove First and Last Character Part Two" https://www.codewars.com/kumite/6277ec6113844d003000052a?sel=6277ec6113844d003000052a
 * "Circle area inside square" https://www.codewars.com/kumite/62782ba72c288147d7505536?sel=62782ba72c288147d7505536
 * "Simple Fun #217: Sort By Guide" https://www.codewars.com/kumite/6278993a4ecc2cc6a32eab2a?sel=6278993a4ecc2cc6a32eab2a
-* "Sort by Last Char" https://www.codewars.com/kumite/6278a73e71359a252844efe8?sel=6278a73e71359a252844efe8
 * "From..To..Series #1: from m to n. Find the maximum range" https://www.codewars.com/kumite/6278f19d2c2881e3f9503eb1?sel=6278f19d2c2881e3f9503eb1
 * "Land perimeter" https://www.codewars.com/kumite/62794da7c16c9a47af937abd?sel=62794da7c16c9a47af937abd
 * "Hanging the curtains" https://www.codewars.com/kumite/627963e471359ac3a44517a4?sel=627963e471359ac3a44517a4
