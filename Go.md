@@ -68,5 +68,6 @@
 * "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62939dfaeb816eaef73b9ba8?sel=62939dfaeb816eaef73b9ba8
 * "Shortest Knight Path" https://www.codewars.com/kumite/6295b150fc6365003d180ea5?sel=6295b8f1fc6365003d181009
 * "Number of trailing zeros of N!" https://www.codewars.com/kumite/6295c74d2c09d300599856e7?sel=6295c74d2c09d300599856e7
+* "A Simplistic TCP Finite State Machine (FSM)" https://www.codewars.com/kumite/629662142c09d35ac998659a?sel=629662142c09d35ac998659a
 
 
