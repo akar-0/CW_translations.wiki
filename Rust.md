@@ -90,4 +90,5 @@
 * "Infix to Postfix Converter" https://www.codewars.com/kumite/6297569c1584690016813869?sel=6297569c1584690016813869
 * "Build Tower" https://www.codewars.com/kumite/62978afd8073fd004180d0cc?sel=62978afd8073fd004180d0cc
 * "Mystery Function" https://www.codewars.com/kumite/6297a7e2013f74001cfd0ae7?sel=6297a7e2013f74001cfd0ae7
+* "Burrows-Wheeler-Transformation" https://www.codewars.com/kumite/629799dc463fb7000fd30c3a?sel=629799dc463fb7000fd30c3a
 
