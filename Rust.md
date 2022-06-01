@@ -84,7 +84,6 @@
 * "All Balanced Parentheses" https://www.codewars.com/kumite/629511eb3102cd003e89b966?sel=629511eb3102cd003e89b966
 * "Exclamation marks series #7: Remove words from the sentence if it contains one exclamation mark " https://www.codewars.com/kumite/6295c0ba13690400315fe878?sel=6295c0ba13690400315fe878
 * "How many numbers III?" https://www.codewars.com/kumite/6295cd8afc636500631814d5?sel=6295cd8afc636500631814d5
-* "Sort by Last Char" https://www.codewars.com/kumite/62963776d1dc45000f73d559?sel=62963776d1dc45000f73d559
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/6296f9a0286c94003cfa2909?sel=6296f9a0286c94003cfa2909
 * "Is this my tail?" https://www.codewars.com/kumite/629746cf8073fd005880c921?sel=629746cf8073fd005880c921
 * "Infix to Postfix Converter" https://www.codewars.com/kumite/6297569c1584690016813869?sel=6297569c1584690016813869
