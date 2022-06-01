@@ -69,5 +69,6 @@
 * "Shortest Knight Path" https://www.codewars.com/kumite/6295b150fc6365003d180ea5?sel=6295b8f1fc6365003d181009
 * "Factorial tail" https://www.codewars.com/kumite/629672e2d1dc45006a73dedc?sel=629672e2d1dc45006a73dedc
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/629709760446450065fbf01d?sel=629709760446450065fbf01d
+* "Build Tower" https://www.codewars.com/kumite/62978e3f013f74004cfd0791?sel=62978e3f013f74004cfd0791
 
 
