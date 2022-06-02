@@ -71,5 +71,6 @@
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/629709760446450065fbf01d?sel=629709760446450065fbf01d
 * "Build Tower" https://www.codewars.com/kumite/62978e3f013f74004cfd0791?sel=62978e3f013f74004cfd0791
 * "Mystery Function" https://www.codewars.com/kumite/6297b8cf8f7e360049d4a7da?sel=6297b8cf8f7e360049d4a7da
+* "Differentiate a polynomial" https://www.codewars.com/kumite/62989548870df10cc179c821?sel=62989548870df10cc179c821
 
 
