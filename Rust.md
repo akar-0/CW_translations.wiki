@@ -90,4 +90,5 @@
 * "Build Tower" https://www.codewars.com/kumite/62978afd8073fd004180d0cc?sel=62978afd8073fd004180d0cc
 * "Mystery Function" https://www.codewars.com/kumite/6297a7e2013f74001cfd0ae7?sel=6297a7e2013f74001cfd0ae7
 * "Burrows-Wheeler-Transformation" https://www.codewars.com/kumite/629799dc463fb7000fd30c3a?sel=629799dc463fb7000fd30c3a
+* "Count the divisors of a number" https://www.codewars.com/kumite/6298446c85a012001699c857?sel=6298446c85a012001699c857
 
