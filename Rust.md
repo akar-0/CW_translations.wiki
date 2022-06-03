@@ -94,3 +94,4 @@
 * "Differentiate a polynomial" https://www.codewars.com/kumite/6298512bd747b9002f4eb5dd?sel=6298512bd747b9002f4eb5dd
 * "Removing Elements" https://www.codewars.com/kata/5769b3802ae6f8e4890009d2/discuss/javascript
 * "You're a square!" https://www.codewars.com/kumite/6299e6a02d319002a8b52986?sel=6299e6a02d319002a8b52986
+* "Simplifying multilinear polynomials" https://www.codewars.com/kumite/629a327dbd528d39da601a04?sel=629a327dbd528d39da601a04
