@@ -95,3 +95,4 @@
 * "Removing Elements" https://www.codewars.com/kata/5769b3802ae6f8e4890009d2/discuss/javascript
 * "You're a square!" https://www.codewars.com/kumite/6299e6a02d319002a8b52986?sel=6299e6a02d319002a8b52986
 * "Simplifying multilinear polynomials" https://www.codewars.com/kumite/629a327dbd528d39da601a04?sel=629a327dbd528d39da601a04
+* "Path Finder #2: shortest path" https://www.codewars.com/kumite/629a943f10bc74005f731cf8?sel=629a943f10bc74005f731cf8
