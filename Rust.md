@@ -99,3 +99,4 @@
 * "Simple Fun #396: Find the Longest Substring Consisting of Unique Characters" https://www.codewars.com/kumite/629ac6f6787e8d0036f9528a?sel=629ac6f6787e8d0036f9528a
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/629b1994448d0b044c683af3?sel=629b1994448d0b044c683af3
 * "The fusc function -- Part 2" https://www.codewars.com/kumite/629b7aecb05f82004b670691?sel=629b7aecb05f82004b670691
+* "Convert a string to an array" https://www.codewars.com/kumite/629b9f43b05f820452670936?sel=629b9f43b05f820452670936
