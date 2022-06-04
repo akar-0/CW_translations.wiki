@@ -100,3 +100,4 @@
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/629b1994448d0b044c683af3?sel=629b1994448d0b044c683af3
 * "The fusc function -- Part 2" https://www.codewars.com/kumite/629b7aecb05f82004b670691?sel=629b7aecb05f82004b670691
 * "Convert a string to an array" https://www.codewars.com/kumite/629b9f43b05f820452670936?sel=629b9f43b05f820452670936
+* "Is it a palindrome?" https://www.codewars.com/kumite/629bb249448d0baf1a683510?sel=629bb249448d0baf1a683510
