@@ -64,7 +64,6 @@
 * "The Supermarket Queue" https://www.codewars.com/kumite/6293c3a91bd1bb3549db1118?sel=6293c3a91bd1bb3549db1118
 * "Narcissistic Numbers " https://www.codewars.com/kumite/6293cf3fa2c92a004722aa02?sel=6293cf3fa2c92a004722aa02
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a3ae983b3e00162817e3?sel=6294a3ae983b3e00162817e3
-* "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/6294a6bd1bd1bb0626daf86f?sel=6294a6bd1bd1bb0626daf86f
 * "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62939dfaeb816eaef73b9ba8?sel=62939dfaeb816eaef73b9ba8
 * "Shortest Knight Path" https://www.codewars.com/kumite/6295b150fc6365003d180ea5?sel=6295b8f1fc6365003d181009
 * "Factorial tail" https://www.codewars.com/kumite/629672e2d1dc45006a73dedc?sel=629672e2d1dc45006a73dedc
@@ -72,7 +71,6 @@
 * "Build Tower" https://www.codewars.com/kumite/62978e3f013f74004cfd0791?sel=62978e3f013f74004cfd0791
 * "Mystery Function" https://www.codewars.com/kumite/6297b8cf8f7e360049d4a7da?sel=6297b8cf8f7e360049d4a7da
 * "Differentiate a polynomial" https://www.codewars.com/kumite/62989548870df10cc179c821?sel=62989548870df10cc179c821
-* "Simple Fun #396: Find the Longest Substring Consisting of Unique Characters" https://www.codewars.com/kumite/629ad06a8b786c001045c7a3?sel=629ad06a8b786c001045c7a3
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/629b1ed6448d0b0377683b94?sel=629b1ed6448d0b0377683b94
 * "Convert a string to an array" https://www.codewars.com/kumite/629ba582b05f821b256708df?sel=629ba582b05f821b256708df
 * "Fake Binary" https://www.codewars.com/kumite/629bbb97b05f82b19e66f48d?sel=629bbb97b05f82b19e66f48d
