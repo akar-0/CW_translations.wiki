@@ -97,3 +97,4 @@
 * "Simplifying multilinear polynomials" https://www.codewars.com/kumite/629a327dbd528d39da601a04?sel=629a327dbd528d39da601a04
 * "Path Finder #2: shortest path" https://www.codewars.com/kumite/629a943f10bc74005f731cf8?sel=629a943f10bc74005f731cf8
 * "Simple Fun #396: Find the Longest Substring Consisting of Unique Characters" https://www.codewars.com/kumite/629ac6f6787e8d0036f9528a?sel=629ac6f6787e8d0036f9528a
+* "Sums of Perfect Squares" https://www.codewars.com/kumite/629b1994448d0b044c683af3?sel=629b1994448d0b044c683af3
