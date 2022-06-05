@@ -73,4 +73,5 @@
 * "Differentiate a polynomial" https://www.codewars.com/kumite/62989548870df10cc179c821?sel=62989548870df10cc179c821
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/629b1ed6448d0b0377683b94?sel=629b1ed6448d0b0377683b94
 * "Convert a string to an array" https://www.codewars.com/kumite/629ba582b05f821b256708df?sel=629ba582b05f821b256708df
+* "How many numbers III?" https://www.codewars.com/kumite/629c1b27448d0bdd526839fa?sel=629c1b27448d0bdd526839fa
 
