@@ -102,3 +102,4 @@
 * "Convert a string to an array" https://www.codewars.com/kumite/629b9f43b05f820452670936?sel=629b9f43b05f820452670936
 * "Is it a palindrome?" https://www.codewars.com/kumite/629bb249448d0baf1a683510?sel=629bb249448d0baf1a683510
 * "Number of Proper Fractions with Denominator d" https://www.codewars.com/kumite/629c40e2a9e69200304d84d4?sel=629c40e2a9e69200304d84d4
+* "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/629c4be9a9e69200444d85d9?sel=629c4be9a9e69200444d85d9
