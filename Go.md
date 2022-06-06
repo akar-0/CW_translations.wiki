@@ -75,4 +75,5 @@
 * "Convert a string to an array" https://www.codewars.com/kumite/629ba582b05f821b256708df?sel=629ba582b05f821b256708df
 * "How many numbers III?" https://www.codewars.com/kumite/629c1b27448d0bdd526839fa?sel=629c1b27448d0bdd526839fa
 * "Who likes it?" https://www.codewars.com/kumite/629dc4c66a0bc0a7cf28fc3f?sel=629dc4c66a0bc0a7cf28fc3f
+* "Coprime Validator" https://www.codewars.com/kumite/629dd868a662fd0017594a2d?sel=629dd868a662fd0017594a2d
 
