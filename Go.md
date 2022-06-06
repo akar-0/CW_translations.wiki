@@ -1,4 +1,3 @@
-* "GCD" https://www.codewars.com/kumite/627ebed6ffea1073bbdd33c2?sel=627ebed6ffea1073bbdd33c2
 * "Two Joggers" https://www.codewars.com/kumite/627ec2793bd57380eee782cc?sel=627ec2793bd57380eee782cc
 * "Power tower modulo m" https://www.codewars.com/kumite/627f927acc175300305e0d92?sel=627f927acc175300305e0d92
 * "Hamming Numbers" https://www.codewars.com/kumite/628090cacc17538fa05e1961?sel=628090cacc17538fa05e1961
