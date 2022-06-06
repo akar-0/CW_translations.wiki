@@ -1,5 +1,4 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
-* "Hamming Numbers" https://www.codewars.com/kumite/62807514cc1753c8895e0e12?sel=62807514cc1753c8895e0e12
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62807b58cc17534ea05e1ebe?sel=62807b58cc17534ea05e1ebe
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62809d72cc1753c8895e1184?sel=62809d72cc1753c8895e1184
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/6280df46e5f29c5ab6285a75?sel=6280df46e5f29c5ab6285a75
