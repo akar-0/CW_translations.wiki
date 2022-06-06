@@ -1,3 +1,2 @@
-* "How many nines?" https://www.codewars.com/kumite/628e6f1e2324192c65cd8c98?sel=628e6f1e2324192c65cd8c98
 * "Valid Chess Moves" https://www.codewars.com/kumite/628f039400ebca00586f24f0?sel=628f039400ebca00586f24f0
 * "Simple Fun #396: Find the Longest Substring Consisting of Unique Characters" https://www.codewars.com/kumite/629abc78787e8d0036f95147?sel=629abc78787e8d0036f95147
