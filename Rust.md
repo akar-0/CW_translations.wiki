@@ -91,4 +91,5 @@
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/629c4be9a9e69200444d85d9?sel=629c4be9a9e69200444d85d9
 * "Longest Palindromic Substring (Linear)" https://www.codewars.com/kumite/629cf3e124b9814b88fe4f5f?sel=629cf3e124b9814b88fe4f5f
 * "Coprime Validator" https://www.codewars.com/kumite/629dd5eaa662fd00655949b5?sel=629dd5eaa662fd00655949b5
+* "CSV representation of array" https://www.codewars.com/kumite/629e694c24b9810cd43b31cb?sel=629e694c24b9810cd43b31cb
 
