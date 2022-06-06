@@ -27,7 +27,6 @@
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/628939e1ab7ede0031602f9f?sel=628939e1ab7ede0031602f9f
 * "Simple Fun #335: Two Programmers And Gold" https://www.codewars.com/kumite/628a6aca361c7869edf45e7e?sel=628a6aca361c7869edf45e7e
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/628b10c7361c78004bf47913?sel=628b10c7361c78004bf47913
-* "A Man and his Umbrellas" https://www.codewars.com/kumite/628b20cc4a9bf88a6ddbac58?sel=628b20cc4a9bf88a6ddbac58
 * "Merged String Checker" https://www.codewars.com/kumite/628bbe1885a2d5004a9da8d3?sel=628bbe1885a2d5004a9da8d3
 * "Surrounding Primes for a value" https://www.codewars.com/kumite/628c632b1174fd002b409310?sel=628c632b1174fd002b409310
 * "Bijective Binary" https://www.codewars.com/kumite/628c684fc5a3f30035e8dbdf?sel=628c684fc5a3f30035e8dbdf
