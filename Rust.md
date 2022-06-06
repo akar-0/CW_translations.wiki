@@ -47,7 +47,6 @@
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/628a51c84a9bf83f80dba12c?sel=628a51c84a9bf83f80dba12c
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/628a5f924dda2f00177e475e?sel=628a5f924dda2f00177e475e
 * " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/628a750e361c7869edf46002?sel=628a750e361c7869edf46002
-* "A Man and his Umbrellas" https://www.codewars.com/kumite/628b16d84a9bf8962adba8aa?sel=628b16d84a9bf8962adba8aa
 * "Merged String Checker" https://www.codewars.com/kumite/628b70c2739c50004ad810fc?sel=628b70c2739c50004ad810fc
 * "Find the unique string" https://www.codewars.com/kumite/628bcf281306ee000fbbe660?sel=628bcf281306ee000fbbe660
 * "Bijective Binary" https://www.codewars.com/kumite/628beae34da60d0031898eef?sel=628beae34da60d0031898eef
