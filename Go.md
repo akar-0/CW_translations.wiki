@@ -62,4 +62,6 @@
 * "Who likes it?" https://www.codewars.com/kumite/629dc4c66a0bc0a7cf28fc3f?sel=629dc4c66a0bc0a7cf28fc3f
 * "Coprime Validator" https://www.codewars.com/kumite/629dd868a662fd0017594a2d?sel=629dd868a662fd0017594a2d
 * "CSV representation of array" https://www.codewars.com/kumite/629e6cbcca718c0b5d6750f3?sel=629e6cbcca718c0b5d6750f3
+* "Rotate Array" https://www.codewars.com/kumite/629e845a24b9810c4c3b34fd?sel=629e845a24b9810c4c3b34fd
+
 
