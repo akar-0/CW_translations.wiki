@@ -1,11 +1,4 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f927acc175300305e0d92?sel=627f927acc175300305e0d92
-* "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/6280ac39cc175300575e30df?sel=6280ac39cc175300575e30df
-* "Mutual Recursion" https://www.codewars.com/kumite/6281b873b8a3ef0058c5123b?sel=6281b873b8a3ef0058c5123b
-* "Feynman's square question" https://www.codewars.com/kumite/6281d1ab17c6bf5d1a966f44?sel=6281d1ab17c6bf5d1a966f44
-* "Game - Electrons around the cores" https://www.codewars.com/kumite/6281d4c8b8a3ef6cacc50f8d?sel=6281d4c8b8a3ef6cacc50f8d
-* "Array.diff" https://www.codewars.com/kumite/6281da4617c6bf5d8a967030?sel=6281da4617c6bf5d8a967030
-* "barista manager" https://www.codewars.com/kumite/628275e6eb1e777d87e9c116?sel=628275e6eb1e777d87e9c116
-* "Primes with Even Digits" https://www.codewars.com/kumite/62829c412acc3f8fe3af7dae?sel=62829c412acc3f8fe3af7dae
 * "Shortest steps to a number" https://www.codewars.com/kumite/62835a0e0f20ad838441961d?sel=62835a0e0f20ad838441961d
 * "pentabonnacci" https://www.codewars.com/kumite/6283afc71569e6006aabfe37?sel=6283afc71569e6006aabfe37
 * "No arithmetic progressions" https://www.codewars.com/kumite/6283e44b0f20ad836241ad16?sel=6283e44b0f20ad836241ad16
