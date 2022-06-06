@@ -93,4 +93,5 @@
 * "Coprime Validator" https://www.codewars.com/kumite/629dd5eaa662fd00655949b5?sel=629dd5eaa662fd00655949b5
 * "CSV representation of array" https://www.codewars.com/kumite/629e694c24b9810cd43b31cb?sel=629e694c24b9810cd43b31cb
 * "Rotate Array" https://www.codewars.com/kumite/629e79143bcb990c6381883b?sel=629e79143bcb990c6381883b
+* "Where is my parent!?(cry)" https://www.codewars.com/kumite/629e8ba63bcb990cfd818a4e?sel=629e8ba63bcb990cfd818a4e
 
