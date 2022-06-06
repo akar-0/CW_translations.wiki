@@ -1,4 +1,3 @@
-* "Diagonals" https://www.codewars.com/kumite/62823408b8a3efa13fc517f0?sel=62823408b8a3efa13fc517f0
 * "myjinxin katas #001 : Rotate, Remove, Rerurn" https://www.codewars.com/kumite/6288cff66c67ec001a6deedb?sel=6288cff66c67ec001a6deedb
 * "A Man and his Umbrellas" https://www.codewars.com/kumite/628b1dfb361c78c2a1f46382?sel=628b1dfb361c78c2a1f46382
 * "Rotate Array" https://www.codewars.com/kumite/628d43fc907090004b3c260f?sel=628d43fc907090004b3c260f
