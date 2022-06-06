@@ -1,14 +1,4 @@
-* "Efficient Power Modulo n" https://www.codewars.com/kumite/627f657c3bd5736ca1e77a92?sel=627f657c3bd5736ca1e77a92
-* "Paginating a huge book" https://www.codewars.com/kumite/627f6bd086d37f9104f5b2cc?sel=627f6bd086d37f9104f5b2cc
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
-* "Pascal's Diagonals" https://www.codewars.com/kumite/627fb25da2670b004876fc0d?sel=627fb25da2670b004876fc0d
-* "Barista manager" https://www.codewars.com/kumite/627ff49fcc175300575e1cd8?sel=627ff49fcc175300575e1cd8
-* "Barista problem" https://www.codewars.com/kumite/627fee33a2670b003d770250?sel=627fee33a2670b003d770250
-* "Simple Fun #178: Faulty Odometer" https://www.codewars.com/kumite/627ffdc0a2670b003d770406?sel=627ffdc0a2670b003d770406
-* "Euler's totient" https://www.codewars.com/kumite/6280036ff1b9ed54e4b7d1c1?sel=6280036ff1b9ed54e4b7d1c1
-* "Beeramid" https://www.codewars.com/kumite/62800869cc175300305e208f?sel=62800869cc175300305e208f
-* "Count ones in a segment" https://www.codewars.com/kumite/62806349cc1753c8895e0ca1?sel=62806349cc1753c8895e0ca1
-* "Can you really count divisors?" https://www.codewars.com/kumite/62806b53e5f29c941d28611b?sel=62806b53e5f29c941d28611b
 * "Hamming Numbers" https://www.codewars.com/kumite/62807514cc1753c8895e0e12?sel=62807514cc1753c8895e0e12
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62807b58cc17534ea05e1ebe?sel=62807b58cc17534ea05e1ebe
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62809d72cc1753c8895e1184?sel=62809d72cc1753c8895e1184
