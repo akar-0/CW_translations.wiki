@@ -153,9 +153,7 @@
 
 
 > forks
-* https://www.codewars.com/kumite/61dd14e63d9294002708da2b?sel=62567ac3db6115006361818c
-* https://www.codewars.com/kumite/61af4b583a27fa001bffa379?sel=6256798bc548fa000f9b6966
-* https://www.codewars.com/kumite/619796fa8f1185000fd01532?sel=6290aa8bb951dd7ebab32018
+* 
 
 > dfhwze translations
 * 
