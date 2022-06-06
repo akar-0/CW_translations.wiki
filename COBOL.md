@@ -131,7 +131,6 @@
 * "Add All" https://www.codewars.com/kumite/627b933e23750b0069502b7b?sel=627b933e23750b0069502b7b
 * "Keith Numbers" https://www.codewars.com/kumite/627ba12823750b30885027f4?sel=627ba12823750b30885027f4
 * "Simple Fun #219: Light Bulbs" https://www.codewars.com/kumite/627bbef7b1e37b0017d6aa42?sel=627bbef7b1e37b0017d6aa42
-* "Simple Fun #79: Delete a Digit" https://www.codewars.com/kumite/627bcdaf9adf1c5f73ee4a58?sel=627bcdaf9adf1c5f73ee4a58
 * "Simple Fun #347: Bulb Maze I" https://www.codewars.com/kumite/627be0b310a76e3a6063dc01?sel=627be0b310a76e3a6063dc01
 * "Triangle type" https://www.codewars.com/kumite/627beeccf28c62cc753e4e90?sel=627beeccf28c62cc753e4e90
 * "Pythagorean Triplets" https://www.codewars.com/kumite/627c033123750b0050313ed1?sel=627c033123750b0050313ed1
