@@ -6,16 +6,12 @@
 * "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
 * "Pentabonacci" https://www.codewars.com/kumite/628384b60f20ad522141a55b?sel=628384b60f20ad522141a55b
 * "Count the divisible numbers" https://www.codewars.com/kumite/6283b77c515b50004bf8cb81?sel=6283b77c515b50004bf8cb81
-* "No arithmetic progressions" https://www.codewars.com/kumite/6283e00e1569e6000fac0225?sel=6283e00e1569e6000fac0225
-* "Sixteen circles" https://www.codewars.com/kumite/6283eb3084bbe5005e73ab9b?sel=6283eb3084bbe5005e73ab9b
-* "Diagonals" https://www.codewars.com/kumite/6283310e84bbe5000e738e53?sel=6283310e84bbe5000e738e53
 * "Incrementer" https://www.codewars.com/kumite/628491472f9a233fc8f29791?sel=628491472f9a233fc8f29791
 * "chmod calculator in octal." https://www.codewars.com/kumite/62849a6ad42f6536610675b5?sel=62849a6ad42f6536610675b5
 * "Coprimes up to N" https://www.codewars.com/kumite/6284ec46f46db62d1cdab92f?sel=6284ec46f46db62d1cdab92f
 * "Run-length encoding" https://www.codewars.com/kumite/6285388cbfcfe0000fb35e5e?sel=6285388cbfcfe0000fb35e5e
 * "Special Multiples" https://www.codewars.com/kumite/62855a20a6143c00177df856?sel=62855a20a6143c00177df856
 * "Decompose a number" https://www.codewars.com/kumite/6285d94c9daaca3ba9936b5b?sel=6285d94c9daaca3ba9936b5b
-* "How Many Numbers?" https://www.codewars.com/kumite/628735e4b04a53004a88e695?sel=628735e4b04a53004a88e695
 * "Triangular Treasure" https://www.codewars.com/kumite/6287684a2d911d02b2f559f1?sel=6287684a2d911d02b2f559f1
 * "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/6287c0d0ec2ea5440f423b2b?sel=6287c0d0ec2ea5440f423b2b
 * "What's a Perfect Power anyway?" https://www.codewars.com/kumite/6287cc890b56c3003276cf54?sel=6287cc890b56c3003276cf54
@@ -37,7 +33,6 @@
 * "Rank Vector" https://www.codewars.com/kumite/628d3261b091df003c1f0f8c?sel=628d3261b091df003c1f0f8c
 * "String incrementer" https://www.codewars.com/kumite/628dcc0645fef38508c663b7?sel=628dcc0645fef38508c663b7
 * "Base -2" https://www.codewars.com/kumite/628e15fcfba11f004b2f9214?sel=628e15fcfba11f004b2f9214
-* "Longest sequence with zero sum" https://www.codewars.com/kumite/628e81a3513d4f3296e6b6b1?sel=628e81a3513d4f3296e6b6b1
 * "Valid Chess Moves" https://www.codewars.com/kumite/628e945c513d4f002be6c030?sel=628e945c513d4f002be6c030
 * "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/628e9a4f513d4f6f18e6b0f6?sel=628e9a4f513d4f6f18e6b0f6
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290ba241203ad0cd98ce56e?sel=6290ba241203ad0cd98ce56e
