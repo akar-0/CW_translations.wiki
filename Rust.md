@@ -1,14 +1,9 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62807b58cc17534ea05e1ebe?sel=62807b58cc17534ea05e1ebe
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62809d72cc1753c8895e1184?sel=62809d72cc1753c8895e1184
-* "The Pyramid of Cubes" https://www.codewars.com/kumite/6280df46e5f29c5ab6285a75?sel=6280df46e5f29c5ab6285a75
-* "Mutual recursion" https://www.codewars.com/kumite/6281be56eb1e77267be9ae6d?sel=6281be56eb1e77267be9ae6d
-* "Feynman's square question" https://www.codewars.com/kumite/6281ce1917c6bf5d4c966ee7?sel=6281ce1917c6bf5d4c966ee7
 * "Primes with Even Digits" https://www.codewars.com/kumite/62828efbeb1e7753a0e9cb3c?sel=62828efbeb1e7753a0e9cb3c
 * "A Challenging Sequence." https://www.codewars.com/kumite/6282aa9fb8a3ef2bd1c515d6?sel=6282aa9fb8a3ef2bd1c515d6
 * "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
-* "Number of measurements to spot the counterfeit coinshortest steps to a number" https://www.codewars.com/kumite/6283570684bbe500577393e3?sel=6283570684bbe500577393e3
-* "" https://www.codewars.com/kumite/62837c7f84bbe5004a739ad6?sel=62837c7f84bbe5004a739ad6
 * "Pentabonacci" https://www.codewars.com/kumite/628384b60f20ad522141a55b?sel=628384b60f20ad522141a55b
 * "Count the divisible numbers" https://www.codewars.com/kumite/6283b77c515b50004bf8cb81?sel=6283b77c515b50004bf8cb81
 * "No arithmetic progressions" https://www.codewars.com/kumite/6283e00e1569e6000fac0225?sel=6283e00e1569e6000fac0225
