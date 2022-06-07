@@ -15,11 +15,8 @@
 * "Run-length encoding" https://www.codewars.com/kumite/6285388cbfcfe0000fb35e5e?sel=6285388cbfcfe0000fb35e5e
 * "Special Multiples" https://www.codewars.com/kumite/62855a20a6143c00177df856?sel=62855a20a6143c00177df856
 * "Decompose a number" https://www.codewars.com/kumite/6285d94c9daaca3ba9936b5b?sel=6285d94c9daaca3ba9936b5b
-* "Find Numbers with Same Amount of Divisors" https://www.codewars.com/kumite/6285e451ab61b730be160dba?sel=6285e451ab61b730be160dba
-* "Closest pair of points in linearithmic time" https://www.codewars.com/kumite/6285f8c5fe313d00224e12a1?sel=6285f8c5fe313d00224e12a1
 * "How Many Numbers?" https://www.codewars.com/kumite/628735e4b04a53004a88e695?sel=628735e4b04a53004a88e695
 * "Triangular Treasure" https://www.codewars.com/kumite/6287684a2d911d02b2f559f1?sel=6287684a2d911d02b2f559f1
-* "Surrounding Primes for a value" https://www.codewars.com/kumite/6287b95a98ecb9004b640953?sel=6287b95a98ecb9004b640953
 * "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/6287c0d0ec2ea5440f423b2b?sel=6287c0d0ec2ea5440f423b2b
 * "What's a Perfect Power anyway?" https://www.codewars.com/kumite/6287cc890b56c3003276cf54?sel=6287cc890b56c3003276cf54
 * "Group Repeating Fractions" https://www.codewars.com/kumite/628806720687f700403f0a7b?sel=628806720687f700403f0a7b
@@ -67,7 +64,6 @@
 * "How many numbers III?" https://www.codewars.com/kumite/6295cd8afc636500631814d5?sel=6295cd8afc636500631814d5
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/6296f9a0286c94003cfa2909?sel=6296f9a0286c94003cfa2909
 * "Is this my tail?" https://www.codewars.com/kumite/629746cf8073fd005880c921?sel=629746cf8073fd005880c921
-* "Infix to Postfix Converter" https://www.codewars.com/kumite/6297569c1584690016813869?sel=6297569c1584690016813869
 * "Build Tower" https://www.codewars.com/kumite/62978afd8073fd004180d0cc?sel=62978afd8073fd004180d0cc
 * "Mystery Function" https://www.codewars.com/kumite/6297a7e2013f74001cfd0ae7?sel=6297a7e2013f74001cfd0ae7
 * "Burrows-Wheeler-Transformation" https://www.codewars.com/kumite/629799dc463fb7000fd30c3a?sel=629799dc463fb7000fd30c3a
