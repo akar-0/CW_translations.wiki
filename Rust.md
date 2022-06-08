@@ -82,4 +82,5 @@
 * "Where is my parent!?(cry)" https://www.codewars.com/kumite/629e8ba63bcb990cfd818a4e?sel=629e8ba63bcb990cfd818a4e
 * "The highest profit wins!" https://www.codewars.com/kumite/629eb1c91ed27200237b58b1?sel=629eb1c91ed27200237b58b1
 * "Least Common Multiple" https://www.codewars.com/kumite/629faf8d1fc52f0e0a380770?sel=629faf8d1fc52f0e0a380770
+* "To square(root) or not to square(root)" https://www.codewars.com/kumite/62a03d9cff1ac93cb3eb7c7f?sel=62a03d9cff1ac93cb3eb7c7f
 
