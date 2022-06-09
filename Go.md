@@ -65,5 +65,6 @@
 * "Rotate Array" https://www.codewars.com/kumite/629e845a24b9810c4c3b34fd?sel=629e845a24b9810c4c3b34fd
 * "Least Common Multiple" https://www.codewars.com/kumite/629fa63c1fc52f0d8d380658?sel=629fa63c1fc52f0d8d380658
 * "Longest Palindromic Substring (Linear)" https://www.codewars.com/kumite/62a168df0d57ba0017de37f2?sel=62a168df0d57ba0017de37f2
+* "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62a1aa02afeead002c954549?sel=62a1aa02afeead002c954549
 
 
