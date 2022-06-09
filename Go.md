@@ -66,5 +66,6 @@
 * "Least Common Multiple" https://www.codewars.com/kumite/629fa63c1fc52f0d8d380658?sel=629fa63c1fc52f0d8d380658
 * "Longest Palindromic Substring (Linear)" https://www.codewars.com/kumite/62a168df0d57ba0017de37f2?sel=62a168df0d57ba0017de37f2
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62a1aa02afeead002c954549?sel=62a1aa02afeead002c954549
+* "Alphabetic Anagrams" https://www.codewars.com/kumite/62a23e9db070a3001653b5cf?sel=62a23e9db070a3001653b5cf
 
 
