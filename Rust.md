@@ -84,4 +84,5 @@
 * "Least Common Multiple" https://www.codewars.com/kumite/629faf8d1fc52f0e0a380770?sel=629faf8d1fc52f0e0a380770
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62a03d9cff1ac93cb3eb7c7f?sel=62a03d9cff1ac93cb3eb7c7f
 * "Find the unknown digit" https://www.codewars.com/kumite/62a0bd77ff1ac93d79eb8cdc?sel=62a0bd77ff1ac93d79eb8cdc
+* "The Millionth Fibonacci Kata" https://www.codewars.com/kumite/62a3167155b9c433b2356327?sel=62a3167155b9c433b2356327
 
