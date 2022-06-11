@@ -71,4 +71,5 @@
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a4566a3abc8d003a965ce3?sel=62a4566a3abc8d003a965ce3
 * "Bananas" https://www.codewars.com/kumite/62a472b1e656d5005e2d77eb?sel=62a472b1e656d5005e2d77eb
 * "Kids and candies" https://www.codewars.com/kumite/62a48f3e3abc8d377f965c1b?sel=62a48f3e3abc8d377f965c1b
+* "Find the unknown digit" https://www.codewars.com/kumite/62a4fa5606fd94003e5280cd?sel=62a4fa5606fd94003e5280cd
 
