@@ -86,4 +86,5 @@
 * "Find the unknown digit" https://www.codewars.com/kumite/62a0bd77ff1ac93d79eb8cdc?sel=62a0bd77ff1ac93d79eb8cdc
 * "The Millionth Fibonacci Kata" https://www.codewars.com/kumite/62a3167155b9c433b2356327?sel=62a3167155b9c433b2356327
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a44fc53236970053cf78dc?sel=62a44fc53236970053cf78dc
+* "Pair of gloves" https://www.codewars.com/kumite/62a4834a3abc8d36be965a2b?sel=62a4834a3abc8d36be965a2b
 
