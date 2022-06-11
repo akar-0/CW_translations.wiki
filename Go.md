@@ -68,6 +68,6 @@
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62a1aa02afeead002c954549?sel=62a1aa02afeead002c954549
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/62a23e9db070a3001653b5cf?sel=62a23e9db070a3001653b5cf
 * "The Lift" https://www.codewars.com/kumite/62a25142fade79003ef1fa05?sel=62a25142fade79003ef1fa05
-* "Checkerboard Resolution" https://www.codewars.com/kumite/62a377dae92a3e0d0f3e12ad?sel=62a377dae92a3e0d0f3e12ad
+* "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a4566a3abc8d003a965ce3?sel=62a4566a3abc8d003a965ce3
 
 
