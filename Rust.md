@@ -87,4 +87,5 @@
 * "The Millionth Fibonacci Kata" https://www.codewars.com/kumite/62a3167155b9c433b2356327?sel=62a3167155b9c433b2356327
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a44fc53236970053cf78dc?sel=62a44fc53236970053cf78dc
 * "Pair of gloves" https://www.codewars.com/kumite/62a4834a3abc8d36be965a2b?sel=62a4834a3abc8d36be965a2b
+* "Penultimate" https://www.codewars.com/kumite/62a494de3abc8d375c965ca4?sel=62a494de3abc8d375c965ca4
 
