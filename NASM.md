@@ -1,1 +1,2 @@
-* "Checkerboard Resolution" https://www.codewars.com/kumite/62a3ca245d0a22003099c83d?sel=62a3ca245d0a22003099c83d
+* "Perimeter of squares in a rectangle" https://www.codewars.com/kumite/62a4ebe006fd940031527f4a?sel=62a4ebe006fd940031527f4a
+
