@@ -70,4 +70,5 @@
 * "The Lift" https://www.codewars.com/kumite/62a25142fade79003ef1fa05?sel=62a25142fade79003ef1fa05
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a4566a3abc8d003a965ce3?sel=62a4566a3abc8d003a965ce3
 * "Bananas" https://www.codewars.com/kumite/62a472b1e656d5005e2d77eb?sel=62a472b1e656d5005e2d77eb
+* "Kids and candies" https://www.codewars.com/kumite/62a48f3e3abc8d377f965c1b?sel=62a48f3e3abc8d377f965c1b
 
