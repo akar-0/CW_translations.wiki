@@ -150,6 +150,8 @@
 * "Run-length encoding" https://www.codewars.com/kumite/62854187e048120050884965?sel=62854187e048120050884965
 * "Decompose a number" https://www.codewars.com/kumite/6285dbd96b05250037625754?sel=6285dbd96b05250037625754
 * "Formula 1 Race" https://www.codewars.com/kumite/628978bf4a9bf860d1db9e1f?sel=628978bf4a9bf860d1db9e1f
+* "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62a4d15466ef4400502a7256?sel=62a4d15466ef4400502a7256
+
 
 
 > forks
