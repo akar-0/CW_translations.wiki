@@ -85,5 +85,5 @@
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62a03d9cff1ac93cb3eb7c7f?sel=62a03d9cff1ac93cb3eb7c7f
 * "Find the unknown digit" https://www.codewars.com/kumite/62a0bd77ff1ac93d79eb8cdc?sel=62a0bd77ff1ac93d79eb8cdc
 * "The Millionth Fibonacci Kata" https://www.codewars.com/kumite/62a3167155b9c433b2356327?sel=62a3167155b9c433b2356327
-* "Checkerboard Resolution" https://www.codewars.com/kumite/62a329ab4c617356efca9b77?sel=62a329ab4c617356efca9b77
+* "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a44fc53236970053cf78dc?sel=62a44fc53236970053cf78dc
 
