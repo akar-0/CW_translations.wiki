@@ -33,7 +33,6 @@
 * "Valid Chess Moves" https://www.codewars.com/kumite/628e945c513d4f002be6c030?sel=628e945c513d4f002be6c030
 * "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/628e9a4f513d4f6f18e6b0f6?sel=628e9a4f513d4f6f18e6b0f6
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290ba241203ad0cd98ce56e?sel=6290ba241203ad0cd98ce56e
-* "Fibonacci Rabbits" https://www.codewars.com/kumite/6290d0a36075a8005b1ffb68?sel=6290d0a36075a8005b1ffb68
 * "The Hashtag Generator" https://www.codewars.com/kumite/6290e8b8b951dd004ab33c8d?sel=6290e8b8b951dd004ab33c8d
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/6291fac2eb816eb9573b85f9?sel=6291fac2eb816eb9573b85f9
 * "Number of integer partitions with distinct parts" https://www.codewars.com/kumite/629203c6b5ee6a15449e4c47?sel=629203c6b5ee6a15449e4c47
