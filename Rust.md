@@ -1,7 +1,6 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62807b58cc17534ea05e1ebe?sel=62807b58cc17534ea05e1ebe
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62809d72cc1753c8895e1184?sel=62809d72cc1753c8895e1184
-* "Primes with Even Digits" https://www.codewars.com/kumite/62828efbeb1e7753a0e9cb3c?sel=62828efbeb1e7753a0e9cb3c
 * "A Challenging Sequence." https://www.codewars.com/kumite/6282aa9fb8a3ef2bd1c515d6?sel=6282aa9fb8a3ef2bd1c515d6
 * "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
 * "Pentabonacci" https://www.codewars.com/kumite/628384b60f20ad522141a55b?sel=628384b60f20ad522141a55b
@@ -28,14 +27,12 @@
 * "Bijective Binary" https://www.codewars.com/kumite/628beae34da60d0031898eef?sel=628beae34da60d0031898eef
 * "Reach Me and Sum my Digits" https://www.codewars.com/kumite/628c78524554220064546f27?sel=628c78524554220064546f27
 * "A Simple Music Encoder" https://www.codewars.com/kumite/628c8270fcbd190015d9dffd?sel=628c8270fcbd190015d9dffd
-* "Matrix Transpose" https://www.codewars.com/kumite/628cc1589ef3600044933225?sel=628cc1589ef3600044933225
 * "Rank Vector" https://www.codewars.com/kumite/628d3261b091df003c1f0f8c?sel=628d3261b091df003c1f0f8c
 * "String incrementer" https://www.codewars.com/kumite/628dcc0645fef38508c663b7?sel=628dcc0645fef38508c663b7
 * "Base -2" https://www.codewars.com/kumite/628e15fcfba11f004b2f9214?sel=628e15fcfba11f004b2f9214
 * "Valid Chess Moves" https://www.codewars.com/kumite/628e945c513d4f002be6c030?sel=628e945c513d4f002be6c030
 * "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/628e9a4f513d4f6f18e6b0f6?sel=628e9a4f513d4f6f18e6b0f6
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290ba241203ad0cd98ce56e?sel=6290ba241203ad0cd98ce56e
-* "Kids and candies" https://www.codewars.com/kumite/6290c93158d87b00308c8e74?sel=6290c93158d87b00308c8e74
 * "Fibonacci Rabbits" https://www.codewars.com/kumite/6290d0a36075a8005b1ffb68?sel=6290d0a36075a8005b1ffb68
 * "The Hashtag Generator" https://www.codewars.com/kumite/6290e8b8b951dd004ab33c8d?sel=6290e8b8b951dd004ab33c8d
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/6291fac2eb816eb9573b85f9?sel=6291fac2eb816eb9573b85f9
@@ -45,7 +42,6 @@
 * "Enumerable Magic #20 - Cascading Subsets" https://www.codewars.com/kumite/62924e0deb816eba143b910c?sel=62924e0deb816eba143b910c
 * "Matrix Determinant" https://www.codewars.com/kumite/62933655eb816ec51e3ba82d?sel=62933655eb816ec51e3ba82d
 * "Pill Pusher" https://www.codewars.com/kumite/62936b1c38050cc51cfb884b?sel=62936b1c38050cc51cfb884b
-* "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/6293724deb816eaec93b96aa?sel=6293724deb816eaec93b96aa
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/62938ac8eb816e0a113b91ae?sel=62938ac8eb816e0a113b91ae
 * "Narcissistic Numbers " https://www.codewars.com/kumite/6293b1701bd1bb359ddb0c63?sel=6293b1701bd1bb359ddb0c63
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a151928c560014e335e1?sel=6294a151928c560014e335e1
