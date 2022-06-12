@@ -2,3 +2,4 @@
 * "Coprime Validator" https://www.codewars.com/kumite/62a50ae266ef441f7d2a74f4?sel=62a50ae266ef441f7d2a74f4
 * "Blood Moon" https://www.codewars.com/kumite/62a5732406fd94691f527edf?sel=62a5732406fd94691f527edf
 * "Count the divisors of a number" https://www.codewars.com/kumite/62a576c3aa443d6a5509b546?sel=62a576c3aa443d6a5509b546
+* "Handshake problem" https://www.codewars.com/kumite/62a590ff06fd9469a1528105?sel=62a590ff06fd9469a1528105
