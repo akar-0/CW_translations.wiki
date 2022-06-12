@@ -1,14 +1,9 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f927acc175300305e0d92?sel=627f927acc175300305e0d92
-* "Shortest steps to a number" https://www.codewars.com/kumite/62835a0e0f20ad838441961d?sel=62835a0e0f20ad838441961d
 * "pentabonnacci" https://www.codewars.com/kumite/6283afc71569e6006aabfe37?sel=6283afc71569e6006aabfe37
-* "No arithmetic progressions" https://www.codewars.com/kumite/6283e44b0f20ad836241ad16?sel=6283e44b0f20ad836241ad16
 * "Corner circle" https://www.codewars.com/kumite/6283f20984bbe5005773aafa?sel=6283f20984bbe5005773aafa
-* "Sixteen circles" https://www.codewars.com/kumite/6283f89784bbe5005e73ad52?sel=6283f89784bbe5005e73ad52
 * "Simple frequency sort" https://www.codewars.com/kumite/6283fcb6d918b3000ec0143e?sel=6283fcb6d918b3000ec0143e
-* "Incrementer" https://www.codewars.com/kumite/62849559f46db63866daaa6a?sel=62849559f46db63866daaa6a
 * "chmod calculator in octal." https://www.codewars.com/kumite/6284ddc50c98370016f4c3a7?sel=6284ddc50c98370016f4c3a7
-* "Find Numbers with Same Amount of Divisors" https://www.codewars.com/kumite/6285e920ab61b757891609e6?sel=6285e920ab61b757891609e6
-* "Find Numbers with Same Amount of Divisors" https://www.codewars.com/kumite/6285ec069daaca3b07936dc9?sel=6285ec069daaca3b07936dc9
+* "Special Multiples" https://www.codewars.com/kumite/6285ec069daaca3b07936dc9?sel=6285ec069daaca3b07936dc9
 * "Sections" https://www.codewars.com/kumite/62877b394f91753474e6065e?sel=62877b394f91753474e6065e
 * "Sums of Parts" https://www.codewars.com/kumite/628781da4f917533f3e6075c?sel=628781da4f917533f3e6075c
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/628939e1ab7ede0031602f9f?sel=628939e1ab7ede0031602f9f
