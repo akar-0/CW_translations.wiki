@@ -12,7 +12,6 @@
 * "Merged String Checker" https://www.codewars.com/kumite/628bbe1885a2d5004a9da8d3?sel=628bbe1885a2d5004a9da8d3
 * "Surrounding Primes for a value" https://www.codewars.com/kumite/628c632b1174fd002b409310?sel=628c632b1174fd002b409310
 * "Bijective Binary" https://www.codewars.com/kumite/628c684fc5a3f30035e8dbdf?sel=628c684fc5a3f30035e8dbdf
-* "A Simple Music Encoder" https://www.codewars.com/kumite/628c89cefcbd190023d9e147?sel=628c89cefcbd190023d9e147
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/628c9272c5a3f30028e8e146?sel=628c9272c5a3f30028e8e146
 * "Matrix Transpose" https://www.codewars.com/kumite/628cb9491174fd3cb14096ed?sel=628cb9491174fd3cb14096ed
 * "int32 to IPv4" https://www.codewars.com/kumite/628e43b8790b4a004b897345?sel=628e43b8790b4a004b897345
