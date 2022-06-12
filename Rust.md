@@ -44,7 +44,6 @@
 * "Detect Pangram" https://www.codewars.com/kumite/62922d9e38050cc07bfb8339?sel=62922d9e38050cc07bfb8339
 * "Sum of differences in array" https://www.codewars.com/kumite/62924489b5ee6a23c19e516b?sel=62924489b5ee6a23c19e516b
 * "Enumerable Magic #20 - Cascading Subsets" https://www.codewars.com/kumite/62924e0deb816eba143b910c?sel=62924e0deb816eba143b910c
-* "The observed PIN" https://www.codewars.com/kumite/62926d75751bb70024a306c9?sel=62926d75751bb70024a306c9
 * "Matrix Determinant" https://www.codewars.com/kumite/62933655eb816ec51e3ba82d?sel=62933655eb816ec51e3ba82d
 * "Pill Pusher" https://www.codewars.com/kumite/62936b1c38050cc51cfb884b?sel=62936b1c38050cc51cfb884b
 * "The Deaf Rats of Hamelin" https://www.codewars.com/kumite/6293724deb816eaec93b96aa?sel=6293724deb816eaec93b96aa
