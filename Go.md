@@ -64,4 +64,5 @@
 * "Kids and candies" https://www.codewars.com/kumite/62a48f3e3abc8d377f965c1b?sel=62a48f3e3abc8d377f965c1b
 * "Find the unknown digit" https://www.codewars.com/kumite/62a4fa5606fd94003e5280cd?sel=62a4fa5606fd94003e5280cd
 * "Length and two values." https://www.codewars.com/kumite/62a7621dc82d0f44226c6f2f?sel=62a7621dc82d0f44226c6f2f
+* "Number of integer partitions with distinct parts" https://www.codewars.com/kumite/62a77ecec82d0f00316c8113?sel=62a77ecec82d0f00316c8113
 
