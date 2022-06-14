@@ -1,1 +1,1 @@
-* "Checkerboard Resolution" https://www.codewars.com/kumite/62a38bcea3bc630612091fee?sel=62a38bcea3bc630612091fee
+* 
