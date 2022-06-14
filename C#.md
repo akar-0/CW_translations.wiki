@@ -10,3 +10,8 @@ dfhwze's translations
 * [Pairs of integers from m to n (7 kyu)] https://www.codewars.com/kumite/612e790d1ec3b10032f09c98?sel=612e790d1ec3b10032f09c98
 * [Maximum Product of Parts (6 kyu)] https://www.codewars.com/kumite/612a3d754d164d001ae74258?sel=612a3d754d164d001ae74258
 * [Triangle Waveform (6 kyu)] https://www.codewars.com/kumite/607c961502542e000a5385bb?sel=607c961502542e000a5385bb
+* [Make A Window (6 kyu)] https://www.codewars.com/kumite/60795bdae7cc300031a0b730?sel=60795bdae7cc300031a0b730
+* [Probability #1 : The Infinite Spinning Wheel (6 kyu)] https://www.codewars.com/kumite/6079532722fee8002f6c36c4?sel=6079532722fee8002f6c36c4
+* [Elimination Tournament (6 kyu)] https://www.codewars.com/kumite/6069bb9cc804290018ce2f82?sel=6069bb9cc804290018ce2f82
+* [Poker cards encoder/decoder (5 kyu)] https://www.codewars.com/kumite/60660f92bf93a900074024bd?sel=60660f92bf93a900074024bd
+* [#01 - Music theory - Minor/Major chords (6 kyu)] https://www.codewars.com/kumite/6049cb0e3b2c9b000b332341?sel=6049cb0e3b2c9b000b332341
