@@ -81,3 +81,4 @@
 * "Penultimate" https://www.codewars.com/kumite/62a494de3abc8d375c965ca4?sel=62a494de3abc8d375c965ca4
 * "The Clockwise Spiral" https://www.codewars.com/kumite/62a88edf936a4a000e0b6217?sel=62a88edf936a4a000e0b6217
 * "Packing your backpack" https://www.codewars.com/kumite/62a899665fe972003877cc94?sel=62a899665fe972003877cc94
+* "Testing 1-2-3" https://www.codewars.com/kumite/62a8cc35d6deb7006293d3a8?sel=62a8cc35d6deb7006293d3a8
