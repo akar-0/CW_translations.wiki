@@ -80,4 +80,5 @@
 * "Pair of gloves" https://www.codewars.com/kumite/62a4834a3abc8d36be965a2b?sel=62a4834a3abc8d36be965a2b
 * "Penultimate" https://www.codewars.com/kumite/62a494de3abc8d375c965ca4?sel=62a494de3abc8d375c965ca4
 * "Length and two values." https://www.codewars.com/kumite/62a6c4202084ab00177fdd34?sel=62a6c4202084ab00177fdd34
+* "The Clockwise Spiral" https://www.codewars.com/kumite/62a88edf936a4a000e0b6217?sel=62a88edf936a4a000e0b6217
 
