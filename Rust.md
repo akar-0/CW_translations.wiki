@@ -82,3 +82,4 @@
 * "The Clockwise Spiral" https://www.codewars.com/kumite/62a88edf936a4a000e0b6217?sel=62a88edf936a4a000e0b6217
 * "Packing your backpack" https://www.codewars.com/kumite/62a899665fe972003877cc94?sel=62a899665fe972003877cc94
 * "Testing 1-2-3" https://www.codewars.com/kumite/62a8cc35d6deb7006293d3a8?sel=62a8cc35d6deb7006293d3a8
+* "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/62a8e310d6deb7002593d6cb?sel=62a8e310d6deb7002593d6cb
