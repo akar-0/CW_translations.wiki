@@ -67,4 +67,5 @@
 * "Number of integer partitions with distinct parts" https://www.codewars.com/kumite/62a77ecec82d0f00316c8113?sel=62a77ecec82d0f00316c8113
 * "Longest sequence with zero sum" https://www.codewars.com/kumite/62a78b5ac82d0f003e6c816b?sel=62a78b5ac82d0f003e6c816b
 * "Packing your backpack" https://www.codewars.com/kumite/62a8d7aed6deb7001893d3d5?sel=62a8d7aed6deb7001893d3d5
+* "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/62a8e1bc936a4a003d0b6fe3?sel=62a8e1bc936a4a003d0b6fe3
 
