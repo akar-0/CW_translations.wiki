@@ -3,3 +3,10 @@ dfhwze's translations
 * [How many nines? (6 kyu)] https://www.codewars.com/kumite/629a8f2d2f80eb02189700fd?sel=629a8f2d2f80eb02189700fd
 * [Simple number triangle (6 kyu)] https://www.codewars.com/kumite/629a8add2f80eb003197007f?sel=629a8add2f80eb003197007f
 * [Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? (6 kyu)] https://www.codewars.com/kumite/629a85282f80eb021896ffc8?sel=629a85282f80eb021896ffc8
+* [Four Gate Push (5 kyu)] https://www.codewars.com/kumite/61ec891017df342734a45f07?sel=61ec891017df342734a45f07
+* [Rock Paper Scissors Lizard Spock (7 kyu)] https://www.codewars.com/kumite/61d9e5ebd2d2f2000e8e9c80?sel=61d9e5ebd2d2f2000e8e9c80
+* [Waiting room (7 kyu)] https://www.codewars.com/kumite/6165e763762e9e000fd19d2e?sel=616a903064d5eb000f792381
+* [Length of the longest sequence of consecutive integers (6 kyu)] https://www.codewars.com/kumite/613b21656cb50f0049c0f34e?sel=613b21656cb50f0049c0f34e
+* [Pairs of integers from m to n (7 kyu)] https://www.codewars.com/kumite/612e790d1ec3b10032f09c98?sel=612e790d1ec3b10032f09c98
+* [Maximum Product of Parts (6 kyu)] https://www.codewars.com/kumite/612a3d754d164d001ae74258?sel=612a3d754d164d001ae74258
+* [Triangle Waveform (6 kyu)] https://www.codewars.com/kumite/607c961502542e000a5385bb?sel=607c961502542e000a5385bb
