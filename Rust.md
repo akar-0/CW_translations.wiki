@@ -84,3 +84,5 @@
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/62a8e310d6deb7002593d6cb?sel=62a8e310d6deb7002593d6cb
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/62a9140b26a665824e1909af?sel=62a9140b26a665824e1909af
 * "Greed is Good" https://www.codewars.com/kumite/62a93a4c26a66500591924c1?sel=62a93a4c26a66500591924c1
+* "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/62a966db62eb97000ee66f34?sel=62a966db62eb97000ee66f34
+
