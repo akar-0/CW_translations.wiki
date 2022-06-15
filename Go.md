@@ -30,7 +30,6 @@
 * "What is between?" https://www.codewars.com/kumite/62921247eb816ec51e3b877c?sel=62921247eb816ec51e3b877c
 * "Bin to Decimal" https://www.codewars.com/kumite/629215b938050ccf7cfb7f8e?sel=629215b938050ccf7cfb7f8e
 * "Detect Pangram" https://www.codewars.com/kumite/62923cb4eb816eb9573b8e83?sel=62923cb4eb816eb9573b8e83
-* "Enumerable Magic #20 - Cascading Subsets" https://www.codewars.com/kumite/6292544538050cc16bfb89b8?sel=6292544538050cc16bfb89b8
 * "The observed PIN" https://www.codewars.com/kumite/62927bb11bd1bb8c8adafe63?sel=62927bb11bd1bb8c8adafe63
 * "Permutations" https://www.codewars.com/kumite/629287c838050ccf7cfb8c76?sel=629287c838050ccf7cfb8c76
 * "Matrix Determinant" https://www.codewars.com/kumite/62931adeeb816ec91e3b87b1?sel=62931adeeb816ec91e3b87b1
