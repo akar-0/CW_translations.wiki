@@ -84,3 +84,4 @@
 * "Testing 1-2-3" https://www.codewars.com/kumite/62a8cc35d6deb7006293d3a8?sel=62a8cc35d6deb7006293d3a8
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/62a8e310d6deb7002593d6cb?sel=62a8e310d6deb7002593d6cb
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/62a9140b26a665824e1909af?sel=62a9140b26a665824e1909af
+* "Greed is Good" https://www.codewars.com/kumite/62a93a4c26a66500591924c1?sel=62a93a4c26a66500591924c1
