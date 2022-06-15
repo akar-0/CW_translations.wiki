@@ -70,4 +70,5 @@
 * "Wood Cut" https://www.codewars.com/kumite/62a90f578b3370000ec5e8a4?sel=62a90f578b3370000ec5e8a4
 * "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/62a9233f26a6650059192233?sel=62a9233f26a6650059192233
 * "Largest Difference in Increasing Indexes" https://www.codewars.com/kumite/62a954a88b3370000ec5f0a3?sel=62a954a88b3370000ec5f0a3
+* "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/62aa2389ace483003e4817d5?sel=62aa2389ace483003e4817d5
 
