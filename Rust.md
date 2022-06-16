@@ -3,7 +3,6 @@
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62809d72cc1753c8895e1184?sel=62809d72cc1753c8895e1184
 * "A Challenging Sequence." https://www.codewars.com/kumite/6282aa9fb8a3ef2bd1c515d6?sel=6282aa9fb8a3ef2bd1c515d6
 * "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
-* "Pentabonacci" https://www.codewars.com/kumite/628384b60f20ad522141a55b?sel=628384b60f20ad522141a55b
 * "Count the divisible numbers" https://www.codewars.com/kumite/6283b77c515b50004bf8cb81?sel=6283b77c515b50004bf8cb81
 * "Incrementer" https://www.codewars.com/kumite/628491472f9a233fc8f29791?sel=628491472f9a233fc8f29791
 * "chmod calculator in octal." https://www.codewars.com/kumite/62849a6ad42f6536610675b5?sel=62849a6ad42f6536610675b5
