@@ -1,5 +1,4 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f927acc175300305e0d92?sel=627f927acc175300305e0d92
-* "pentabonnacci" https://www.codewars.com/kumite/6283afc71569e6006aabfe37?sel=6283afc71569e6006aabfe37
 * "Corner circle" https://www.codewars.com/kumite/6283f20984bbe5005773aafa?sel=6283f20984bbe5005773aafa
 * "Simple frequency sort" https://www.codewars.com/kumite/6283fcb6d918b3000ec0143e?sel=6283fcb6d918b3000ec0143e
 * "chmod calculator in octal." https://www.codewars.com/kumite/6284ddc50c98370016f4c3a7?sel=6284ddc50c98370016f4c3a7
