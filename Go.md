@@ -1,5 +1,4 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f927acc175300305e0d92?sel=627f927acc175300305e0d92
-* "Simple frequency sort" https://www.codewars.com/kumite/6283fcb6d918b3000ec0143e?sel=6283fcb6d918b3000ec0143e
 * "chmod calculator in octal." https://www.codewars.com/kumite/6284ddc50c98370016f4c3a7?sel=6284ddc50c98370016f4c3a7
 * "Special Multiples" https://www.codewars.com/kumite/6285ec069daaca3b07936dc9?sel=6285ec069daaca3b07936dc9
 * "Sections" https://www.codewars.com/kumite/62877b394f91753474e6065e?sel=62877b394f91753474e6065e
