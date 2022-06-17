@@ -1,7 +1,6 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62807b58cc17534ea05e1ebe?sel=62807b58cc17534ea05e1ebe
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62809d72cc1753c8895e1184?sel=62809d72cc1753c8895e1184
-* "A Challenging Sequence." https://www.codewars.com/kumite/6282aa9fb8a3ef2bd1c515d6?sel=6282aa9fb8a3ef2bd1c515d6
 * "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
 * "Count the divisible numbers" https://www.codewars.com/kumite/6283b77c515b50004bf8cb81?sel=6283b77c515b50004bf8cb81
 * "Incrementer" https://www.codewars.com/kumite/628491472f9a233fc8f29791?sel=628491472f9a233fc8f29791
@@ -17,7 +16,6 @@
 * "ISBN-10 Validation" https://www.codewars.com/kumite/62891f7eb7d0778ae2a88b48?sel=62891f7eb7d0778ae2a88b48
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/62892fdf6c67ece8bd6de038?sel=62892fdf6c67ece8bd6de038
 * "Formula 1 Race" https://www.codewars.com/kumite/62898d214a9bf86087db9f8d?sel=62898d214a9bf86087db9f8d
-* "Bananas" https://www.codewars.com/kumite/628a38db97efa50023249931?sel=628a38db97efa50023249931
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/628a51c84a9bf83f80dba12c?sel=628a51c84a9bf83f80dba12c
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/628a5f924dda2f00177e475e?sel=628a5f924dda2f00177e475e
 * " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/628a750e361c7869edf46002?sel=628a750e361c7869edf46002
@@ -44,7 +42,6 @@
 * "Handshake problem" https://www.codewars.com/kumite/6294e50b38050cc600fbafcf?sel=6294e50b38050cc600fbafcf
 * "Shortest Knight Path" https://www.codewars.com/kumite/6294f0b2fc848100356735cf?sel=6294f0b2fc848100356735cf
 * "Smallest possible sum " https://www.codewars.com/kumite/6294fe8e3102cd005889b785?sel=6294fe8e3102cd005889b785
-* "All Balanced Parentheses" https://www.codewars.com/kumite/629511eb3102cd003e89b966?sel=629511eb3102cd003e89b966
 * "Exclamation marks series #7: Remove words from the sentence if it contains one exclamation mark " https://www.codewars.com/kumite/6295c0ba13690400315fe878?sel=6295c0ba13690400315fe878
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/6296f9a0286c94003cfa2909?sel=6296f9a0286c94003cfa2909
 * "Is this my tail?" https://www.codewars.com/kumite/629746cf8073fd005880c921?sel=629746cf8073fd005880c921
