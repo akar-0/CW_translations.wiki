@@ -85,4 +85,5 @@
 * "Rock Paper Scissors!" https://www.codewars.com/kumite/62aae83aee7850000fe3a3f0?sel=62aae83aee7850000fe3a3f0
 * "Make A Window" https://www.codewars.com/kumite/62ad57a63809a40039982021?sel=62ad57a63809a40039982021
 * "The Hunger Games - Zoo Disaster!" https://www.codewars.com/kumite/62adf190cb69a449722ecbcb?sel=62adf190cb69a449722ecbcb
+* "Object Oriented Piracy " https://www.codewars.com/kumite/62ae1b6acb69a4000f2edc39?sel=62ae1b6acb69a4000f2edc39
 
