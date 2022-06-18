@@ -69,4 +69,5 @@
 * "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/62aa2389ace483003e4817d5?sel=62aa2389ace483003e4817d5
 * "Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? " https://www.codewars.com/kumite/62aab7a67323600015b69efc?sel=62aab7a67323600015b69efc
 * "Cockroach Bug Scatter" https://www.codewars.com/kumite/62acadf0d1a04a0044093b3f?sel=62acadf0d1a04a0044093b3f
+* "Make A Window" https://www.codewars.com/kumite/62ad5ca60683c600649c8120?sel=62ad5ca60683c600649c8120
 
