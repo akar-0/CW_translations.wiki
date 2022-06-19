@@ -86,4 +86,5 @@
 * "The Hunger Games - Zoo Disaster!" https://www.codewars.com/kumite/62adf190cb69a449722ecbcb?sel=62adf190cb69a449722ecbcb
 * "Largest Elements" https://www.codewars.com/kumite/62aea05968641900554627e5?sel=62aea05968641900554627e5
 * "Head, Tail, Init and Last" https://www.codewars.com/kumite/62aeaeec032cd20062e9799e?sel=62aeaeec032cd20062e9799e
+* "Building Spheres" https://www.codewars.com/kumite/62aeb432af04a7000fe57621?sel=62aeb432af04a7000fe57621
 
