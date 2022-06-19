@@ -87,4 +87,5 @@
 * "Largest Elements" https://www.codewars.com/kumite/62aea05968641900554627e5?sel=62aea05968641900554627e5
 * "Head, Tail, Init and Last" https://www.codewars.com/kumite/62aeaeec032cd20062e9799e?sel=62aeaeec032cd20062e9799e
 * "Building Spheres" https://www.codewars.com/kumite/62aeb432af04a7000fe57621?sel=62aeb432af04a7000fe57621
+* "Building blocks" https://www.codewars.com/kumite/62aec93e032cd2001fe97c45?sel=62aec93e032cd2001fe97c45
 
