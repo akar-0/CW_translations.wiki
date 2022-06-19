@@ -90,4 +90,5 @@
 * "Building blocks" https://www.codewars.com/kumite/62aec93e032cd2001fe97c45?sel=62aec93e032cd2001fe97c45
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62af0586032cd20016e9850e?sel=62af0586032cd20016e9850e
 * "Sort with a sorting array" https://www.codewars.com/kumite/62af162c032cd20062e985ee?sel=62af162c032cd20062e985ee
+* "Merge two sorted arrays into one" https://www.codewars.com/kumite/62af5db1032cd20058e99113?sel=62af5db1032cd20058e99113
 
