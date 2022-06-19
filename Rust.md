@@ -89,4 +89,5 @@
 * "Building Spheres" https://www.codewars.com/kumite/62aeb432af04a7000fe57621?sel=62aeb432af04a7000fe57621
 * "Building blocks" https://www.codewars.com/kumite/62aec93e032cd2001fe97c45?sel=62aec93e032cd2001fe97c45
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62af0586032cd20016e9850e?sel=62af0586032cd20016e9850e
+* "Sort with a sorting array" https://www.codewars.com/kumite/62af162c032cd20062e985ee?sel=62af162c032cd20062e985ee
 
