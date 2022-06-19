@@ -151,6 +151,7 @@
 * "Formula 1 Race" https://www.codewars.com/kumite/628978bf4a9bf860d1db9e1f?sel=628978bf4a9bf860d1db9e1f
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62a4d15466ef4400502a7256?sel=62a4d15466ef4400502a7256
 * "Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? " https://www.codewars.com/kumite/62aabca1ee7850003ee39d72?sel=62aabca1ee7850003ee39d72
+* "Consecutive Vowels in a String" https://www.codewars.com/kumite/62af6a7faf04a7006ae58b28?sel=62af6a7faf04a7006ae58b28
 
 
 
