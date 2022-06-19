@@ -9,7 +9,6 @@
 * "Run-length encoding" https://www.codewars.com/kumite/6285388cbfcfe0000fb35e5e?sel=6285388cbfcfe0000fb35e5e
 * "Special Multiples" https://www.codewars.com/kumite/62855a20a6143c00177df856?sel=62855a20a6143c00177df856
 * "Decompose a number" https://www.codewars.com/kumite/6285d94c9daaca3ba9936b5b?sel=6285d94c9daaca3ba9936b5b
-* "Triangular Treasure" https://www.codewars.com/kumite/6287684a2d911d02b2f559f1?sel=6287684a2d911d02b2f559f1
 * "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/6287c0d0ec2ea5440f423b2b?sel=6287c0d0ec2ea5440f423b2b
 * "What's a Perfect Power anyway?" https://www.codewars.com/kumite/6287cc890b56c3003276cf54?sel=6287cc890b56c3003276cf54
 * "Group Repeating Fractions" https://www.codewars.com/kumite/628806720687f700403f0a7b?sel=628806720687f700403f0a7b
@@ -85,5 +84,4 @@
 * "Rock Paper Scissors!" https://www.codewars.com/kumite/62aae83aee7850000fe3a3f0?sel=62aae83aee7850000fe3a3f0
 * "Make A Window" https://www.codewars.com/kumite/62ad57a63809a40039982021?sel=62ad57a63809a40039982021
 * "The Hunger Games - Zoo Disaster!" https://www.codewars.com/kumite/62adf190cb69a449722ecbcb?sel=62adf190cb69a449722ecbcb
-* "Object Oriented Piracy " https://www.codewars.com/kumite/62ae1b6acb69a4000f2edc39?sel=62ae1b6acb69a4000f2edc39
 
