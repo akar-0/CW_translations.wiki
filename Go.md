@@ -74,3 +74,4 @@
 * "Merge two sorted arrays into one" https://www.codewars.com/kumite/62af6f84af04a70017e58b98?sel=62af6f84af04a70017e58b98
 * "Write Number in Expanded Form" https://www.codewars.com/kumite/62b00175af04a7006ae598e5?sel=62b00175af04a7006ae598e5
 * "Chain me" https://www.codewars.com/kumite/62b00571686419962d463b41?sel=62b00571686419962d463b41
+* "For whom the Bell tolls" https://www.codewars.com/kumite/62b21545e3eaf6003195d08f?sel=62b21545e3eaf6003195d08f
