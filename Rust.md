@@ -91,4 +91,5 @@
 * "Sort with a sorting array" https://www.codewars.com/kumite/62af162c032cd20062e985ee?sel=62af162c032cd20062e985ee
 * "Merge two sorted arrays into one" https://www.codewars.com/kumite/62af5db1032cd20058e99113?sel=62af5db1032cd20058e99113
 * "The Lift" https://www.codewars.com/kumite/62af7601686419000e464172?sel=62af7601686419000e464172
+* "SevenAte9" https://www.codewars.com/kumite/62b291ce5e0db200570e54c6?sel=62b291ce5e0db200570e54c6
 
