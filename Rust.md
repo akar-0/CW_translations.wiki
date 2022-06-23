@@ -1,6 +1,5 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62807b58cc17534ea05e1ebe?sel=62807b58cc17534ea05e1ebe
-* "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62809d72cc1753c8895e1184?sel=62809d72cc1753c8895e1184
 * "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
 * "Count the divisible numbers" https://www.codewars.com/kumite/6283b77c515b50004bf8cb81?sel=6283b77c515b50004bf8cb81
 * "Incrementer" https://www.codewars.com/kumite/628491472f9a233fc8f29791?sel=628491472f9a233fc8f29791
