@@ -79,3 +79,4 @@
 * "Ping Pong" https://www.codewars.com/kumite/62b316d356d4970058643751?sel=62b316d356d4970058643751
 * "Basics 04: Rotate Matrix" https://www.codewars.com/kumite/62b3aef7170dcf001158c3ba?sel=62b3aef7170dcf001158c3ba
 * "What adds up" https://www.codewars.com/kumite/62b3c16d170dcf003f58c514?sel=62b3c16d170dcf003f58c514
+* "Filter unused digits" https://www.codewars.com/kumite/62b3eafa170dcf003b58c8e5?sel=62b3eafa170dcf003b58c8e5
