@@ -93,3 +93,4 @@
 * "Basics 04: Rotate Matrix" https://www.codewars.com/kumite/62b3a851170dcf000f58c336?sel=62b3a851170dcf000f58c336
 * "What adds up" https://www.codewars.com/kumite/62b3bbebc9f2c8003d148fb9?sel=62b3bbebc9f2c8003d148fb9
 * "Filter unused digits" https://www.codewars.com/kumite/62b3dbc8170dcf005358c778?sel=62b3dbc8170dcf005358c778
+*  "Equal Sides Of An Array" https://www.codewars.com/kumite/62b41845170dcf000f58cf3f?sel=62b41845170dcf000f58cf3f
