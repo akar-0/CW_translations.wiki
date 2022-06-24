@@ -152,7 +152,7 @@
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62a4d15466ef4400502a7256?sel=62a4d15466ef4400502a7256
 * "Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? " https://www.codewars.com/kumite/62aabca1ee7850003ee39d72?sel=62aabca1ee7850003ee39d72
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62af6a7faf04a7006ae58b28?sel=62af6a7faf04a7006ae58b28
-* "For whom the Bell tolls" https://www.codewars.com/kumite/62b2171762c66500509696b8?sel=62b2171762c66500509696b8
+* "Fibonacci, Tribonacci and friends" https://www.codewars.com/kumite/62b58643816b2c2309d796fa?sel=62b58643816b2c2309d796fa
 
 
 
