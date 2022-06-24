@@ -94,3 +94,4 @@
 * "What adds up" https://www.codewars.com/kumite/62b3bbebc9f2c8003d148fb9?sel=62b3bbebc9f2c8003d148fb9
 * "Filter unused digits" https://www.codewars.com/kumite/62b3dbc8170dcf005358c778?sel=62b3dbc8170dcf005358c778
 *  "Equal Sides Of An Array" https://www.codewars.com/kumite/62b41845170dcf000f58cf3f?sel=62b41845170dcf000f58cf3f
+* "Fibonacci, Tribonacci and friends" https://www.codewars.com/kumite/62b5396e0ee74b000f9f9244?sel=62b5396e0ee74b000f9f9244
