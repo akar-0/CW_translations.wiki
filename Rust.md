@@ -96,3 +96,4 @@
 * "Fibonacci, Tribonacci and friends" https://www.codewars.com/kumite/62b5396e0ee74b000f9f9244?sel=62b5396e0ee74b000f9f9244
 * "Powers of 2" https://www.codewars.com/kumite/62b599328e12f8003e94cd19?sel=62b599328e12f8003e94cd19
 * "Game Hit the target" https://www.codewars.com/kumite/62b59d1c0ee74b000f9fa1e8?sel=62b59d1c0ee74b000f9fa1e8
+* "Game Hit the target - 2nd part" https://www.codewars.com/kumite/62b6904e0ee74b004b9fbd03?sel=62b6904e0ee74b004b9fbd03
