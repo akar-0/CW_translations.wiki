@@ -83,3 +83,4 @@
 * "Equal Sides Of An Array" https://www.codewars.com/kumite/62b46c5af90eac004bf13f2b?sel=62b46c5af90eac004bf13f2b
 * "Fibonacci, Tribonacci and friends" https://www.codewars.com/kumite/62b546ce285b9d00247c628c?sel=62b546ce285b9d00247c628c
 * "Game Hit the target" https://www.codewars.com/kumite/62b67f19211432005d05bd11?sel=62b67f19211432005d05bd11
+* "Game Hit the target - 2nd part" https://www.codewars.com/kumite/62b698390ee74bcf439f7272?sel=62b698390ee74bcf439f7272
