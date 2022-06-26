@@ -95,4 +95,5 @@
 * "Fibonacci, Tribonacci and friends" https://www.codewars.com/kumite/62b5396e0ee74b000f9f9244?sel=62b5396e0ee74b000f9f9244
 * "Powers of 2" https://www.codewars.com/kumite/62b599328e12f8003e94cd19?sel=62b599328e12f8003e94cd19
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62b76ceb8e12f8002495090b?sel=62b76ceb8e12f8002495090b
+* "Integer triangles" https://www.codewars.com/kumite/62b80e898e12f863ba94c3ad?sel=62b80e898e12f863ba94c3ad
 
