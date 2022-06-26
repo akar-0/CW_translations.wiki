@@ -85,3 +85,4 @@
 * "Transformation of a Number Through Prime Factorization" https://www.codewars.com/kumite/62b818cea9bbf70065f20ca5?sel=62b818cea9bbf70065f20ca5
 * "Find four numbers" https://www.codewars.com/kumite/62b827408e12f80024951cb8?sel=62b827408e12f80024951cb8
 * "Simple Fun #206: Factorial Digits" https://www.codewars.com/kumite/62b82f22a9bbf70046f210ba?sel=62b82f22a9bbf70046f210ba
+* "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b843048e12f8004b9523d7?sel=62b843048e12f8004b9523d7
