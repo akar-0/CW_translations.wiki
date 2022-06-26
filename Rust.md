@@ -96,4 +96,5 @@
 * "Powers of 2" https://www.codewars.com/kumite/62b599328e12f8003e94cd19?sel=62b599328e12f8003e94cd19
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62b76ceb8e12f8002495090b?sel=62b76ceb8e12f8002495090b
 * "Integer triangles" https://www.codewars.com/kumite/62b80e898e12f863ba94c3ad?sel=62b80e898e12f863ba94c3ad
+* "Find four numbers" https://www.codewars.com/kumite/62b822ed8e12f8a65194bb75?sel=62b822ed8e12f8a65194bb75
 
