@@ -102,4 +102,5 @@
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b8391d0ee74bcf439f9ec7?sel=62b8391d0ee74bcf439f9ec7
 * "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/62b85502b16c630058075105?sel=62b85502b16c630058075105
 * "Constrained GCD" https://www.codewars.com/kumite/62b8602fa9bbf7000ff2173c?sel=62b8602fa9bbf7000ff2173c
+* "Subsequence Product Sum" https://www.codewars.com/kumite/62b86ad5a9bbf70046f219ee?sel=62b86ad5a9bbf70046f219ee
 
