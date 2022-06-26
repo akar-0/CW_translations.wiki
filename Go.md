@@ -81,4 +81,4 @@
 * "Fibonacci, Tribonacci and friends" https://www.codewars.com/kumite/62b546ce285b9d00247c628c?sel=62b546ce285b9d00247c628c
 * "Backspaces in string" https://www.codewars.com/kumite/62b6ba108e12f8005894eec1?sel=62b6ba108e12f8005894eec1
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62b772d1211432005d05d6d5?sel=62b772d1211432005d05d6d5
-* "" https://www.codewars.com/kumite/62b81260ffc946001e879272?sel=62b81260ffc946001e879272
+* "Integer triangles" https://www.codewars.com/kumite/62b81260ffc946001e879272?sel=62b81260ffc946001e879272
