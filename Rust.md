@@ -101,5 +101,4 @@
 * "Moving Zeros To The End" https://www.codewars.com/kumite/62b831baa9bbf783f5f2084e?sel=62b831baa9bbf783f5f2084e
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b8391d0ee74bcf439f9ec7?sel=62b8391d0ee74bcf439f9ec7
 * "Subsequence Product Sum" https://www.codewars.com/kumite/62b86ad5a9bbf70046f219ee?sel=62b86ad5a9bbf70046f219ee
-* "Challenge Fun #14: Target Game" https://www.codewars.com/kumite/62b872b48e12f838bc94b53b?sel=62b872b48e12f838bc94b53b
 
