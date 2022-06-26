@@ -82,3 +82,4 @@
 * "Backspaces in string" https://www.codewars.com/kumite/62b6ba108e12f8005894eec1?sel=62b6ba108e12f8005894eec1
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62b772d1211432005d05d6d5?sel=62b772d1211432005d05d6d5
 * "Integer triangles" https://www.codewars.com/kumite/62b81260ffc946001e879272?sel=62b81260ffc946001e879272
+* "Transformation of a Number Through Prime Factorization" https://www.codewars.com/kumite/62b818cea9bbf70065f20ca5?sel=62b818cea9bbf70065f20ca5
