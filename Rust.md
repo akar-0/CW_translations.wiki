@@ -98,4 +98,5 @@
 * "Integer triangles" https://www.codewars.com/kumite/62b80e898e12f863ba94c3ad?sel=62b80e898e12f863ba94c3ad
 * "Find four numbers" https://www.codewars.com/kumite/62b822ed8e12f8a65194bb75?sel=62b822ed8e12f8a65194bb75
 * "Simple Fun #206: Factorial Digits" https://www.codewars.com/kumite/62b82d070ee74b004b9fe928?sel=62b82d070ee74b004b9fe928
+* "Moving Zeros To The End" https://www.codewars.com/kumite/62b831baa9bbf783f5f2084e?sel=62b831baa9bbf783f5f2084e
 
