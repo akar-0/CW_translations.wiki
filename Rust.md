@@ -100,7 +100,6 @@
 * "Simple Fun #206: Factorial Digits" https://www.codewars.com/kumite/62b82d070ee74b004b9fe928?sel=62b82d070ee74b004b9fe928
 * "Moving Zeros To The End" https://www.codewars.com/kumite/62b831baa9bbf783f5f2084e?sel=62b831baa9bbf783f5f2084e
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b8391d0ee74bcf439f9ec7?sel=62b8391d0ee74bcf439f9ec7
-* "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/62b85502b16c630058075105?sel=62b85502b16c630058075105
-* "Constrained GCD" https://www.codewars.com/kumite/62b8602fa9bbf7000ff2173c?sel=62b8602fa9bbf7000ff2173c
 * "Subsequence Product Sum" https://www.codewars.com/kumite/62b86ad5a9bbf70046f219ee?sel=62b86ad5a9bbf70046f219ee
+* "Challenge Fun #14: Target Game" https://www.codewars.com/kumite/62b872b48e12f838bc94b53b?sel=62b872b48e12f838bc94b53b
 
