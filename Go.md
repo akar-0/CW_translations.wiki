@@ -87,3 +87,4 @@
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b843048e12f8004b9523d7?sel=62b843048e12f8004b9523d7
 * "Probabilities for Sums in Rolling Cubic Dice" https://www.codewars.com/kumite/62b84a24b16c63004a07503a?sel=62b84a24b16c63004a07503a
 * "Simple Fun #339: Maximum Product 2" https://www.codewars.com/kumite/62b85bf0a9bbf7003ef217e0?sel=62b85bf0a9bbf7003ef217e0
+* "Constrained GCD" https://www.codewars.com/kumite/62b863950ee74b000f9ff40f?sel=62b863950ee74b000f9ff40f
