@@ -86,3 +86,4 @@
 * "Simple Fun #206: Factorial Digits" https://www.codewars.com/kumite/62b82f22a9bbf70046f210ba?sel=62b82f22a9bbf70046f210ba
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b843048e12f8004b9523d7?sel=62b843048e12f8004b9523d7
 * "Probabilities for Sums in Rolling Cubic Dice" https://www.codewars.com/kumite/62b84a24b16c63004a07503a?sel=62b84a24b16c63004a07503a
+* "City Swim - 2D (TowerFlood And PlainFlood)" https://www.codewars.com/kumite/62b88288a9bbf7005af21c3d?sel=62b88288a9bbf7005af21c3d
