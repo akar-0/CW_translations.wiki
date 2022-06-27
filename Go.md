@@ -85,3 +85,4 @@
 * "Simple Fun #206: Factorial Digits" https://www.codewars.com/kumite/62b82f22a9bbf70046f210ba?sel=62b82f22a9bbf70046f210ba
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b843048e12f8004b9523d7?sel=62b843048e12f8004b9523d7
 * "Dead Ants" https://www.codewars.com/kumite/62b925d9b16c6300580766c9?sel=62b925d9b16c6300580766c9
+* "Head, Tail, Init and Last" https://www.codewars.com/kumite/62b944f10ee74b011f9fd662?sel=62b944f10ee74b011f9fd662
