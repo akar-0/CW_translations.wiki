@@ -101,5 +101,4 @@
 * "Moving Zeros To The End" https://www.codewars.com/kumite/62b831baa9bbf783f5f2084e?sel=62b831baa9bbf783f5f2084e
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b8391d0ee74bcf439f9ec7?sel=62b8391d0ee74bcf439f9ec7
 * "Subsequence Product Sum" https://www.codewars.com/kumite/62b86ad5a9bbf70046f219ee?sel=62b86ad5a9bbf70046f219ee
-* "Simultaneous Equations - Three Variables" https://www.codewars.com/kumite/62b88c07a9bbf7000ff21d04?sel=62b88c07a9bbf7000ff21d04
-
+* ""Dead ants" https://www.codewars.com/kumite/62b9224bb16c6336e5076292?sel=62b9224bb16c6336e5076292
