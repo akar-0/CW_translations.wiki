@@ -81,10 +81,8 @@
 * "Backspaces in string" https://www.codewars.com/kumite/62b6ba108e12f8005894eec1?sel=62b6ba108e12f8005894eec1
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62b772d1211432005d05d6d5?sel=62b772d1211432005d05d6d5
 * "Integer triangles" https://www.codewars.com/kumite/62b81260ffc946001e879272?sel=62b81260ffc946001e879272
-* "Transformation of a Number Through Prime Factorization" https://www.codewars.com/kumite/62b818cea9bbf70065f20ca5?sel=62b818cea9bbf70065f20ca5
 * "Find four numbers" https://www.codewars.com/kumite/62b827408e12f80024951cb8?sel=62b827408e12f80024951cb8
 * "Simple Fun #206: Factorial Digits" https://www.codewars.com/kumite/62b82f22a9bbf70046f210ba?sel=62b82f22a9bbf70046f210ba
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b843048e12f8004b9523d7?sel=62b843048e12f8004b9523d7
-* "Probabilities for Sums in Rolling Cubic Dice" https://www.codewars.com/kumite/62b84a24b16c63004a07503a?sel=62b84a24b16c63004a07503a
-* "City Swim - 2D (TowerFlood And PlainFlood)" https://www.codewars.com/kumite/62b88288a9bbf7005af21c3d?sel=62b88288a9bbf7005af21c3d
 * "Dead Ants" https://www.codewars.com/kumite/62b925d9b16c6300580766c9?sel=62b925d9b16c6300580766c9
+* "Simultaneous Equations - Three Variables" https://www.codewars.com/kumite/62b91d57b16c6300330767d4?sel=62b91d57b16c6300330767d4
