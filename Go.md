@@ -87,3 +87,4 @@
 * "Dead Ants" https://www.codewars.com/kumite/62b925d9b16c6300580766c9?sel=62b925d9b16c6300580766c9
 * "Head, Tail, Init and Last" https://www.codewars.com/kumite/62b944f10ee74b011f9fd662?sel=62b944f10ee74b011f9fd662
 * "Find the unique string" https://www.codewars.com/kumite/62b94e56b16c6336e50766f9?sel=62b94e56b16c6336e50766f9
+* "Hanoi record" https://www.codewars.com/kumite/62b98e7cea26fa0055aa4069?sel=62b98e7cea26fa0055aa4069
