@@ -101,3 +101,4 @@
 * "Subsequence Product Sum" https://www.codewars.com/kumite/62b86ad5a9bbf70046f219ee?sel=62b86ad5a9bbf70046f219ee
 * ""Dead ants" https://www.codewars.com/kumite/62b9224bb16c6336e5076292?sel=62b9224bb16c6336e5076292
 * "Hanoi record" https://www.codewars.com/kumite/62b98a0d0ee74b0058a01545?sel=62b98a0d0ee74b0058a01545
+* "Stanton measure" https://www.codewars.com/kumite/62b9c48c3d0e4c003e844d10?sel=62b9c48c3d0e4c003e844d10
