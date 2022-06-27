@@ -89,3 +89,4 @@
 * "Find the unique string" https://www.codewars.com/kumite/62b94e56b16c6336e50766f9?sel=62b94e56b16c6336e50766f9
 * "Hanoi record" https://www.codewars.com/kumite/62b98e7cea26fa0055aa4069?sel=62b98e7cea26fa0055aa4069
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62b9b4f88e12f80024954f71?sel=62b9b4f88e12f80024954f71
+* "Rock Paper Scissors!" https://www.codewars.com/kumite/62b9bd860ee74b011f9fe9b6?sel=62b9bd860ee74b011f9fe9b6
