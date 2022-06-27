@@ -90,3 +90,4 @@
 * "Hanoi record" https://www.codewars.com/kumite/62b98e7cea26fa0055aa4069?sel=62b98e7cea26fa0055aa4069
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62b9b4f88e12f80024954f71?sel=62b9b4f88e12f80024954f71
 * "Rock Paper Scissors!" https://www.codewars.com/kumite/62b9bd860ee74b011f9fe9b6?sel=62b9bd860ee74b011f9fe9b6
+* "Stanton measure" https://www.codewars.com/kumite/62b9cae3ea26fa004baa4a22?sel=62b9cae3ea26fa004baa4a22
