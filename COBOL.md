@@ -153,6 +153,7 @@
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62af6a7faf04a7006ae58b28?sel=62af6a7faf04a7006ae58b28
 * "Fibonacci, Tribonacci and friends" https://www.codewars.com/kumite/62b58643816b2c2309d796fa?sel=62b58643816b2c2309d796fa
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62b778da211432636c05d238?sel=62b778da211432636c05d238
+* "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62ba11fd7a7e7e005c461480?sel=62ba11fd7a7e7e005c461480
 
 
 
