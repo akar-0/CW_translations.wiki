@@ -14,7 +14,6 @@
 * "ISBN-10 Validation" https://www.codewars.com/kumite/62891f7eb7d0778ae2a88b48?sel=62891f7eb7d0778ae2a88b48
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/62892fdf6c67ece8bd6de038?sel=62892fdf6c67ece8bd6de038
 * "Formula 1 Race" https://www.codewars.com/kumite/62898d214a9bf86087db9f8d?sel=62898d214a9bf86087db9f8d
-* "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/628a51c84a9bf83f80dba12c?sel=628a51c84a9bf83f80dba12c
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/628a5f924dda2f00177e475e?sel=628a5f924dda2f00177e475e
 * " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/628a750e361c7869edf46002?sel=628a750e361c7869edf46002
 * "Merged String Checker" https://www.codewars.com/kumite/628b70c2739c50004ad810fc?sel=628b70c2739c50004ad810fc
