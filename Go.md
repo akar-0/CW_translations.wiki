@@ -91,3 +91,4 @@
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62b9b4f88e12f80024954f71?sel=62b9b4f88e12f80024954f71
 * "Rock Paper Scissors!" https://www.codewars.com/kumite/62b9bd860ee74b011f9fe9b6?sel=62b9bd860ee74b011f9fe9b6
 * "Stanton measure" https://www.codewars.com/kumite/62b9cae3ea26fa004baa4a22?sel=62b9cae3ea26fa004baa4a22
+* "Most profit from stock quotes" https://www.codewars.com/kumite/62ba1bdad7c3b2001a651e09?sel=62ba1bdad7c3b2001a651e09
