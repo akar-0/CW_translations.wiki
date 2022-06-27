@@ -61,7 +61,6 @@
 * "Coprime Validator" https://www.codewars.com/kumite/629dd5eaa662fd00655949b5?sel=629dd5eaa662fd00655949b5
 * "CSV representation of array" https://www.codewars.com/kumite/629e694c24b9810cd43b31cb?sel=629e694c24b9810cd43b31cb
 * "Rotate Array" https://www.codewars.com/kumite/629e79143bcb990c6381883b?sel=629e79143bcb990c6381883b
-* "Where is my parent!?(cry)" https://www.codewars.com/kumite/629e8ba63bcb990cfd818a4e?sel=629e8ba63bcb990cfd818a4e
 * "Least Common Multiple" https://www.codewars.com/kumite/629faf8d1fc52f0e0a380770?sel=629faf8d1fc52f0e0a380770
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62a03d9cff1ac93cb3eb7c7f?sel=62a03d9cff1ac93cb3eb7c7f
 * "Find the unknown digit" https://www.codewars.com/kumite/62a0bd77ff1ac93d79eb8cdc?sel=62a0bd77ff1ac93d79eb8cdc
