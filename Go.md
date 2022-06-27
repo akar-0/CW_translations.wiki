@@ -87,3 +87,4 @@
 * "Dead Ants" https://www.codewars.com/kumite/62b925d9b16c6300580766c9?sel=62b925d9b16c6300580766c9
 * "Simultaneous Equations - Three Variables" https://www.codewars.com/kumite/62b91d57b16c6300330767d4?sel=62b91d57b16c6300330767d4
 * "Simple Fun #127: Prime Operations" https://www.codewars.com/kumite/62b936dab16c63003d076ad0?sel=62b936dab16c63003d076ad0
+* "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/62b93bee8e12f8b3d294b405?sel=62b93bee8e12f8b3d294b405
