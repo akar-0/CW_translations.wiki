@@ -101,4 +101,3 @@
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b8391d0ee74bcf439f9ec7?sel=62b8391d0ee74bcf439f9ec7
 * "Subsequence Product Sum" https://www.codewars.com/kumite/62b86ad5a9bbf70046f219ee?sel=62b86ad5a9bbf70046f219ee
 * ""Dead ants" https://www.codewars.com/kumite/62b9224bb16c6336e5076292?sel=62b9224bb16c6336e5076292
-* "Simple Fun #127: Prime Operations" https://www.codewars.com/kumite/62b931b88e12f8acf494b3fd?sel=62b931b88e12f8acf494b3fd
