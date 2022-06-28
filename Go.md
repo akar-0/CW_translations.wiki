@@ -62,7 +62,6 @@
 * "Packing your backpack" https://www.codewars.com/kumite/62a8d7aed6deb7001893d3d5?sel=62a8d7aed6deb7001893d3d5
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/62a8e1bc936a4a003d0b6fe3?sel=62a8e1bc936a4a003d0b6fe3
 * "Wood Cut" https://www.codewars.com/kumite/62a90f578b3370000ec5e8a4?sel=62a90f578b3370000ec5e8a4
-* "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/62a9233f26a6650059192233?sel=62a9233f26a6650059192233
 * "Largest Difference in Increasing Indexes" https://www.codewars.com/kumite/62a954a88b3370000ec5f0a3?sel=62a954a88b3370000ec5f0a3
 * "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/62aa2389ace483003e4817d5?sel=62aa2389ace483003e4817d5
 * "Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? " https://www.codewars.com/kumite/62aab7a67323600015b69efc?sel=62aab7a67323600015b69efc
