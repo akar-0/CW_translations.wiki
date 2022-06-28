@@ -90,3 +90,4 @@
 * "Simple Fun #170: Sum Groups" https://www.codewars.com/kumite/62ba883b51eb60000f3cdee5?sel=62ba883b51eb60000f3cdee5
 * "Sorting on planet Twisted-3-7" https://www.codewars.com/kumite/62baa2c5db9bc90064a249ce?sel=62baa2c5db9bc90064a249ce
 * "Ant Bridge" https://www.codewars.com/kumite/62bab68504c6ed002383508b?sel=62bab68504c6ed002383508b
+* "Beginner Series #3 Sum of Numbers" https://www.codewars.com/kumite/62bb3c2804c6eda4c58345a6?sel=62bb3c2804c6eda4c58345a6
