@@ -94,3 +94,4 @@
 * "Pete, the baker" https://www.codewars.com/kumite/62bb312a1e08ea001460c841?sel=62bb312a1e08ea001460c841
 * "Rule 30" https://www.codewars.com/kumite/62bb4a12db9bc9623da252f4?sel=62bb4a12db9bc9623da252f4
 * "The highest profit wins!" https://www.codewars.com/kumite/62bb4e87bc66fe004317dc3f?sel=62bb4e87bc66fe004317dc3f
+* "Efficient Power Modulo n" https://www.codewars.com/kumite/62bb51f251eb60a51c3cdf48?sel=62bb51f251eb60a51c3cdf48
