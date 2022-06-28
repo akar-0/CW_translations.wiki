@@ -44,7 +44,6 @@
 * "Differentiate a polynomial" https://www.codewars.com/kumite/62989548870df10cc179c821?sel=62989548870df10cc179c821
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/629b1ed6448d0b0377683b94?sel=629b1ed6448d0b0377683b94
 * "Convert a string to an array" https://www.codewars.com/kumite/629ba582b05f821b256708df?sel=629ba582b05f821b256708df
-* "How many numbers III?" https://www.codewars.com/kumite/629c1b27448d0bdd526839fa?sel=629c1b27448d0bdd526839fa
 * "Who likes it?" https://www.codewars.com/kumite/629dc4c66a0bc0a7cf28fc3f?sel=629dc4c66a0bc0a7cf28fc3f
 * "Coprime Validator" https://www.codewars.com/kumite/629dd868a662fd0017594a2d?sel=629dd868a662fd0017594a2d
 * "CSV representation of array" https://www.codewars.com/kumite/629e6cbcca718c0b5d6750f3?sel=629e6cbcca718c0b5d6750f3
@@ -61,7 +60,6 @@
 * "Longest sequence with zero sum" https://www.codewars.com/kumite/62a78b5ac82d0f003e6c816b?sel=62a78b5ac82d0f003e6c816b
 * "Packing your backpack" https://www.codewars.com/kumite/62a8d7aed6deb7001893d3d5?sel=62a8d7aed6deb7001893d3d5
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/62a8e1bc936a4a003d0b6fe3?sel=62a8e1bc936a4a003d0b6fe3
-* "Wood Cut" https://www.codewars.com/kumite/62a90f578b3370000ec5e8a4?sel=62a90f578b3370000ec5e8a4
 * "Largest Difference in Increasing Indexes" https://www.codewars.com/kumite/62a954a88b3370000ec5f0a3?sel=62a954a88b3370000ec5f0a3
 * "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/62aa2389ace483003e4817d5?sel=62aa2389ace483003e4817d5
 * "Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? " https://www.codewars.com/kumite/62aab7a67323600015b69efc?sel=62aab7a67323600015b69efc
