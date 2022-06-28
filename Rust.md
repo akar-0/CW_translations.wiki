@@ -103,3 +103,4 @@
 * "Stanton measure" https://www.codewars.com/kumite/62b9c48c3d0e4c003e844d10?sel=62b9c48c3d0e4c003e844d10
 * "Simple Fun #170: Sum Groups" https://www.codewars.com/kumite/62ba807868ffeb0057a70f84?sel=62ba807868ffeb0057a70f84
 * "Largest integer exponent" https://www.codewars.com/kumite/62bae5af1e08ea003c60c029?sel=62bae5af1e08ea003c60c029
+* "Pete, the baker" https://www.codewars.com/kumite/62bb312a1e08ea001460c841?sel=62bb312a1e08ea001460c841
