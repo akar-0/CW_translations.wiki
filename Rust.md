@@ -101,3 +101,4 @@
 * ""Dead ants" https://www.codewars.com/kumite/62b9224bb16c6336e5076292?sel=62b9224bb16c6336e5076292
 * "Hanoi record" https://www.codewars.com/kumite/62b98a0d0ee74b0058a01545?sel=62b98a0d0ee74b0058a01545
 * "Stanton measure" https://www.codewars.com/kumite/62b9c48c3d0e4c003e844d10?sel=62b9c48c3d0e4c003e844d10
+* "Simple Fun #170: Sum Groups" https://www.codewars.com/kumite/62ba807868ffeb0057a70f84?sel=62ba807868ffeb0057a70f84
