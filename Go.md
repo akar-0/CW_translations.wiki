@@ -93,3 +93,4 @@
 * "Beginner Series #3 Sum of Numbers" https://www.codewars.com/kumite/62bb3c2804c6eda4c58345a6?sel=62bb3c2804c6eda4c58345a6
 * "Pete, the baker" https://www.codewars.com/kumite/62bb312a1e08ea001460c841?sel=62bb312a1e08ea001460c841
 * "Rule 30" https://www.codewars.com/kumite/62bb4a12db9bc9623da252f4?sel=62bb4a12db9bc9623da252f4
+* "The highest profit wins!" https://www.codewars.com/kumite/62bb4e87bc66fe004317dc3f?sel=62bb4e87bc66fe004317dc3f
