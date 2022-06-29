@@ -104,3 +104,4 @@
 * "Simple Fun #170: Sum Groups" https://www.codewars.com/kumite/62ba807868ffeb0057a70f84?sel=62ba807868ffeb0057a70f84
 * "Largest integer exponent" https://www.codewars.com/kumite/62bae5af1e08ea003c60c029?sel=62bae5af1e08ea003c60c029
 * "Rule 30" https://www.codewars.com/kumite/62bb42561e08ea003c60caf2?sel=62bb42561e08ea003c60caf2
+* "Group in 10s" https://www.codewars.com/kumite/62bbc9f91e08ea9f9960c67a?sel=62bbc9f91e08ea9f9960c67a
