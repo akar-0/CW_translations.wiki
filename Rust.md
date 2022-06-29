@@ -106,3 +106,4 @@
 * "Rule 30" https://www.codewars.com/kumite/62bb42561e08ea003c60caf2?sel=62bb42561e08ea003c60caf2
 * "Group in 10s" https://www.codewars.com/kumite/62bbc9f91e08ea9f9960c67a?sel=62bbc9f91e08ea9f9960c67a
 * "Debug Sum of Digits of a Number" https://www.codewars.com/kumite/62bbddce51eb6014873cdcc8?sel=62bbddce51eb6014873cdcc8
+* "Evaluate a postfix expression" https://www.codewars.com/kumite/62bbec4204c6edb0a183583f?sel=62bbec4204c6edb0a183583f
