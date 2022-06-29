@@ -107,3 +107,4 @@
 * "Group in 10s" https://www.codewars.com/kumite/62bbc9f91e08ea9f9960c67a?sel=62bbc9f91e08ea9f9960c67a
 * "Debug Sum of Digits of a Number" https://www.codewars.com/kumite/62bbddce51eb6014873cdcc8?sel=62bbddce51eb6014873cdcc8
 * "Evaluate a postfix expression" https://www.codewars.com/kumite/62bbec4204c6edb0a183583f?sel=62bbec4204c6edb0a183583f
+* "Scaling Squared Strings" https://www.codewars.com/kumite/62bc3b7010c5fe004a8ba8fc?sel=62bc3b7010c5fe004a8ba8fc
