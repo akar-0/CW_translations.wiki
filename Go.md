@@ -95,3 +95,4 @@
 * "The highest profit wins!" https://www.codewars.com/kumite/62bb4e87bc66fe004317dc3f?sel=62bb4e87bc66fe004317dc3f
 * "Efficient Power Modulo n" https://www.codewars.com/kumite/62bb51f251eb60a51c3cdf48?sel=62bb51f251eb60a51c3cdf48
 * "Last digit of a large number" https://www.codewars.com/kumite/62bb5c301e08ea000f60cd5c?sel=62bb5c301e08ea000f60cd5c
+* "Debug Sum of Digits of a Number" https://www.codewars.com/kumite/62bbe07d1e08ea003160dc9a?sel=62bbe07d1e08ea003160dc9a
