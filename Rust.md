@@ -111,3 +111,4 @@
 * "Elementary Arithmetic - Carries Count" https://www.codewars.com/kumite/62bc4c580f2912006244c53a?sel=62bc4c580f2912006244c53a
 * "Knapsack Part 1 - The Greedy Solution" https://www.codewars.com/kumite/62bc6efdb9f16e003914ac72?sel=62bc6efdb9f16e003914ac72
 * "Typoglycemia Generator" https://www.codewars.com/kumite/62bc9452b9f16e005314b19a?sel=62bc9452b9f16e005314b19a
+* "How Many Numbers? II" https://www.codewars.com/kumite/62bc9dc3044fff002afb37b2?sel=62bc9dc3044fff002afb37b2
