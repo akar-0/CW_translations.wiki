@@ -100,3 +100,4 @@
 * "Evaluate a postfix expression" https://www.codewars.com/kumite/62bc18a804c6edb0a1835fe5?sel=62bc18a804c6edb0a1835fe5
 * "Bird Mountain" https://www.codewars.com/kumite/62bc26c051eb6014873ce7fe?sel=62bc26c051eb6014873ce7fe
 * "myjinxin katas #001 : Rotate, Remove, Return" https://www.codewars.com/kumite/62bd52d6ab36011b3ea4c915?sel=62bd52d6ab36011b3ea4c915
+* "Typoglycemia Generator" https://www.codewars.com/kumite/62bd5d2f2b3194002f277122?sel=62bd5d2f2b3194002f277122
