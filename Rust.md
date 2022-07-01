@@ -107,9 +107,7 @@
 * "Group in 10s" https://www.codewars.com/kumite/62bbc9f91e08ea9f9960c67a?sel=62bbc9f91e08ea9f9960c67a
 * "Debug Sum of Digits of a Number" https://www.codewars.com/kumite/62bbddce51eb6014873cdcc8?sel=62bbddce51eb6014873cdcc8
 * "Evaluate a postfix expression" https://www.codewars.com/kumite/62bbec4204c6edb0a183583f?sel=62bbec4204c6edb0a183583f
-* "Scaling Squared Strings" https://www.codewars.com/kumite/62bc3b7010c5fe004a8ba8fc?sel=62bc3b7010c5fe004a8ba8fc
 * "Elementary Arithmetic - Carries Count" https://www.codewars.com/kumite/62bc4c580f2912006244c53a?sel=62bc4c580f2912006244c53a
 * "Knapsack Part 1 - The Greedy Solution" https://www.codewars.com/kumite/62bc6efdb9f16e003914ac72?sel=62bc6efdb9f16e003914ac72
 * "Typoglycemia Generator" https://www.codewars.com/kumite/62bc9452b9f16e005314b19a?sel=62bc9452b9f16e005314b19a
-* "How Many Numbers? II" https://www.codewars.com/kumite/62bc9dc3044fff002afb37b2?sel=62bc9dc3044fff002afb37b2
 * "Connecting Values" https://www.codewars.com/kumite/62be85250f0b302835bf40ec?sel=62be85250f0b302835bf40ec
