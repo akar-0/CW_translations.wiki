@@ -103,3 +103,4 @@
 * "Typoglycemia Generator" https://www.codewars.com/kumite/62bd5d2f2b3194002f277122?sel=62bd5d2f2b3194002f277122
 * "Replace With Alphabet Position" https://www.codewars.com/kumite/62bd63b4aced63001e37a2fc?sel=62bd63b4aced63001e37a2fc
 * "Ratio of Bouncy Numbers" https://www.codewars.com/kumite/62bd7db1aced6310e237a3d8?sel=62bd7db1aced6310e237a3d8
+* "Replace every nth" https://www.codewars.com/kumite/62bf61793e03cc000ff8eb23?sel=62bf61793e03cc000ff8eb23
