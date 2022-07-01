@@ -112,3 +112,4 @@
 * "Typoglycemia Generator" https://www.codewars.com/kumite/62bc9452b9f16e005314b19a?sel=62bc9452b9f16e005314b19a
 * "Connecting Values" https://www.codewars.com/kumite/62be85250f0b302835bf40ec?sel=62be85250f0b302835bf40ec
 * "Remove the minimum" https://www.codewars.com/kumite/62bf45ec49b051acd1659b16?sel=62bf45ec49b051acd1659b16
+* "Replace every nth" https://www.codewars.com/kumite/62bf572189c9e8004f7a2c53?sel=62bf572189c9e8004f7a2c53
