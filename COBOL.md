@@ -155,6 +155,7 @@
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62b778da211432636c05d238?sel=62b778da211432636c05d238
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62ba11fd7a7e7e005c461480?sel=62ba11fd7a7e7e005c461480
 * "Simple Fun #170: Sum Groups" https://www.codewars.com/kumite/62ba919951eb601fa63cd9c8?sel=62ba919951eb601fa63cd9c8
+* "Replace every nth" https://www.codewars.com/kumite/62bf6b263e03cc000ff8ec03?sel=62bf6b263e03cc000ff8ec03
 
 
 
