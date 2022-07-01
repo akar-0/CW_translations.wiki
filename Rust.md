@@ -114,3 +114,4 @@
 * "How Many Numbers? II" https://www.codewars.com/kumite/62bc9dc3044fff002afb37b2?sel=62bc9dc3044fff002afb37b2
 * "myjinxin katas #001 : Rotate, Remove, Return" https://www.codewars.com/kumite/62bd43a1aced630031379e50?sel=62bd43a1aced630031379e50
 * "Ratio of Bouncy Numbers" https://www.codewars.com/kumite/62bd74182b31942020277290?sel=62bd74182b31942020277290
+* "Connecting Values" https://www.codewars.com/kumite/62be85250f0b302835bf40ec?sel=62be85250f0b302835bf40ec
