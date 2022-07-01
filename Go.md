@@ -102,4 +102,4 @@
 * "myjinxin katas #001 : Rotate, Remove, Return" https://www.codewars.com/kumite/62bd52d6ab36011b3ea4c915?sel=62bd52d6ab36011b3ea4c915
 * "Typoglycemia Generator" https://www.codewars.com/kumite/62bd5d2f2b3194002f277122?sel=62bd5d2f2b3194002f277122
 * "Replace With Alphabet Position" https://www.codewars.com/kumite/62bd63b4aced63001e37a2fc?sel=62bd63b4aced63001e37a2fc
-* "Fibonacci" https://www.codewars.com/kumite/62bdbe0e431fb100538e97f4?sel=62bdbe0e431fb100538e97f4
+* "Ratio of Bouncy Numbers" https://www.codewars.com/kumite/62bd7db1aced6310e237a3d8?sel=62bd7db1aced6310e237a3d8
