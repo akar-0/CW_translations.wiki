@@ -103,4 +103,5 @@
 * "Replace With Alphabet Position" https://www.codewars.com/kumite/62bd63b4aced63001e37a2fc?sel=62bd63b4aced63001e37a2fc
 * "Replace every nth" https://www.codewars.com/kumite/62bf61793e03cc000ff8eb23?sel=62bf61793e03cc000ff8eb23
 * "L1: Set Alarm" https://www.codewars.com/kumite/62c060fee8ed984b3694e944?sel=62c060fee8ed984b3694e944
+* "The range() function" https://www.codewars.com/kumite/62c0859be8ed98005894f3f9?sel=62c0859be8ed98005894f3f9
 
