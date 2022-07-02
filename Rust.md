@@ -113,3 +113,4 @@
 * "Connecting Values" https://www.codewars.com/kumite/62be85250f0b302835bf40ec?sel=62be85250f0b302835bf40ec
 * "Replace every nth" https://www.codewars.com/kumite/62bf572189c9e8004f7a2c53?sel=62bf572189c9e8004f7a2c53
 * "Total amount of points" https://www.codewars.com/kumite/62bfec2845ecb9004d303d2c?sel=62bfec2845ecb9004d303d2c
+* "Return the closest number multiple of 10" https://www.codewars.com/kumite/62c003f3d7d1934f7fcbd9af?sel=62c003f3d7d1934f7fcbd9af
