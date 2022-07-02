@@ -110,8 +110,4 @@
 * "Elementary Arithmetic - Carries Count" https://www.codewars.com/kumite/62bc4c580f2912006244c53a?sel=62bc4c580f2912006244c53a
 * "Knapsack Part 1 - The Greedy Solution" https://www.codewars.com/kumite/62bc6efdb9f16e003914ac72?sel=62bc6efdb9f16e003914ac72
 * "Typoglycemia Generator" https://www.codewars.com/kumite/62bc9452b9f16e005314b19a?sel=62bc9452b9f16e005314b19a
-* "Connecting Values" https://www.codewars.com/kumite/62be85250f0b302835bf40ec?sel=62be85250f0b302835bf40ec
 * "Replace every nth" https://www.codewars.com/kumite/62bf572189c9e8004f7a2c53?sel=62bf572189c9e8004f7a2c53
-* "Total amount of points" https://www.codewars.com/kumite/62bfec2845ecb9004d303d2c?sel=62bfec2845ecb9004d303d2c
-* "Return the closest number multiple of 10" https://www.codewars.com/kumite/62c003f3d7d1934f7fcbd9af?sel=62c003f3d7d1934f7fcbd9af
-* "Compare within margin" https://www.codewars.com/kumite/62c013d82af4fc004bad4904?sel=62c013d82af4fc004bad4904
