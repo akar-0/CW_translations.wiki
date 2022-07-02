@@ -105,3 +105,4 @@
 * "Ratio of Bouncy Numbers" https://www.codewars.com/kumite/62bd7db1aced6310e237a3d8?sel=62bd7db1aced6310e237a3d8
 * "Replace every nth" https://www.codewars.com/kumite/62bf61793e03cc000ff8eb23?sel=62bf61793e03cc000ff8eb23
 *  "Return the closest number multiple of 10" https://www.codewars.com/kumite/62c00509e8ed98005894e5ba?sel=62c00509e8ed98005894e5ba
+* " Simple Fun #195: Guess Hat Color" https://www.codewars.com/kumite/62c00d47d7d1934f7fcbdb86?sel=62c00d47d7d1934f7fcbdb86
