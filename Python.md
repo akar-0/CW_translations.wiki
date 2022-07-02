@@ -1,3 +1,3 @@
 * "Basics 04: Rotate Matrix" https://www.codewars.com/kumite/62b3ac6bf90eac00537a919b?sel=62b3ac6bf90eac00537a919b
 * "Evaluate a postfix expression" https://www.codewars.com/kumite/62bbec4204c6edb0a183583f?sel=62bbec4204c6edb0a183583f
-* "Connecting Values" https://www.codewars.com/kumite/62bdc637aced63001e37b2fa?sel=62bdc637aced63001e37b2fa
+* "Group Anagrams" https://www.codewars.com/kumite/62c0a1d3e8ed98005894f818?sel=62c0a1d3e8ed98005894f818
