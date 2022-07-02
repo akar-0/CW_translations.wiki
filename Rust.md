@@ -112,3 +112,4 @@
 * "Typoglycemia Generator" https://www.codewars.com/kumite/62bc9452b9f16e005314b19a?sel=62bc9452b9f16e005314b19a
 * "Connecting Values" https://www.codewars.com/kumite/62be85250f0b302835bf40ec?sel=62be85250f0b302835bf40ec
 * "Replace every nth" https://www.codewars.com/kumite/62bf572189c9e8004f7a2c53?sel=62bf572189c9e8004f7a2c53
+* "Total amount of points" https://www.codewars.com/kumite/62bfec2845ecb9004d303d2c?sel=62bfec2845ecb9004d303d2c
