@@ -86,7 +86,6 @@
 * "Hanoi record" https://www.codewars.com/kumite/62b98e7cea26fa0055aa4069?sel=62b98e7cea26fa0055aa4069
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62b9b4f88e12f80024954f71?sel=62b9b4f88e12f80024954f71
 * "Stanton measure" https://www.codewars.com/kumite/62b9cae3ea26fa004baa4a22?sel=62b9cae3ea26fa004baa4a22
-* "Most profit from stock quotes" https://www.codewars.com/kumite/62ba1bdad7c3b2001a651e09?sel=62ba1bdad7c3b2001a651e09
 * "Simple Fun #170: Sum Groups" https://www.codewars.com/kumite/62ba883b51eb60000f3cdee5?sel=62ba883b51eb60000f3cdee5
 * "Sorting on planet Twisted-3-7" https://www.codewars.com/kumite/62baa2c5db9bc90064a249ce?sel=62baa2c5db9bc90064a249ce
 * "Ant Bridge" https://www.codewars.com/kumite/62bab68504c6ed002383508b?sel=62bab68504c6ed002383508b
