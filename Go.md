@@ -103,3 +103,4 @@
 * "Replace With Alphabet Position" https://www.codewars.com/kumite/62bd63b4aced63001e37a2fc?sel=62bd63b4aced63001e37a2fc
 * "Replace every nth" https://www.codewars.com/kumite/62bf61793e03cc000ff8eb23?sel=62bf61793e03cc000ff8eb23
 * "L1: Set Alarm" https://www.codewars.com/kumite/62c060fee8ed984b3694e944?sel=62c060fee8ed984b3694e944
+* "Connecting Values" https://www.codewars.com/kumite/62c0692f2af4fc0065ad51d4?sel=62c0692f2af4fc0065ad51d4
