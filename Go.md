@@ -102,8 +102,4 @@
 * "myjinxin katas #001 : Rotate, Remove, Return" https://www.codewars.com/kumite/62bd52d6ab36011b3ea4c915?sel=62bd52d6ab36011b3ea4c915
 * "Typoglycemia Generator" https://www.codewars.com/kumite/62bd5d2f2b3194002f277122?sel=62bd5d2f2b3194002f277122
 * "Replace With Alphabet Position" https://www.codewars.com/kumite/62bd63b4aced63001e37a2fc?sel=62bd63b4aced63001e37a2fc
-* "Ratio of Bouncy Numbers" https://www.codewars.com/kumite/62bd7db1aced6310e237a3d8?sel=62bd7db1aced6310e237a3d8
 * "Replace every nth" https://www.codewars.com/kumite/62bf61793e03cc000ff8eb23?sel=62bf61793e03cc000ff8eb23
-*  "Return the closest number multiple of 10" https://www.codewars.com/kumite/62c00509e8ed98005894e5ba?sel=62c00509e8ed98005894e5ba
-* " Simple Fun #195: Guess Hat Color" https://www.codewars.com/kumite/62c00d47d7d1934f7fcbdb86?sel=62c00d47d7d1934f7fcbdb86
-* "Compare within margin" https://www.codewars.com/kumite/62c01b392af4fc0030ad49a7?sel=62c01b392af4fc0030ad49a7
