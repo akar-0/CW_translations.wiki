@@ -104,3 +104,4 @@
 * "Replace With Alphabet Position" https://www.codewars.com/kumite/62bd63b4aced63001e37a2fc?sel=62bd63b4aced63001e37a2fc
 * "Ratio of Bouncy Numbers" https://www.codewars.com/kumite/62bd7db1aced6310e237a3d8?sel=62bd7db1aced6310e237a3d8
 * "Replace every nth" https://www.codewars.com/kumite/62bf61793e03cc000ff8eb23?sel=62bf61793e03cc000ff8eb23
+*  "Return the closest number multiple of 10" https://www.codewars.com/kumite/62c00509e8ed98005894e5ba?sel=62c00509e8ed98005894e5ba
