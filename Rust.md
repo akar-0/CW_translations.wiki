@@ -71,7 +71,6 @@
 * "Packing your backpack" https://www.codewars.com/kumite/62a899665fe972003877cc94?sel=62a899665fe972003877cc94
 * "Testing 1-2-3" https://www.codewars.com/kumite/62a8cc35d6deb7006293d3a8?sel=62a8cc35d6deb7006293d3a8
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/62a8e310d6deb7002593d6cb?sel=62a8e310d6deb7002593d6cb
-* "Generating Numbers From Prime Factors I" https://www.codewars.com/kumite/62a9140b26a665824e1909af?sel=62a9140b26a665824e1909af
 * "Greed is Good" https://www.codewars.com/kumite/62a93a4c26a66500591924c1?sel=62a93a4c26a66500591924c1
 * "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/62a966db62eb97000ee66f34?sel=62a966db62eb97000ee66f34
 * "Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? " https://www.codewars.com/kumite/62aaba1a89f157001662ab5e?sel=62aaba1a89f157001662ab5e
@@ -113,4 +112,3 @@
 * "Replace every nth" https://www.codewars.com/kumite/62bf572189c9e8004f7a2c53?sel=62bf572189c9e8004f7a2c53
 * "SMS Shortener" https://www.codewars.com/kumite/62c08ea22af4fc6a2cad4941?sel=62c08ea22af4fc6a2cad4941
 * "Group Anagrams" https://www.codewars.com/kumite/62c0a9a3e73275006560604d?sel=62c0a9a3e73275006560604d
-* "Find the missing term in an Arithmetic Progression" https://www.codewars.com/kumite/62c18aeb4ca94402b72b497c?sel=62c18aeb4ca94402b72b497c
