@@ -106,5 +106,6 @@
 * "Find the missing term in an Arithmetic Progression" https://www.codewars.com/kumite/62c193cdf8f15c00174c3cbf?sel=62c193cdf8f15c00174c3cbf
 * "Group Anagrams" https://www.codewars.com/kumite/62c1982031b7160012ae48fd?sel=62c1982031b7160012ae48fd
 * "Volume of a Cuboid" https://www.codewars.com/kumite/62c1d27df8f15c003e4c44c8?sel=62c1d27df8f15c003e4c44c8
+* "Binary Contiguous Array" https://www.codewars.com/kumite/62c1f3778360fd000e323b3a?sel=62c1f3778360fd000e323b3a
 
 
