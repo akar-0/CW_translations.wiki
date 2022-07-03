@@ -112,3 +112,4 @@
 * "Typoglycemia Generator" https://www.codewars.com/kumite/62bc9452b9f16e005314b19a?sel=62bc9452b9f16e005314b19a
 * "Replace every nth" https://www.codewars.com/kumite/62bf572189c9e8004f7a2c53?sel=62bf572189c9e8004f7a2c53
 * "SMS Shortener" https://www.codewars.com/kumite/62c08ea22af4fc6a2cad4941?sel=62c08ea22af4fc6a2cad4941
+* "Group Anagrams" https://www.codewars.com/kumite/62c0a9a3e73275006560604d?sel=62c0a9a3e73275006560604d
