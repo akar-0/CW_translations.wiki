@@ -114,3 +114,4 @@
 * "Group Anagrams" https://www.codewars.com/kumite/62c0a9a3e73275006560604d?sel=62c0a9a3e73275006560604d
 * "Phone numbers" https://www.codewars.com/kumite/62c1d8f84ca944103c2b51af?sel=62c1d8f84ca944103c2b51af
 * "Binary Contiguous Array" https://www.codewars.com/kumite/62c1e9def8f15c00654c48a4?sel=62c1e9def8f15c00654c48a4
+* " Odd-Even Compositions" https://www.codewars.com/kumite/62c2b800f8f15c00174c6689?sel=62c2b800f8f15c00174c6689
