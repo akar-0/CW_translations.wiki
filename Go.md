@@ -108,5 +108,6 @@
 * "Volume of a Cuboid" https://www.codewars.com/kumite/62c1d27df8f15c003e4c44c8?sel=62c1d27df8f15c003e4c44c8
 * "Binary Contiguous Array" https://www.codewars.com/kumite/62c1f3778360fd000e323b3a?sel=62c1f3778360fd000e323b3a
 * " Odd-Even Compositions" https://www.codewars.com/kumite/62c2bdd2f8f15c03fd4c39e8?sel=62c2bdd2f8f15c03fd4c39e8
+* "Rectangle letter juggling" https://www.codewars.com/kumite/62c2d3406028f87594b7fc81?sel=62c2d3406028f87594b7fc81
 
 
