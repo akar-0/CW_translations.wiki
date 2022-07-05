@@ -120,3 +120,4 @@
 * "Multi-tap Keypad Text Entry on an Old Mobile Phone" https://www.codewars.com/kumite/62c43d2db481c90c022ad34d?sel=62c43d2db481c90c022ad34d
 * "Multi-tap Keypad Text Entry on an Old Mobile Phone" https://www.codewars.com/kumite/62c4429a86f0165cb0bb768c?sel=62c4429a86f0165cb0bb768c
 * "Luck check" https://www.codewars.com/kumite/62c4511d49d4852f71a3211b?sel=62c4511d49d4852f71a3211b
+* "Simple Fun #211: Frog's Jumping" https://www.codewars.com/kumite/62c49e3664be4a1967dbe3ce?sel=62c49e3664be4a1967dbe3ce
