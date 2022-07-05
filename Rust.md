@@ -118,3 +118,4 @@
 * "Rectangle letter juggling" https://www.codewars.com/kumite/62c2c54e6028f88e85b7f569?sel=62c2c54e6028f88e85b7f569
 * "Convert string to camel case" https://www.codewars.com/kumite/62c3933c4ca944f1792b3d4f?sel=62c3933c4ca944f1792b3d4f
 * "Multi-tap Keypad Text Entry on an Old Mobile Phone" https://www.codewars.com/kumite/62c43d2db481c90c022ad34d?sel=62c43d2db481c90c022ad34d
+* "Multi-tap Keypad Text Entry on an Old Mobile Phone" https://www.codewars.com/kumite/62c4429a86f0165cb0bb768c?sel=62c4429a86f0165cb0bb768c
