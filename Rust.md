@@ -116,3 +116,4 @@
 * "Binary Contiguous Array" https://www.codewars.com/kumite/62c1e9def8f15c00654c48a4?sel=62c1e9def8f15c00654c48a4
 * " Odd-Even Compositions" https://www.codewars.com/kumite/62c2b800f8f15c00174c6689?sel=62c2b800f8f15c00174c6689
 * "Rectangle letter juggling" https://www.codewars.com/kumite/62c2c54e6028f88e85b7f569?sel=62c2c54e6028f88e85b7f569
+* "Convert string to camel case" https://www.codewars.com/kumite/62c3933c4ca944f1792b3d4f?sel=62c3933c4ca944f1792b3d4f
