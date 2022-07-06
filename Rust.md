@@ -113,7 +113,6 @@
 * "SMS Shortener" https://www.codewars.com/kumite/62c08ea22af4fc6a2cad4941?sel=62c08ea22af4fc6a2cad4941
 * "Group Anagrams" https://www.codewars.com/kumite/62c0a9a3e73275006560604d?sel=62c0a9a3e73275006560604d
 * "Phone numbers" https://www.codewars.com/kumite/62c1d8f84ca944103c2b51af?sel=62c1d8f84ca944103c2b51af
-* "Binary Contiguous Array" https://www.codewars.com/kumite/62c1e9def8f15c00654c48a4?sel=62c1e9def8f15c00654c48a4
 * " Odd-Even Compositions" https://www.codewars.com/kumite/62c2b800f8f15c00174c6689?sel=62c2b800f8f15c00174c6689
 * "Rectangle letter juggling" https://www.codewars.com/kumite/62c2c54e6028f88e85b7f569?sel=62c2c54e6028f88e85b7f569
 * "Convert string to camel case" https://www.codewars.com/kumite/62c3933c4ca944f1792b3d4f?sel=62c3933c4ca944f1792b3d4f
