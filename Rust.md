@@ -123,3 +123,4 @@
 * "Min Factor Distance" https://www.codewars.com/kumite/62c5aa9968cb52000e5454a5?sel=62c5aa9968cb52000e5454a5
 * "Look and say numbers" https://www.codewars.com/kumite/62c5c41461f6840051b43d7f?sel=62c5c41461f6840051b43d7f
 * "Don't Drink the Water" https://www.codewars.com/kumite/62c5da0420d291001737e4cc?sel=62c5da0420d291001737e4cc
+* "Back and forth then Reverse!" https://www.codewars.com/kumite/62c5e82d20d291005837e62f?sel=62c5e82d20d291005837e62f
