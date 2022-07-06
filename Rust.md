@@ -121,3 +121,4 @@
 * "Christmas tree" https://www.codewars.com/kumite/62c5306a66faa100161cd5d1?sel=62c5306a66faa100161cd5d1
 * "Last man standing" https://www.codewars.com/kumite/62c5340d66faa100231cd67b?sel=62c5340d66faa100231cd67b
 * "Min Factor Distance" https://www.codewars.com/kumite/62c5aa9968cb52000e5454a5?sel=62c5aa9968cb52000e5454a5
+* "Look and say numbers" https://www.codewars.com/kumite/62c5c41461f6840051b43d7f?sel=62c5c41461f6840051b43d7f
