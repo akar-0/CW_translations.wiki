@@ -113,3 +113,6 @@
 * "Simple Fun #211: Frog's Jumping" https://www.codewars.com/kumite/62c4aa0949d4852764a32f4d?sel=62c4aa0949d4852764a32f4d
 * "Multi-tap Keypad Text Entry on an Old Mobile Phone" https://www.codewars.com/kumite/62c4429a86f0165cb0bb768c?sel=62c4429a86f0165cb0bb768c
 * "Min Factor Distance" https://www.codewars.com/kumite/62c5aa9968cb52000e5454a5?sel=62c5aa9968cb52000e5454a5
+* "Look and say numbers" https://www.codewars.com/kumite/62c5d2f720d291001737e391?sel=62c5d2f720d291001737e391
+
+
