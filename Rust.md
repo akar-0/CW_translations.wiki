@@ -120,3 +120,4 @@
 * "Multi-tap Keypad Text Entry on an Old Mobile Phone" https://www.codewars.com/kumite/62c43d2db481c90c022ad34d?sel=62c43d2db481c90c022ad34d
 * "Odd-heavy Array" https://www.codewars.com/kumite/62c5261866faa1003d1cd4dc?sel=62c5261866faa1003d1cd4dc
 * "Christmas tree" https://www.codewars.com/kumite/62c5306a66faa100161cd5d1?sel=62c5306a66faa100161cd5d1
+* "Last man standing" https://www.codewars.com/kumite/62c5340d66faa100231cd67b?sel=62c5340d66faa100231cd67b
