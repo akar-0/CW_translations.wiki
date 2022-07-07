@@ -114,5 +114,6 @@
 * "Min Factor Distance" https://www.codewars.com/kumite/62c5aa9968cb52000e5454a5?sel=62c5aa9968cb52000e5454a5
 * "Look and say numbers" https://www.codewars.com/kumite/62c5d2f720d291001737e391?sel=62c5d2f720d291001737e391
 * "Don't Drink the Water" https://www.codewars.com/kumite/62c5e2541c2a72000fb4e0cd?sel=62c5e2541c2a72000fb4e0cd
+* "The Spider and the Fly (Jumping Spider)" https://www.codewars.com/kumite/62c6c4129012c30017decaa0?sel=62c6c4129012c30017decaa0
 
 
