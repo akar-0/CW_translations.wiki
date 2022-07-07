@@ -128,4 +128,3 @@
 * "The Freeway Game" https://www.codewars.com/kumite/62c67d639012c30061debf73?sel=62c67d639012c30061debf73
 * "The Spider and the Fly (Jumping Spider)" https://www.codewars.com/kumite/62c6902fc529230026ee9438?sel=62c6902fc529230026ee9438
 * "Merge in 2048" https://www.codewars.com/kumite/62c69ddcfba7811c36e5def1?sel=62c69ddcfba7811c36e5def1
-* "Human Readable Time" https://www.codewars.com/kumite/62c6acd620d291001737fe96?sel=62c6acd620d291001737fe96
