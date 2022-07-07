@@ -128,3 +128,4 @@
 * "The Freeway Game" https://www.codewars.com/kumite/62c67d639012c30061debf73?sel=62c67d639012c30061debf73
 * "The Spider and the Fly (Jumping Spider)" https://www.codewars.com/kumite/62c6902fc529230026ee9438?sel=62c6902fc529230026ee9438
 * "Merge in 2048" https://www.codewars.com/kumite/62c69ddcfba7811c36e5def1?sel=62c69ddcfba7811c36e5def1
+* "Find Duplicates " https://www.codewars.com/kumite/62c6b9c4c52923003cee9975?sel=62c6b9c4c52923003cee9975
