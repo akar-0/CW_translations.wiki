@@ -125,3 +125,4 @@
 * "Don't Drink the Water" https://www.codewars.com/kumite/62c5da0420d291001737e4cc?sel=62c5da0420d291001737e4cc
 * "Back and forth then Reverse!" https://www.codewars.com/kumite/62c5e82d20d291005837e62f?sel=62c5e82d20d291005837e62f
 * "Square sums (simple)" https://www.codewars.com/kumite/62c5f8109192360056290ca5?sel=62c5f8109192360056290ca5
+* "The Freeway Game" https://www.codewars.com/kumite/62c67d639012c30061debf73?sel=62c67d639012c30061debf73
