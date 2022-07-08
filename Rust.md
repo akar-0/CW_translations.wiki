@@ -134,3 +134,4 @@
 * "Friend or Foe?" https://www.codewars.com/kumite/62c7c4498db7de00641c43c3?sel=62c7c4498db7de00641c43c3
 * "Help Suzuki complete his chores!" https://www.codewars.com/kumite/62c7f0ed8984fe003cb06e4e?sel=62c7f0ed8984fe003cb06e4e
 * "The Shell Game" https://www.codewars.com/kumite/62c805ef821a6700472433fa?sel=62c805ef821a6700472433fa
+* "Finding length of the sequence" https://www.codewars.com/kumite/62c884b58984fe0014b084dc?sel=62c884b58984fe0014b084dc
