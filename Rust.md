@@ -131,3 +131,4 @@
 * "Find Duplicates " https://www.codewars.com/kumite/62c6b9c4c52923003cee9975?sel=62c6b9c4c52923003cee9975
 * "Fixed-length integer partitions" https://www.codewars.com/kumite/62c750e020d291003e381429?sel=62c750e020d291003e381429
 * "Spacify" https://www.codewars.com/kumite/62c756b7fba78126c7e5fa43?sel=62c756b7fba78126c7e5fa43
+* "Friend or Foe?" https://www.codewars.com/kumite/62c7c4498db7de00641c43c3?sel=62c7c4498db7de00641c43c3
