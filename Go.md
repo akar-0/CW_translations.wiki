@@ -119,5 +119,6 @@
 * "Spacify" https://www.codewars.com/kumite/62c758e70ca1ab00577cc061?sel=62c758e70ca1ab00577cc061
 * "V A P O R C O D E" https://www.codewars.com/kumite/62c75f20291d50026cea8e58?sel=62c75f20291d50026cea8e58
 * "Fold an array" https://www.codewars.com/kumite/62c7623a1a1211000e746a84?sel=62c7623a1a1211000e746a84
+* "Friend or Foe?" https://www.codewars.com/kumite/62c7d3c8b8d7c800183b226a?sel=62c7d3c8b8d7c800183b226a
 
 
