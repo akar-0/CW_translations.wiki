@@ -132,3 +132,4 @@
 * "Fixed-length integer partitions" https://www.codewars.com/kumite/62c750e020d291003e381429?sel=62c750e020d291003e381429
 * "Spacify" https://www.codewars.com/kumite/62c756b7fba78126c7e5fa43?sel=62c756b7fba78126c7e5fa43
 * "Friend or Foe?" https://www.codewars.com/kumite/62c7c4498db7de00641c43c3?sel=62c7c4498db7de00641c43c3
+* "Help Suzuki complete his chores!" https://www.codewars.com/kumite/62c7f0ed8984fe003cb06e4e?sel=62c7f0ed8984fe003cb06e4e
