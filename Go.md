@@ -122,5 +122,6 @@
 * "Friend or Foe?" https://www.codewars.com/kumite/62c7d3c8b8d7c800183b226a?sel=62c7d3c8b8d7c800183b226a
 * "Back and forth then Reverse!" https://www.codewars.com/kumite/62c7f4d3f6617400623b9320?sel=62c7f4d3f6617400623b9320
 * "Luck check" https://www.codewars.com/kumite/62c7fc28f66174003d3b9469?sel=62c7fc28f66174003d3b9469
+* "Reduce My Fraction" https://www.codewars.com/kumite/62c87fe48984fe003cb08410?sel=62c87fe48984fe003cb08410
 
 
