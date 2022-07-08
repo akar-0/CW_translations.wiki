@@ -123,5 +123,6 @@
 * "Back and forth then Reverse!" https://www.codewars.com/kumite/62c7f4d3f6617400623b9320?sel=62c7f4d3f6617400623b9320
 * "Luck check" https://www.codewars.com/kumite/62c7fc28f66174003d3b9469?sel=62c7fc28f66174003d3b9469
 * "Reduce My Fraction" https://www.codewars.com/kumite/62c87fe48984fe003cb08410?sel=62c87fe48984fe003cb08410
+* "Finding length of the sequence" https://www.codewars.com/kumite/62c892aee149a80065388667?sel=62c892aee149a80065388667
 
 
