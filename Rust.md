@@ -135,3 +135,4 @@
 * "Help Suzuki complete his chores!" https://www.codewars.com/kumite/62c7f0ed8984fe003cb06e4e?sel=62c7f0ed8984fe003cb06e4e
 * "The Shell Game" https://www.codewars.com/kumite/62c805ef821a6700472433fa?sel=62c805ef821a6700472433fa
 * "Finding length of the sequence" https://www.codewars.com/kumite/62c884b58984fe0014b084dc?sel=62c884b58984fe0014b084dc
+* "ASCII Fun #2: Funny Dots" https://www.codewars.com/kumite/62c91c7bcef6f10057dfa646?sel=62c91c7bcef6f10057dfa646
