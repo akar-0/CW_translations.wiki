@@ -139,3 +139,4 @@
 * "Binary Pyramid 101" https://www.codewars.com/kumite/62c92609edc75c002395e179?sel=62c92609edc75c002395e179
 * "The Supermarket Queue" https://www.codewars.com/kumite/62c94079cef6f1004adfaa6e?sel=62c94079cef6f1004adfaa6e
 * "Word a10n (abbreviation)" https://www.codewars.com/kumite/62c954afcef6f1004adfad07?sel=62c954afcef6f1004adfad07
+* "Multiples of Ten in a Sequence Which Values Climb Up" https://www.codewars.com/kumite/62c98f60edc75c005595f0f7?sel=62c98f60edc75c005595f0f7
