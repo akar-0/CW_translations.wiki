@@ -124,3 +124,4 @@
 * "Reduce My Fraction" https://www.codewars.com/kumite/62c87fe48984fe003cb08410?sel=62c87fe48984fe003cb08410
 * "Finding length of the sequence" https://www.codewars.com/kumite/62c892aee149a80065388667?sel=62c892aee149a80065388667
 * "ASCII Fun #2: Funny Dots" https://www.codewars.com/kumite/62c91f82edc75c002395e0c4?sel=62c91f82edc75c002395e0c4
+* "Binary Pyramid 101" https://www.codewars.com/kumite/62c930d6cef6f1004adfa895?sel=62c930d6cef6f1004adfa895
