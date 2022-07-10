@@ -4,4 +4,4 @@
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/62a59b76bf3ea90023b88d65?sel=62a59b76bf3ea90023b88d65
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/62cabb9ba711b8001833bcf9?sel=62cabb9ba711b8001833bcf9
 * "Pillars" https://www.codewars.com/kumite/62cae36fd32bd6000fd53156?sel=62cae36fd32bd6000fd53156
-* "" https://www.codewars.com/kumite/62caf4198557030035d5158c?sel=62caf4198557030035d5158c
+* "get character from ASCII Value" https://www.codewars.com/kumite/62caf4198557030035d5158c?sel=62caf4198557030035d5158c
