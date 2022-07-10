@@ -140,3 +140,4 @@
 * "The Supermarket Queue" https://www.codewars.com/kumite/62c94079cef6f1004adfaa6e?sel=62c94079cef6f1004adfaa6e
 * "Word a10n (abbreviation)" https://www.codewars.com/kumite/62c954afcef6f1004adfad07?sel=62c954afcef6f1004adfad07
 * "Dragon's Curve" https://www.codewars.com/kumite/62c99ccccef6f1004adfb7e4?sel=62c99ccccef6f1004adfb7e4
+* "Calculate Pyramid Height" https://www.codewars.com/kumite/62caab53a868a8001b018602?sel=62caab53a868a8001b018602
