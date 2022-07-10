@@ -2,3 +2,4 @@
 * "Evaluate a postfix expression" https://www.codewars.com/kumite/62bbec4204c6edb0a183583f?sel=62bbec4204c6edb0a183583f
 * "Group Anagrams" https://www.codewars.com/kumite/62c0a1d3e8ed98005894f818?sel=62c0a1d3e8ed98005894f818
 * "Min Factor Distance" https://www.codewars.com/kumite/62c5a0492aa4570018d03f67?sel=62c5a0492aa4570018d03f67
+* "Calculate Pyramid Height" https://www.codewars.com/kumite/62cabf0743b37a0040ab5011?sel=62cabf0743b37a0040ab5011
