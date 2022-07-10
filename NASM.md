@@ -5,3 +5,4 @@
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/62cabb9ba711b8001833bcf9?sel=62cabb9ba711b8001833bcf9
 * "Pillars" https://www.codewars.com/kumite/62cae36fd32bd6000fd53156?sel=62cae36fd32bd6000fd53156
 * "get character from ASCII Value" https://www.codewars.com/kumite/62caf4198557030035d5158c?sel=62caf4198557030035d5158c
+* "BASIC: Making Six Toast." https://www.codewars.com/kumite/62cafbbcbca14d0053f3e7b4?sel=62cafbbcbca14d0053f3e7b4
