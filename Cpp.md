@@ -1,0 +1,1 @@
+* "Calculate Pyramid Height" https://www.codewars.com/kumite/62cad2a8d32bd60065d52ed1?sel=62cad2a8d32bd60065d52ed1
