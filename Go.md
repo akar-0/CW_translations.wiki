@@ -125,4 +125,5 @@
 * "Finding length of the sequence" https://www.codewars.com/kumite/62c892aee149a80065388667?sel=62c892aee149a80065388667
 * "ASCII Fun #2: Funny Dots" https://www.codewars.com/kumite/62c91f82edc75c002395e0c4?sel=62c91f82edc75c002395e0c4
 * "Binary Pyramid 101" https://www.codewars.com/kumite/62c930d6cef6f1004adfa895?sel=62c930d6cef6f1004adfa895
-* "Char Code Calculation" https://www.codewars.com/kumite/62ca8663edc75c0023960898?sel=62ca8663edc75c0023960898
+* "Calculate Pyramid Height" https://www.codewars.com/kumite/62caafe2edc75c004a96104c?sel=62caafe2edc75c004a96104c
+
