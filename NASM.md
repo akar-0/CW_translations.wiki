@@ -2,4 +2,4 @@
 * "Count the divisors of a number" https://www.codewars.com/kumite/62a576c3aa443d6a5509b546?sel=62a576c3aa443d6a5509b546
 * "Handshake problem" https://www.codewars.com/kumite/62a590ff06fd9469a1528105?sel=62a590ff06fd9469a1528105
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/62a59b76bf3ea90023b88d65?sel=62a59b76bf3ea90023b88d65
-
+* "Calculate Pyramid Height" https://www.codewars.com/kumite/62cabb9ba711b8001833bcf9?sel=62cabb9ba711b8001833bcf9
