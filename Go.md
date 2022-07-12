@@ -129,5 +129,6 @@
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62ccd43aedc75ced1495eab5?sel=62ccd43aedc75ced1495eab5
 * "Capitalization and Mutability" https://www.codewars.com/kumite/62cd8121075956000fb6b56f?sel=62cd8121075956000fb6b56f
 * "Hero's root" https://www.codewars.com/kumite/62cdb2034ffff6359836a100?sel=62cdb2034ffff6359836a100
+* "Simple Game" https://www.codewars.com/kumite/62cdc245fcfb1a004a1fa8eb?sel=62cdc245fcfb1a004a1fa8eb
 
 
