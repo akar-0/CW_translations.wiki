@@ -10,6 +10,8 @@
 
 * [[Haskell]]
 
+* [[JS]]
+
 * [[Julia]]
 
 * [[NASM]]
