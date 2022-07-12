@@ -145,4 +145,4 @@
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62cbdda9d32bd6183bd511c5?sel=62cbdda9d32bd6183bd511c5
 * "Faro Shuffle Count" https://www.codewars.com/kumite/62cd63ee075956004bb6b232?sel=62cd63ee075956004bb6b232
 * "Hero's root" https://www.codewars.com/kumite/62cd9f404ffff63668369e31?sel=62cd9f404ffff63668369e31
-* "" https://www.codewars.com/kumite/62cdc142fcfb1a000e1fa84d?sel=62cdc142fcfb1a000e1fa84d
+* "Simple Game" https://www.codewars.com/kumite/62cdc142fcfb1a000e1fa84d?sel=62cdc142fcfb1a000e1fa84d
