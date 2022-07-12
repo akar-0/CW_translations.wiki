@@ -142,3 +142,4 @@
 * "Dragon's Curve" https://www.codewars.com/kumite/62c99ccccef6f1004adfb7e4?sel=62c99ccccef6f1004adfb7e4
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/62caab53a868a8001b018602?sel=62caab53a868a8001b018602
 * "Union of Intervals" https://www.codewars.com/kumite/62cc256a1d1c52003da5157f?sel=62cc256a1d1c52003da5157f
+* "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62cbdda9d32bd6183bd511c5?sel=62cbdda9d32bd6183bd511c5
