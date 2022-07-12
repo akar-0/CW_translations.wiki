@@ -144,3 +144,4 @@
 * "Union of Intervals" https://www.codewars.com/kumite/62cc256a1d1c52003da5157f?sel=62cc256a1d1c52003da5157f
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62cbdda9d32bd6183bd511c5?sel=62cbdda9d32bd6183bd511c5
 * "Faro Shuffle Count" https://www.codewars.com/kumite/62cd63ee075956004bb6b232?sel=62cd63ee075956004bb6b232
+* "Hero's root" https://www.codewars.com/kumite/62cd9f404ffff63668369e31?sel=62cd9f404ffff63668369e31
