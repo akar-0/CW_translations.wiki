@@ -127,4 +127,5 @@
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/62caafe2edc75c004a96104c?sel=62caafe2edc75c004a96104c
 * "Compare Versions" https://www.codewars.com/kumite/62cb26ffd32bd618f3d5004c?sel=62cb26ffd32bd618f3d5004c
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62ccd43aedc75ced1495eab5?sel=62ccd43aedc75ced1495eab5
+* ""Multiples of Ten in a Sequence Which Values Climb Up https://www.codewars.com/kumite/62c99628edc75c002c95f1bf?sel=62c99628edc75c002c95f1bf
 
