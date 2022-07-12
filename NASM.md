@@ -7,3 +7,4 @@
 * "get character from ASCII Value" https://www.codewars.com/kumite/62caf4198557030035d5158c?sel=62caf4198557030035d5158c
 * "BASIC: Making Six Toast." https://www.codewars.com/kumite/62cafbbcbca14d0053f3e7b4?sel=62cafbbcbca14d0053f3e7b4
 * "Faro Shuffle Count" https://www.codewars.com/kumite/62cd74564ffff635703698b2?sel=62cd74564ffff635703698b2
+* "Hero's root" https://www.codewars.com/kumite/62cdb6fcd32bd669a1d4f9f1?sel=62cdb6fcd32bd669a1d4f9f1
