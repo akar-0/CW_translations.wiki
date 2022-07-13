@@ -147,3 +147,4 @@
 * "Hero's root" https://www.codewars.com/kumite/62cd9f404ffff63668369e31?sel=62cd9f404ffff63668369e31
 * "Simple Game" https://www.codewars.com/kumite/62cdc142fcfb1a000e1fa84d?sel=62cdc142fcfb1a000e1fa84d
 * "Fun with binary numbers" https://www.codewars.com/kumite/62ce66ec5bba553201bac242?sel=62ce66ec5bba553201bac242
+*  "Big Factorial" https://www.codewars.com/kumite/62ce80bcbf218d000ebd1dae?sel=62ce80bcbf218d000ebd1dae
