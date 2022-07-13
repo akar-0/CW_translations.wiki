@@ -149,3 +149,4 @@
 * "Fun with binary numbers" https://www.codewars.com/kumite/62ce66ec5bba553201bac242?sel=62ce66ec5bba553201bac242
 *  "Big Factorial" https://www.codewars.com/kumite/62ce80bcbf218d000ebd1dae?sel=62ce80bcbf218d000ebd1dae
 * "longest_palindrome" https://www.codewars.com/kumite/62ceafc93497fb002464cd90?sel=62ceafc93497fb002464cd90
+* "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/62cec491ab09d6005861c741?sel=62cec491ab09d6005861c741
