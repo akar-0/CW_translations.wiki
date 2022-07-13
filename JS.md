@@ -1,1 +1,1 @@
-* "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62cccd37edc75ced1495e9d6?sel=62cccd37edc75ced1495e9d6
+* "Fun with binary numbers" https://www.codewars.com/kumite/62ce7ca2980ff00b12311ef7?sel=62ce7ca2980ff00b12311ef7
