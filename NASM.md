@@ -10,3 +10,4 @@
 * "Hero's root" https://www.codewars.com/kumite/62cdb6fcd32bd669a1d4f9f1?sel=62cdb6fcd32bd669a1d4f9f1
 * "Race Ceremony" https://www.codewars.com/kumite/62cfb32c5bba550016baf7f5?sel=62cfb32c5bba550016baf7f5
 * "Evil or Odious" https://www.codewars.com/kumite/62cff5795bba556502bac625?sel=62cff5795bba556502bac625
+* "Sum without highest and lowest number" https://www.codewars.com/kumite/62d049e75bba551ca1badaed?sel=62d049e75bba551ca1badaed
