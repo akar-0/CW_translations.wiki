@@ -20,6 +20,8 @@
 
 * [[Rust]]
 
+* [[Swift]]
+
 * [[Ejini]]
 
 * [[draft.cbl]]
