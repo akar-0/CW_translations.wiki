@@ -130,7 +130,5 @@
 * "Capitalization and Mutability" https://www.codewars.com/kumite/62cd8121075956000fb6b56f?sel=62cd8121075956000fb6b56f
 * "Hero's root" https://www.codewars.com/kumite/62cdb2034ffff6359836a100?sel=62cdb2034ffff6359836a100
 * "Big Factorial" https://www.codewars.com/kumite/62ce845f980ff00016312012?sel=62ce845f980ff00016312012
-* "Find the missing letter" https://www.codewars.com/kumite/62cecc9fab09d6000f61c83a?sel=62cecc9fab09d6000f61c83a
 * "Hex to Decimal" https://www.codewars.com/kumite/62ced805ab09d6005861c987?sel=62ced805ab09d6005861c987
-* "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/62cf05703497fb002464d6de?sel=62cf05703497fb002464d6de
-
+* "Race Ceremony" https://www.codewars.com/kumite/62cf0a255487c1b160995df8?sel=62cf0a255487c1b160995df8
