@@ -145,9 +145,7 @@
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62cbdda9d32bd6183bd511c5?sel=62cbdda9d32bd6183bd511c5
 * "Faro Shuffle Count" https://www.codewars.com/kumite/62cd63ee075956004bb6b232?sel=62cd63ee075956004bb6b232
 * "Hero's root" https://www.codewars.com/kumite/62cd9f404ffff63668369e31?sel=62cd9f404ffff63668369e31
-* "Simple Game" https://www.codewars.com/kumite/62cdc142fcfb1a000e1fa84d?sel=62cdc142fcfb1a000e1fa84d
 * "Fun with binary numbers" https://www.codewars.com/kumite/62ce66ec5bba553201bac242?sel=62ce66ec5bba553201bac242
 *  "Big Factorial" https://www.codewars.com/kumite/62ce80bcbf218d000ebd1dae?sel=62ce80bcbf218d000ebd1dae
 * "longest_palindrome" https://www.codewars.com/kumite/62ceafc93497fb002464cd90?sel=62ceafc93497fb002464cd90
-* "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/62cec491ab09d6005861c741?sel=62cec491ab09d6005861c741
-* "Hex to Decimal" https://www.codewars.com/kumite/62ced5c4bf218d5b6cbd1fc5?sel=62ced5c4bf218d5b6cbd1fc5
+* "Race Ceremony" https://www.codewars.com/kumite/62cee9063497fb002464d3cc?sel=62cee9063497fb002464d3cc
