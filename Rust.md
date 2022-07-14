@@ -137,8 +137,6 @@
 * "Finding length of the sequence" https://www.codewars.com/kumite/62c884b58984fe0014b084dc?sel=62c884b58984fe0014b084dc
 * "ASCII Fun #2: Funny Dots" https://www.codewars.com/kumite/62c91c7bcef6f10057dfa646?sel=62c91c7bcef6f10057dfa646
 * "Binary Pyramid 101" https://www.codewars.com/kumite/62c92609edc75c002395e179?sel=62c92609edc75c002395e179
-* "The Supermarket Queue" https://www.codewars.com/kumite/62c94079cef6f1004adfaa6e?sel=62c94079cef6f1004adfaa6e
-* "Word a10n (abbreviation)" https://www.codewars.com/kumite/62c954afcef6f1004adfad07?sel=62c954afcef6f1004adfad07
 * "Dragon's Curve" https://www.codewars.com/kumite/62c99ccccef6f1004adfb7e4?sel=62c99ccccef6f1004adfb7e4
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/62caab53a868a8001b018602?sel=62caab53a868a8001b018602
 * "Union of Intervals" https://www.codewars.com/kumite/62cc256a1d1c52003da5157f?sel=62cc256a1d1c52003da5157f
