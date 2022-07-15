@@ -135,7 +135,6 @@
 * "Help Suzuki complete his chores!" https://www.codewars.com/kumite/62c7f0ed8984fe003cb06e4e?sel=62c7f0ed8984fe003cb06e4e
 * "The Shell Game" https://www.codewars.com/kumite/62c805ef821a6700472433fa?sel=62c805ef821a6700472433fa
 * "Finding length of the sequence" https://www.codewars.com/kumite/62c884b58984fe0014b084dc?sel=62c884b58984fe0014b084dc
-* "ASCII Fun #2: Funny Dots" https://www.codewars.com/kumite/62c91c7bcef6f10057dfa646?sel=62c91c7bcef6f10057dfa646
 * "Binary Pyramid 101" https://www.codewars.com/kumite/62c92609edc75c002395e179?sel=62c92609edc75c002395e179
 * "Dragon's Curve" https://www.codewars.com/kumite/62c99ccccef6f1004adfb7e4?sel=62c99ccccef6f1004adfb7e4
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/62caab53a868a8001b018602?sel=62caab53a868a8001b018602
@@ -146,4 +145,3 @@
 * "Fun with binary numbers" https://www.codewars.com/kumite/62ce66ec5bba553201bac242?sel=62ce66ec5bba553201bac242
 *  "Big Factorial" https://www.codewars.com/kumite/62ce80bcbf218d000ebd1dae?sel=62ce80bcbf218d000ebd1dae
 * "longest_palindrome" https://www.codewars.com/kumite/62ceafc93497fb002464cd90?sel=62ceafc93497fb002464cd90
-* "Race Ceremony" https://www.codewars.com/kumite/62cee9063497fb002464d3cc?sel=62cee9063497fb002464d3cc
