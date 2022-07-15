@@ -16,3 +16,4 @@
 * "Get Planet Name By ID" https://www.codewars.com/kumite/62d1933e3e95d7002c8b3c21?sel=62d1933e3e95d7002c8b3c21
 * "5 without numbers !!" https://www.codewars.com/kumite/62d1b3489e2b39004f824f88?sel=62d1b3489e2b39004f824f88
 * "Closest elevator" https://www.codewars.com/kumite/62d1b8ffb8aa77001b2aaf87?sel=62d1b8ffb8aa77001b2aaf87
+* "Number of Divisions" https://www.codewars.com/kumite/62d1d081d7fd4b0058f82d8c?sel=62d1d081d7fd4b0058f82d8c
