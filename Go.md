@@ -122,7 +122,6 @@
 * "Luck check" https://www.codewars.com/kumite/62c7fc28f66174003d3b9469?sel=62c7fc28f66174003d3b9469
 * "Reduce My Fraction" https://www.codewars.com/kumite/62c87fe48984fe003cb08410?sel=62c87fe48984fe003cb08410
 * "Finding length of the sequence" https://www.codewars.com/kumite/62c892aee149a80065388667?sel=62c892aee149a80065388667
-* "ASCII Fun #2: Funny Dots" https://www.codewars.com/kumite/62c91f82edc75c002395e0c4?sel=62c91f82edc75c002395e0c4
 * "Binary Pyramid 101" https://www.codewars.com/kumite/62c930d6cef6f1004adfa895?sel=62c930d6cef6f1004adfa895
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/62caafe2edc75c004a96104c?sel=62caafe2edc75c004a96104c
 * "Compare Versions" https://www.codewars.com/kumite/62cb26ffd32bd618f3d5004c?sel=62cb26ffd32bd618f3d5004c
@@ -131,4 +130,3 @@
 * "Hero's root" https://www.codewars.com/kumite/62cdb2034ffff6359836a100?sel=62cdb2034ffff6359836a100
 * "Big Factorial" https://www.codewars.com/kumite/62ce845f980ff00016312012?sel=62ce845f980ff00016312012
 * "Hex to Decimal" https://www.codewars.com/kumite/62ced805ab09d6005861c987?sel=62ced805ab09d6005861c987
-* "Race Ceremony" https://www.codewars.com/kumite/62cf0a255487c1b160995df8?sel=62cf0a255487c1b160995df8
