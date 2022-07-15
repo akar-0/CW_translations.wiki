@@ -146,3 +146,4 @@
 *  "Big Factorial" https://www.codewars.com/kumite/62ce80bcbf218d000ebd1dae?sel=62ce80bcbf218d000ebd1dae
 * "longest_palindrome" https://www.codewars.com/kumite/62ceafc93497fb002464cd90?sel=62ceafc93497fb002464cd90
 * "Thinkful - Object Drills: Quarks" https://www.codewars.com/kumite/62d1826a5487c16cba99bb15?sel=62d1826a5487c16cba99bb15
+* "Number of Divisions" https://www.codewars.com/kumite/62d1d313b8aa7700512ab30f?sel=62d1d313b8aa7700512ab30f
