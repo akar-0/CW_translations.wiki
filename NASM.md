@@ -14,3 +14,4 @@
 * "N-th Power" https://www.codewars.com/kumite/62d1471c5487c19e4e996064?sel=62d1471c5487c19e4e996064
 * "Beginner Series #4 Cockroach" https://www.codewars.com/kumite/62d1652dd9b582000eb5861e?sel=62d1652dd9b582000eb5861e
 * "Get Planet Name By ID" https://www.codewars.com/kumite/62d1933e3e95d7002c8b3c21?sel=62d1933e3e95d7002c8b3c21
+* "5 without numbers !!" https://www.codewars.com/kumite/62d1b3489e2b39004f824f88?sel=62d1b3489e2b39004f824f88
