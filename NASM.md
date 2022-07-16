@@ -24,3 +24,4 @@
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62d2a11212c96300309244a7?sel=62d2a11212c96300309244a7
 * "You're a square!" https://www.codewars.com/kumite/62d2c65a1d55f3004e6b613e?sel=62d2c65a1d55f3004e6b613e
 * "Largest 5 digit number in a series" https://www.codewars.com/kumite/62d2d8d659f7fa006760b614?sel=62d2d8d659f7fa006760b614
+* [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4) 
