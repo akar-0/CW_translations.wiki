@@ -21,3 +21,4 @@
 * "Chain me" https://www.codewars.com/kumite/62d262b61d55f300436b5420?sel=62d262b61d55f300436b5420
 * "Find the middle element" https://www.codewars.com/kumite/62d26b551d55f300346b552a?sel=62d26b551d55f300346b552a
 * "Number of People in the Bus" https://www.codewars.com/kumite/62d279f224b713004b58115a?sel=62d279f224b713004b58115a
+* "Consecutive Vowels in a String" https://www.codewars.com/kumite/62d2a11212c96300309244a7?sel=62d2a11212c96300309244a7
