@@ -20,3 +20,4 @@
 * "They say that only the name is long enough to attract attention. They also said that only a simple Kata will have someone to solve it. This is a sadly story #1: Are they opposite?" https://www.codewars.com/kumite/62d2542924b713002e580ca5?sel=62d2542924b713002e580ca5
 * "Chain me" https://www.codewars.com/kumite/62d262b61d55f300436b5420?sel=62d262b61d55f300436b5420
 * "Find the middle element" https://www.codewars.com/kumite/62d26b551d55f300346b552a?sel=62d26b551d55f300346b552a
+* "Number of People in the Bus" https://www.codewars.com/kumite/62d279f224b713004b58115a?sel=62d279f224b713004b58115a
