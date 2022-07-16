@@ -26,3 +26,4 @@
 * "Largest 5 digit number in a series" https://www.codewars.com/kumite/62d2d8d659f7fa006760b614?sel=62d2d8d659f7fa006760b614
 * [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4) 
 * "Beginner Series #1 School Paperwork" https://www.codewars.com/kumite/62d2e9af1d55f300146b64ef?sel=62d2e9af1d55f300146b64ef
+* "Speed Control" https://www.codewars.com/kumite/62d2fccced33f2003e17456e?sel=62d2fccced33f2003e17456e
