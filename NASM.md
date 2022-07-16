@@ -23,3 +23,4 @@
 * "Number of People in the Bus" https://www.codewars.com/kumite/62d279f224b713004b58115a?sel=62d279f224b713004b58115a
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62d2a11212c96300309244a7?sel=62d2a11212c96300309244a7
 * "You're a square!" https://www.codewars.com/kumite/62d2c65a1d55f3004e6b613e?sel=62d2c65a1d55f3004e6b613e
+* "" https://www.codewars.com/kumite/62d2d8d659f7fa006760b614?sel=62d2d8d659f7fa006760b614
