@@ -28,6 +28,7 @@
 * "Beginner Series #1 School Paperwork" https://www.codewars.com/kumite/62d2e9af1d55f300146b64ef?sel=62d2e9af1d55f300146b64ef
 * "Speed Control" https://www.codewars.com/kumite/62d2fccced33f2003e17456e?sel=62d2fccced33f2003e17456e
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/62d3b8c1d32b8c003917e073?sel=62d3b8c1d32b8c003917e073
+* "Coding 3min: Father and Son" https://www.codewars.com/kumite/62d40ac1ab9db80049540e6e?sel=62d40ac1ab9db80049540e6e
 
 
 
