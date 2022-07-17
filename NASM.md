@@ -1,3 +1,5 @@
+## Pending
+
 * "Blood Moon" https://www.codewars.com/kumite/62a5732406fd94691f527edf?sel=62a5732406fd94691f527edf
 * "Count the divisors of a number" https://www.codewars.com/kumite/62a576c3aa443d6a5509b546?sel=62a576c3aa443d6a5509b546
 * "Handshake problem" https://www.codewars.com/kumite/62a590ff06fd9469a1528105?sel=62a590ff06fd9469a1528105
@@ -16,9 +18,7 @@
 * "Get Planet Name By ID" https://www.codewars.com/kumite/62d1933e3e95d7002c8b3c21?sel=62d1933e3e95d7002c8b3c21
 * "5 without numbers !!" https://www.codewars.com/kumite/62d1b3489e2b39004f824f88?sel=62d1b3489e2b39004f824f88
 * "Closest elevator" https://www.codewars.com/kumite/62d1b8ffb8aa77001b2aaf87?sel=62d1b8ffb8aa77001b2aaf87
-* "Number of Divisions" https://www.codewars.com/kumite/62d1d081d7fd4b0058f82d8c?sel=62d1d081d7fd4b0058f82d8c
 * "They say that only the name is long enough to attract attention. They also said that only a simple Kata will have someone to solve it. This is a sadly story #1: Are they opposite?" https://www.codewars.com/kumite/62d2542924b713002e580ca5?sel=62d2542924b713002e580ca5
-* "Chain me" https://www.codewars.com/kumite/62d262b61d55f300436b5420?sel=62d262b61d55f300436b5420
 * "Find the middle element" https://www.codewars.com/kumite/62d26b551d55f300346b552a?sel=62d26b551d55f300346b552a
 * "Number of People in the Bus" https://www.codewars.com/kumite/62d279f224b713004b58115a?sel=62d279f224b713004b58115a
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62d2a11212c96300309244a7?sel=62d2a11212c96300309244a7
@@ -27,3 +27,9 @@
 * [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4) 
 * "Beginner Series #1 School Paperwork" https://www.codewars.com/kumite/62d2e9af1d55f300146b64ef?sel=62d2e9af1d55f300146b64ef
 * "Speed Control" https://www.codewars.com/kumite/62d2fccced33f2003e17456e?sel=62d2fccced33f2003e17456e
+
+
+
+## Approved
+* "Number of Divisions" https://www.codewars.com/kumite/62d1d081d7fd4b0058f82d8c?sel=62d1d081d7fd4b0058f82d8c
+* "Chain me" https://www.codewars.com/kumite/62d262b61d55f300436b5420?sel=62d262b61d55f300436b5420
