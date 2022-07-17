@@ -148,3 +148,4 @@
 * "Thinkful - Object Drills: Quarks" https://www.codewars.com/kumite/62d1826a5487c16cba99bb15?sel=62d1826a5487c16cba99bb15
 * "Number of Divisions" https://www.codewars.com/kumite/62d1d313b8aa7700512ab30f?sel=62d1d313b8aa7700512ab30f
 * "Coding 3min : Special factor" https://www.codewars.com/kumite/62d3cbdda93521003daf7281?sel=62d3cbdda93521003daf7281
+* "Line Safari : Point distance from a line" https://www.codewars.com/kumite/62d3cf9075e9480065c92b16?sel=62d3cf9075e9480065c92b16
