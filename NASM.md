@@ -25,7 +25,6 @@
 * "You're a square!" https://www.codewars.com/kumite/62d2c65a1d55f3004e6b613e?sel=62d2c65a1d55f3004e6b613e
 * "Largest 5 digit number in a series" https://www.codewars.com/kumite/62d2d8d659f7fa006760b614?sel=62d2d8d659f7fa006760b614
 * [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4) 
-* "Beginner Series #1 School Paperwork" https://www.codewars.com/kumite/62d2e9af1d55f300146b64ef?sel=62d2e9af1d55f300146b64ef
 * "Speed Control" https://www.codewars.com/kumite/62d2fccced33f2003e17456e?sel=62d2fccced33f2003e17456e
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/62d3b8c1d32b8c003917e073?sel=62d3b8c1d32b8c003917e073
 * "Coding 3min: Father and Son" https://www.codewars.com/kumite/62d40ac1ab9db80049540e6e?sel=62d40ac1ab9db80049540e6e
@@ -37,3 +36,4 @@
 * "Number of Divisions" https://www.codewars.com/kumite/62d1d081d7fd4b0058f82d8c?sel=62d1d081d7fd4b0058f82d8c
 * "Chain me" https://www.codewars.com/kumite/62d262b61d55f300436b5420?sel=62d262b61d55f300436b5420
 * "Magnet particules in boxes" https://www.codewars.com/kumite/62d4f13cd32b8c00651805fa?sel=62d4f13cd32b8c00651805fa
+* "Beginner Series #1 School Paperwork" https://www.codewars.com/kumite/62d2e9af1d55f300146b64ef?sel=62d2e9af1d55f300146b64ef
