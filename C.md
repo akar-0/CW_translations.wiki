@@ -1,2 +1,3 @@
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/62cab7e343b37a0053ab4f95?sel=62cab7e343b37a0053ab4f95
 * "Race Ceremony" https://www.codewars.com/kumite/62cf1289bf218d8f23bd1a40?sel=62cf1289bf218d8f23bd1a40
+* "Wilson primes" https://www.codewars.com/kumite/62d5240ad32b8c945f17d3e9?sel=62d5240ad32b8c945f17d3e9
