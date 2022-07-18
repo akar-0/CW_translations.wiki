@@ -30,7 +30,7 @@
 * "Coding 3min: Father and Son" https://www.codewars.com/kumite/62d40ac1ab9db80049540e6e?sel=62d40ac1ab9db80049540e6e
 * [Smallest possible sum](https://www.codewars.com/kumite/62d44387c346e300557e541c?sel=62d44387c346e300557e541c)
 * "Wilson primes" https://www.codewars.com/kumite/62d52c609769c5004209957c?sel=62d52c609769c5004209957c
-* "" https://www.codewars.com/kumite/62d54a09755819003dffc9fe?sel=62d54a09755819003dffc9fe
+* "SpeedCode #2 - Array Madness" https://www.codewars.com/kumite/62d54a09755819003dffc9fe?sel=62d54a09755819003dffc9fe
 
 ## Approved
 * "Number of Divisions" https://www.codewars.com/kumite/62d1d081d7fd4b0058f82d8c?sel=62d1d081d7fd4b0058f82d8c
