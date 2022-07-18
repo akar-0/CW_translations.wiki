@@ -31,6 +31,7 @@
 * [Smallest possible sum](https://www.codewars.com/kumite/62d44387c346e300557e541c?sel=62d44387c346e300557e541c)
 * "Wilson primes" https://www.codewars.com/kumite/62d52c609769c5004209957c?sel=62d52c609769c5004209957c
 * "SpeedCode #2 - Array Madness" https://www.codewars.com/kumite/62d54a09755819003dffc9fe?sel=62d54a09755819003dffc9fe
+* [NASM translation](https://www.codewars.com/kumite/62d5a5005fe2e1004b0e5e50?sel=62d5a5005fe2e1004b0e5e50)
 
 ## Approved
 * "Number of Divisions" https://www.codewars.com/kumite/62d1d081d7fd4b0058f82d8c?sel=62d1d081d7fd4b0058f82d8c
