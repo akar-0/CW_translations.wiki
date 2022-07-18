@@ -29,7 +29,7 @@
 * "Speed Control" https://www.codewars.com/kumite/62d2fccced33f2003e17456e?sel=62d2fccced33f2003e17456e
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/62d3b8c1d32b8c003917e073?sel=62d3b8c1d32b8c003917e073
 * "Coding 3min: Father and Son" https://www.codewars.com/kumite/62d40ac1ab9db80049540e6e?sel=62d40ac1ab9db80049540e6e
-
+* [Smallest possible sum](https://www.codewars.com/kumite/62d44387c346e300557e541c?sel=62d44387c346e300557e541c)
 
 
 ## Approved
