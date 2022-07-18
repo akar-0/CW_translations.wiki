@@ -30,9 +30,10 @@
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/62d3b8c1d32b8c003917e073?sel=62d3b8c1d32b8c003917e073
 * "Coding 3min: Father and Son" https://www.codewars.com/kumite/62d40ac1ab9db80049540e6e?sel=62d40ac1ab9db80049540e6e
 * [Smallest possible sum](https://www.codewars.com/kumite/62d44387c346e300557e541c?sel=62d44387c346e300557e541c)
-* "Magnet particules in boxes" https://www.codewars.com/kumite/62d4f13cd32b8c00651805fa?sel=62d4f13cd32b8c00651805fa
+* "Wilson primes" https://www.codewars.com/kumite/62d52c609769c5004209957c?sel=62d52c609769c5004209957c
 
 
 ## Approved
 * "Number of Divisions" https://www.codewars.com/kumite/62d1d081d7fd4b0058f82d8c?sel=62d1d081d7fd4b0058f82d8c
 * "Chain me" https://www.codewars.com/kumite/62d262b61d55f300436b5420?sel=62d262b61d55f300436b5420
+* "Magnet particules in boxes" https://www.codewars.com/kumite/62d4f13cd32b8c00651805fa?sel=62d4f13cd32b8c00651805fa
