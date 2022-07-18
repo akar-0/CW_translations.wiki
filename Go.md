@@ -132,3 +132,4 @@
 * "Hex to Decimal" https://www.codewars.com/kumite/62ced805ab09d6005861c987?sel=62ced805ab09d6005861c987
 * "Number of Divisions" https://www.codewars.com/kumite/62d1d72b9e2b39000e8254cd?sel=62d1d72b9e2b39000e8254cd
 * "Collatz" https://www.codewars.com/kumite/62d5427fab9db800635438f7?sel=62d5427fab9db800635438f7
+* "Triangle number check" https://www.codewars.com/kumite/62d58041ab9db8ca4d53fa97?sel=62d58041ab9db8ca4d53fa97
