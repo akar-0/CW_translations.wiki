@@ -31,8 +31,6 @@
 * [Smallest possible sum](https://www.codewars.com/kumite/62d44387c346e300557e541c?sel=62d44387c346e300557e541c)
 * "Wilson primes" https://www.codewars.com/kumite/62d52c609769c5004209957c?sel=62d52c609769c5004209957c
 * "SpeedCode #2 - Array Madness" https://www.codewars.com/kumite/62d54a09755819003dffc9fe?sel=62d54a09755819003dffc9fe
-* [Going to zero or to infinity?](https://www.codewars.com/kumite/62d5a5005fe2e1004b0e5e50?sel=62d5a5005fe2e1004b0e5e50)
-* "Product of consecutive Fib numbers" https://www.codewars.com/kumite/62d5ab49d7c85b00155cad5f?sel=62d5ab49d7c85b00155cad5f
 * "Three sticks" https://www.codewars.com/kumite/62d5cd437558193f3affd437?sel=62d5cd437558193f3affd437
 
 
@@ -41,3 +39,5 @@
 * "Chain me" https://www.codewars.com/kumite/62d262b61d55f300436b5420?sel=62d262b61d55f300436b5420
 * "Magnet particules in boxes" https://www.codewars.com/kumite/62d4f13cd32b8c00651805fa?sel=62d4f13cd32b8c00651805fa
 * "Beginner Series #1 School Paperwork" https://www.codewars.com/kumite/62d2e9af1d55f300146b64ef?sel=62d2e9af1d55f300146b64ef
+* [Going to zero or to infinity?](https://www.codewars.com/kumite/62d5a5005fe2e1004b0e5e50?sel=62d5a5005fe2e1004b0e5e50)
+* "Product of consecutive Fib numbers" https://www.codewars.com/kumite/62d5ab49d7c85b00155cad5f?sel=62d5ab49d7c85b00155cad5f
