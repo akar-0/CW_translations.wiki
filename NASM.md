@@ -36,6 +36,7 @@
 * "Coding 3min : Remove screws I" https://www.codewars.com/kumite/62d71f1e0ba2a6b6422eef59?sel=62d71f1e0ba2a6b6422eef59
 * "Most profit from stock quotes" https://www.codewars.com/kumite/62d79a89ab9db8f63c540eaf?sel=62d79a89ab9db8f63c540eaf
 * "Heron's formula" https://www.codewars.com/kumite/62d7ab345c65cc00246d0315?sel=62d7ab345c65cc00246d0315
+* "Sections" https://www.codewars.com/kumite/62d7b88021282d003270fc15?sel=62d7b88021282d003270fc15
 
 
 ## Approved
