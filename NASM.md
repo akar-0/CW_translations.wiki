@@ -34,7 +34,6 @@
 * "Three sticks" https://www.codewars.com/kumite/62d5cd437558193f3affd437?sel=62d5cd437558193f3affd437
 * "Back and forth then Reverse!" https://www.codewars.com/kumite/62d6fab3ab9db8f67353fe3f?sel=62d6fab3ab9db8f67353fe3f
 * "Coding 3min : Remove screws I" https://www.codewars.com/kumite/62d71f1e0ba2a6b6422eef59?sel=62d71f1e0ba2a6b6422eef59
-* "Most profit from stock quotes" https://www.codewars.com/kumite/62d79a89ab9db8f63c540eaf?sel=62d79a89ab9db8f63c540eaf
 * "Heron's formula" https://www.codewars.com/kumite/62d7ab345c65cc00246d0315?sel=62d7ab345c65cc00246d0315
 * "Sections" https://www.codewars.com/kumite/62d7b88021282d003270fc15?sel=62d7b88021282d003270fc15
 
@@ -46,3 +45,4 @@
 * "Beginner Series #1 School Paperwork" https://www.codewars.com/kumite/62d2e9af1d55f300146b64ef?sel=62d2e9af1d55f300146b64ef
 * [Going to zero or to infinity?](https://www.codewars.com/kumite/62d5a5005fe2e1004b0e5e50?sel=62d5a5005fe2e1004b0e5e50)
 * "Product of consecutive Fib numbers" https://www.codewars.com/kumite/62d5ab49d7c85b00155cad5f?sel=62d5ab49d7c85b00155cad5f
+* "Most profit from stock quotes" https://www.codewars.com/kumite/62d79a89ab9db8f63c540eaf?sel=62d79a89ab9db8f63c540eaf
