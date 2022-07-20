@@ -125,3 +125,4 @@
 * "Lost number in number sequence" https://www.codewars.com/kumite/62d7d05d00125c003e2b20fa?sel=62d7d05d00125c003e2b20fa
 * "Odd Magic Square" https://www.codewars.com/kumite/62d817e98e3a43502c2dc152?sel=62d817e98e3a43502c2dc152
 * "Sorting by bits" https://www.codewars.com/kumite/62d824a974e50a53c9ff9f1c?sel=62d824a974e50a53c9ff9f1c
+* "Coding 3min : Remove screws I" https://www.codewars.com/kumite/62d836759d945c675494f987?sel=62d836759d945c675494f987
