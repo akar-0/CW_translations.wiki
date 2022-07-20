@@ -152,4 +152,4 @@
 * "ROT 13" https://www.codewars.com/kumite/62d41b9fd32b8c005817ee33?sel=62d41b9fd32b8c005817ee33
 * "Bob's Short Forms" https://www.codewars.com/kumite/62d43b2fc346e300147e537a?sel=62d43b2fc346e300147e537a
 * "Tic-Tac-Toe Checker" https://www.codewars.com/kumite/62d7866fd32b8c048b17e892?sel=62d7866fd32b8c048b17e892
-* "Sorting by bits" https://www.codewars.com/kumite/62d81fac15350958c869cce3?sel=62d81fac15350958c869cce3
+* "Coding 3min : Remove screws I" https://www.codewars.com/kumite/62d8310f00125c615f2b2127?sel=62d8310f00125c615f2b2127
