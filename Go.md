@@ -124,3 +124,4 @@
 * "The Freeway Game" https://www.codewars.com/kumite/62d58c1eab9db8cfe253fb77?sel=62d58c1eab9db8cfe253fb77
 * "Lost number in number sequence" https://www.codewars.com/kumite/62d7d05d00125c003e2b20fa?sel=62d7d05d00125c003e2b20fa
 * "Odd Magic Square" https://www.codewars.com/kumite/62d817e98e3a43502c2dc152?sel=62d817e98e3a43502c2dc152
+* "Sorting by bits" https://www.codewars.com/kumite/62d824a974e50a53c9ff9f1c?sel=62d824a974e50a53c9ff9f1c
