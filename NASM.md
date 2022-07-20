@@ -35,6 +35,7 @@
 * "Back and forth then Reverse!" https://www.codewars.com/kumite/62d6fab3ab9db8f67353fe3f?sel=62d6fab3ab9db8f67353fe3f
 * "Coding 3min : Remove screws I" https://www.codewars.com/kumite/62d71f1e0ba2a6b6422eef59?sel=62d71f1e0ba2a6b6422eef59
 * "Most profit from stock quotes" https://www.codewars.com/kumite/62d79a89ab9db8f63c540eaf?sel=62d79a89ab9db8f63c540eaf
+* "Heron's formula" https://www.codewars.com/kumite/62d7ab345c65cc00246d0315?sel=62d7ab345c65cc00246d0315
 
 
 ## Approved
