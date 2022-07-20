@@ -151,3 +151,4 @@
 * "Line Safari : Point distance from a line" https://www.codewars.com/kumite/62d3cf9075e9480065c92b16?sel=62d3cf9075e9480065c92b16
 * "ROT 13" https://www.codewars.com/kumite/62d41b9fd32b8c005817ee33?sel=62d41b9fd32b8c005817ee33
 * "Bob's Short Forms" https://www.codewars.com/kumite/62d43b2fc346e300147e537a?sel=62d43b2fc346e300147e537a
+* "Tic-Tac-Toe Checker" https://www.codewars.com/kumite/62d7866fd32b8c048b17e892?sel=62d7866fd32b8c048b17e892
