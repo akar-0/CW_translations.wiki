@@ -157,3 +157,4 @@
 * "Distribute server workload" https://www.codewars.com/kumite/62d8ee28153509577b69e437?sel=62d8ee28153509577b69e437
 * "Sum Mixed Array" https://www.codewars.com/kumite/62d917c19d945c678e9513b0?sel=62d917c19d945c678e9513b0
 * "Pong! [Basics]" https://www.codewars.com/kumite/62d98f7b35c654003a5b8cce?sel=62d98f7b35c654003a5b8cce
+* "Simple Fun #2: Circle of Numbers" https://www.codewars.com/kumite/62d9af6f1efcce12b785a600?sel=62d9af6f1efcce12b785a600
