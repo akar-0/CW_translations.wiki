@@ -38,6 +38,7 @@
 * "Sections" https://www.codewars.com/kumite/62d7b88021282d003270fc15?sel=62d7b88021282d003270fc15
 * "Angle Between Clock Hands" https://www.codewars.com/kumite/62d90ec59d945c53629512f9?sel=62d90ec59d945c53629512f9
 * "Don't give me five!" https://www.codewars.com/kumite/62d92a10dba843003e6c2f40?sel=62d92a10dba843003e6c2f40
+* "Simple Fun #2: Circle of Numbers" https://www.codewars.com/kumite/62d9acf91efcce001785a65f?sel=62d9acf91efcce001785a65f
 
 
 ## Approved
