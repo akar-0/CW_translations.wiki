@@ -126,3 +126,4 @@
 * "Odd Magic Square" https://www.codewars.com/kumite/62d817e98e3a43502c2dc152?sel=62d817e98e3a43502c2dc152
 * "Sorting by bits" https://www.codewars.com/kumite/62d824a974e50a53c9ff9f1c?sel=62d824a974e50a53c9ff9f1c
 * "Coding 3min : Remove screws I" https://www.codewars.com/kumite/62d836759d945c675494f987?sel=62d836759d945c675494f987
+* "Distribute server workload" https://www.codewars.com/kumite/62d8f408dba84300596c2792?sel=62d8f408dba84300596c2792
