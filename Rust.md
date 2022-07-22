@@ -160,3 +160,4 @@
 * "Simple Fun #2: Circle of Numbers" https://www.codewars.com/kumite/62d9af6f1efcce12b785a600?sel=62d9af6f1efcce12b785a600
 * "String -> N iterations -> String" https://www.codewars.com/kumite/62da36a815350958156a13ed?sel=62da36a815350958156a13ed
 *  "Odd-Even String Sort" https://www.codewars.com/kumite/62da42859d945c20ee951c8b?sel=62da42859d945c20ee951c8b
+* "Is the King in check ?" https://www.codewars.com/kumite/62da4c6edba843004b6c4cf2?sel=62da4c6edba843004b6c4cf2
