@@ -157,6 +157,7 @@
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62ccd8ebedc75c88fb964633?sel=62ccd8ebedc75c88fb964633
 * "Hero's root" https://www.codewars.com/kumite/62cda60cfcfb1a000e1fa505?sel=62cda60cfcfb1a000e1fa505
 * "Race Ceremony" https://www.codewars.com/kumite/62ceedb9bf218d8f23bd1648?sel=62ceedb9bf218d8f23bd1648
+* "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62dac3bace85211c20121f88?sel=62dac3bace85211c20121f88
 
 
 > forks
