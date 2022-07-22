@@ -161,3 +161,4 @@
 * "String -> N iterations -> String" https://www.codewars.com/kumite/62da36a815350958156a13ed?sel=62da36a815350958156a13ed
 *  "Odd-Even String Sort" https://www.codewars.com/kumite/62da42859d945c20ee951c8b?sel=62da42859d945c20ee951c8b
 * "Is the King in check ?" https://www.codewars.com/kumite/62da4c6edba843004b6c4cf2?sel=62da4c6edba843004b6c4cf2
+* "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62da8e1046c944000ff57c0c?sel=62da8e1046c944000ff57c0c
