@@ -164,3 +164,4 @@
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62da8e1046c944000ff57c0c?sel=62da8e1046c944000ff57c0c
 * "Pawn Promotion" https://www.codewars.com/kumite/62daa3e2f4ac96005f04ea21?sel=62daa3e2f4ac96005f04ea21
 * "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62daaf8ace85210057122271?sel=62daaf8ace85210057122271
+* "Divide and Conquer" https://www.codewars.com/kumite/62dafea5ea256f003e9f3939?sel=62dafea5ea256f003e9f3939
