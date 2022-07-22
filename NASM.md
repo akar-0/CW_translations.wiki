@@ -39,6 +39,7 @@
 * "Angle Between Clock Hands" https://www.codewars.com/kumite/62d90ec59d945c53629512f9?sel=62d90ec59d945c53629512f9
 * "Don't give me five!" https://www.codewars.com/kumite/62d92a10dba843003e6c2f40?sel=62d92a10dba843003e6c2f40
 * "Simple Fun #2: Circle of Numbers" https://www.codewars.com/kumite/62d9acf91efcce001785a65f?sel=62d9acf91efcce001785a65f
+* "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62daca54ce85210016122648?sel=62daca54ce85210016122648
 
 
 ## Approved
