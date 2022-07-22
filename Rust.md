@@ -159,3 +159,4 @@
 * "Pong! [Basics]" https://www.codewars.com/kumite/62d98f7b35c654003a5b8cce?sel=62d98f7b35c654003a5b8cce
 * "Simple Fun #2: Circle of Numbers" https://www.codewars.com/kumite/62d9af6f1efcce12b785a600?sel=62d9af6f1efcce12b785a600
 * "String -> N iterations -> String" https://www.codewars.com/kumite/62da36a815350958156a13ed?sel=62da36a815350958156a13ed
+*  "Odd-Even String Sort" https://www.codewars.com/kumite/62da42859d945c20ee951c8b?sel=62da42859d945c20ee951c8b
