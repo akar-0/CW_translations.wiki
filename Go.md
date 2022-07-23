@@ -133,3 +133,4 @@
 * "What century is it?" https://www.codewars.com/kumite/62db8dfdf4ac96005f050837?sel=62db8dfdf4ac96005f050837
 * "Is the King in check ?" https://www.codewars.com/kumite/62dbb0fdf4ac96005f050c58?sel=62dbb0fdf4ac96005f050c58
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbe44db86e0700238b4854?sel=62dbe44db86e0700238b4854
+* "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/62dbf4bdaa60a60014c8aaad?sel=62dbf4bdaa60a60014c8aaad
