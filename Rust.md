@@ -163,5 +163,5 @@
 * "Is the King in check ?" https://www.codewars.com/kumite/62da4c6edba843004b6c4cf2?sel=62da4c6edba843004b6c4cf2
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62da8e1046c944000ff57c0c?sel=62da8e1046c944000ff57c0c
 * "Pawn Promotion" https://www.codewars.com/kumite/62daa3e2f4ac96005f04ea21?sel=62daa3e2f4ac96005f04ea21
-* "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62daaf8ace85210057122271?sel=62daaf8ace85210057122271
 * "Divide and Conquer" https://www.codewars.com/kumite/62dafea5ea256f003e9f3939?sel=62dafea5ea256f003e9f3939
+* "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbcf47f4ac96001c050fc7?sel=62dbcf47f4ac96001c050fc7
