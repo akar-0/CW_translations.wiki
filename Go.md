@@ -131,3 +131,4 @@
 * "Odd-Even String Sort" https://www.codewars.com/kumite/62da44f1153509bcca69d871?sel=62da44f1153509bcca69d871
 * "Is It Negative Zero (-0)?" https://www.codewars.com/kumite/62daf020f4ac96004704f535?sel=62daf020f4ac96004704f535
 * "What century is it?" https://www.codewars.com/kumite/62db8dfdf4ac96005f050837?sel=62db8dfdf4ac96005f050837
+* "Is the King in check ?" https://www.codewars.com/kumite/62dbb0fdf4ac96005f050c58?sel=62dbb0fdf4ac96005f050c58
