@@ -2,6 +2,7 @@
 * "Quarter of the year" https://www.codewars.com/kumite/62db8494ed71430064c85ccc?sel=62db8494ed71430064c85ccc
 * "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62dc12a5ed71430023c86df7?sel=62dc12a5ed71430023c86df7
 * "Is It Negative Zero (-0)?" https://www.codewars.com/kumite/62dc17a2b86e07005c8b4ddb?sel=62dc17a2b86e07005c8b4ddb
+* "Race Ceremony" https://www.codewars.com/kumite/62dc5a71f4ac960014052027?sel=62dc5a71f4ac960014052027
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
