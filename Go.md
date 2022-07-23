@@ -135,3 +135,4 @@
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbe44db86e0700238b4854?sel=62dbe44db86e0700238b4854
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/62dbf4bdaa60a60014c8aaad?sel=62dbf4bdaa60a60014c8aaad
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62dc03bbb86e0700498b4b72?sel=62dc03bbb86e0700498b4b72
+* "Reverse list" https://www.codewars.com/kumite/62dc286ded71437251c8693f?sel=62dc286ded71437251c8693f
