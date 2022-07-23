@@ -165,4 +165,4 @@
 * "Pawn Promotion" https://www.codewars.com/kumite/62daa3e2f4ac96005f04ea21?sel=62daa3e2f4ac96005f04ea21
 * "Divide and Conquer" https://www.codewars.com/kumite/62dafea5ea256f003e9f3939?sel=62dafea5ea256f003e9f3939
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbcf47f4ac96001c050fc7?sel=62dbcf47f4ac96001c050fc7
-* "Reverse list" https://www.codewars.com/kumite/62dc268ee4ad0f003925e537?sel=62dc268ee4ad0f003925e537
+* "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62dc4263f4ac96004f051dfe?sel=62dc4263f4ac96004f051dfe
