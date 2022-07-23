@@ -132,3 +132,4 @@
 * "Is It Negative Zero (-0)?" https://www.codewars.com/kumite/62daf020f4ac96004704f535?sel=62daf020f4ac96004704f535
 * "What century is it?" https://www.codewars.com/kumite/62db8dfdf4ac96005f050837?sel=62db8dfdf4ac96005f050837
 * "Is the King in check ?" https://www.codewars.com/kumite/62dbb0fdf4ac96005f050c58?sel=62dbb0fdf4ac96005f050c58
+* "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbe44db86e0700238b4854?sel=62dbe44db86e0700238b4854
