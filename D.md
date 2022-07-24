@@ -6,6 +6,7 @@
 * "Reverse list" https://www.codewars.com/kumite/62dcdc34f4ac96aaf304ecdb?sel=62dcdc34f4ac96aaf304ecdb
 * "Fun with binary numbers" https://www.codewars.com/kumite/62dce9abaa60a6a7c8c88674?sel=62dce9abaa60a6a7c8c88674
 * "Wilson primes" https://www.codewars.com/kumite/62dd0096f4ac96000e052d94?sel=62dd0096f4ac96000e052d94
+* "Euler Totient Function" https://www.codewars.com/kumite/62dd0521aa60a60047c8cc74?sel=62dd0521aa60a60047c8cc74
 
 
 ### Approved
