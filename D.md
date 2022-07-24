@@ -8,9 +8,9 @@
 * "Wilson primes" https://www.codewars.com/kumite/62dd0096f4ac96000e052d94?sel=62dd0096f4ac96000e052d94
 * "Euler Totient Function" https://www.codewars.com/kumite/62dd0521aa60a60047c8cc74?sel=62dd0521aa60a60047c8cc74
 * "Number of trailing zeros of N!" https://www.codewars.com/kumite/62dd0d51aa60a60050c8c82c?sel=62dd0d51aa60a60050c8c82c
-* "Sums of Perfect Squares" https://www.codewars.com/kumite/62dd2e92ed7143a97fc85e19?sel=62dd2e92ed7143a97fc85e19
-
+* [Count ones in a segment](https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87)
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
 * "Race Ceremony" https://www.codewars.com/kumite/62dc5a71f4ac960014052027?sel=62dc5a71f4ac960014052027
+* "Sums of Perfect Squares" https://www.codewars.com/kumite/62dd2e92ed7143a97fc85e19?sel=62dd2e92ed7143a97fc85e19
