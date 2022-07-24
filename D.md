@@ -8,6 +8,7 @@
 * "Wilson primes" https://www.codewars.com/kumite/62dd0096f4ac96000e052d94?sel=62dd0096f4ac96000e052d94
 * "Euler Totient Function" https://www.codewars.com/kumite/62dd0521aa60a60047c8cc74?sel=62dd0521aa60a60047c8cc74
 * "Number of trailing zeros of N!" https://www.codewars.com/kumite/62dd0d51aa60a60050c8c82c?sel=62dd0d51aa60a60050c8c82c
+* "Sums of Perfect Squares" https://www.codewars.com/kumite/62dd2e92ed7143a97fc85e19?sel=62dd2e92ed7143a97fc85e19
 
 
 ### Approved
