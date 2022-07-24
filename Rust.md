@@ -102,7 +102,6 @@
 * "Stanton measure" https://www.codewars.com/kumite/62b9c48c3d0e4c003e844d10?sel=62b9c48c3d0e4c003e844d10
 * "Simple Fun #170: Sum Groups" https://www.codewars.com/kumite/62ba807868ffeb0057a70f84?sel=62ba807868ffeb0057a70f84
 * "Largest integer exponent" https://www.codewars.com/kumite/62bae5af1e08ea003c60c029?sel=62bae5af1e08ea003c60c029
-* "Rule 30" https://www.codewars.com/kumite/62bb42561e08ea003c60caf2?sel=62bb42561e08ea003c60caf2
 * "Group in 10s" https://www.codewars.com/kumite/62bbc9f91e08ea9f9960c67a?sel=62bbc9f91e08ea9f9960c67a
 * "Debug Sum of Digits of a Number" https://www.codewars.com/kumite/62bbddce51eb6014873cdcc8?sel=62bbddce51eb6014873cdcc8
 * "Evaluate a postfix expression" https://www.codewars.com/kumite/62bbec4204c6edb0a183583f?sel=62bbec4204c6edb0a183583f
@@ -166,5 +165,4 @@
 * "Divide and Conquer" https://www.codewars.com/kumite/62dafea5ea256f003e9f3939?sel=62dafea5ea256f003e9f3939
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbcf47f4ac96001c050fc7?sel=62dbcf47f4ac96001c050fc7
 * "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62dc4263f4ac96004f051dfe?sel=62dc4263f4ac96004f051dfe
-* "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62dd222daa60a60050c8cb20?sel=62dd222daa60a60050c8cb20
-* "Count ones in a segment" https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87
+
