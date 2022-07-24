@@ -52,7 +52,6 @@
 * "The observed PIN" https://www.codewars.com/kumite/62386f94f2a8d2000eac23e2?sel=62386f94f2a8d2000eac23e2
 * "Large Factorials" https://www.codewars.com/kumite/623f360b45722700105bcc0d?sel=623f360b45722700105bcc0d
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/623f7ad8faee90003d282eff?sel=623f7ad8faee90003d282eff
-* "Reverse or Rotate" https://www.codewars.com/kumite/6240423858ad060010640851?sel=6240423858ad060010640851
 * "Ping Pong" https://www.codewars.com/kumite/62405ab96c8469003281d8de?sel=62405ab96c8469003281d8de
 * "Merged String Checker" https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=62407e4a45722700255bf4fc
 * "Basic Mathematical Operations" https://www.codewars.com/kumite/6242a611a8fca9004a469eaa?sel=6242a611a8fca9004a469eaa
