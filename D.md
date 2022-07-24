@@ -11,6 +11,7 @@
 * [Count ones in a segment](https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87)
 * "Can you really count divisors?" https://www.codewars.com/kumite/62dd4709f4ac96001c0537dc?sel=62dd4709f4ac96001c0537dc
 * "Make a spiral" https://www.codewars.com/kumite/62dd6cd6f4ac960014053c5d?sel=62dd6cd6f4ac960014053c5d
+* "Convert number to reversed array of digits" https://www.codewars.com/kumite/62dd7c6c4a506f000e7813fb?sel=62dd7c6c4a506f000e7813fb
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
