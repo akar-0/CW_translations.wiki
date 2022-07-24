@@ -167,3 +167,4 @@
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbcf47f4ac96001c050fc7?sel=62dbcf47f4ac96001c050fc7
 * "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62dc4263f4ac96004f051dfe?sel=62dc4263f4ac96004f051dfe
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62dd222daa60a60050c8cb20?sel=62dd222daa60a60050c8cb20
+* "Count ones in a segment" https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87
