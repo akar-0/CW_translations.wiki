@@ -4,6 +4,7 @@
 * "Is It Negative Zero (-0)?" https://www.codewars.com/kumite/62dc17a2b86e07005c8b4ddb?sel=62dc17a2b86e07005c8b4ddb
 * "Is a number prime?" https://www.codewars.com/kumite/62dcd2e7aa60a6b72fc8a277?sel=62dcd2e7aa60a6b72fc8a277
 * "Reverse list" https://www.codewars.com/kumite/62dcdc34f4ac96aaf304ecdb?sel=62dcdc34f4ac96aaf304ecdb
+* "Fun with binary numbers" https://www.codewars.com/kumite/62dce9abaa60a6a7c8c88674?sel=62dce9abaa60a6a7c8c88674
 
 
 ### Approved
