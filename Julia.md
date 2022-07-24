@@ -2,3 +2,4 @@
 * "Reverse list" https://www.codewars.com/kumite/62dc2cd7b86e07003d8b5056?sel=62dc2cd7b86e07003d8b5056
 * "Is It Negative Zero (-0)?" https://www.codewars.com/kumite/62dc47feb86e0700498b5392?sel=62dc47feb86e0700498b5392
 * "Race Ceremony" https://www.codewars.com/kumite/62dc556bed7143dfb1c85e44?sel=62dc556bed7143dfb1c85e44
+* "Fun with binary numbers" https://www.codewars.com/kumite/62dce597ed71438f81c87931?sel=62dce597ed71438f81c87931
