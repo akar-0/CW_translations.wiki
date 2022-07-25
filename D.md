@@ -17,6 +17,7 @@
 * "Count the divisors of a number" https://www.codewars.com/kumite/62de3328a7e5690016d151ae?sel=62de3328a7e5690016d151ae
 * "Going to zero or to infinity?" https://www.codewars.com/kumite/62de442c7850d60059b1302a?sel=62de442c7850d60059b1302a
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62de53ffd6f8e60064d93f6e?sel=62de53ffd6f8e60064d93f6e
+* "Fibonacci" https://www.codewars.com/kumite/62de74d47850d6003fb1383a?sel=62de74d47850d6003fb1383a
 
 
 ### Approved
