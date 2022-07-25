@@ -19,6 +19,7 @@
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62de53ffd6f8e60064d93f6e?sel=62de53ffd6f8e60064d93f6e
 * "Fibonacci" https://www.codewars.com/kumite/62de74d47850d6003fb1383a?sel=62de74d47850d6003fb1383a
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de8fc7a7e5690044d15f42?sel=62de8fc7a7e5690044d15f42
+* "Snail" https://www.codewars.com/kumite/62deabdeb8dd31000eee569f?sel=62deabdeb8dd31000eee569f
 
 
 ### Approved
