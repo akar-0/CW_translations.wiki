@@ -139,3 +139,4 @@
 * "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62dc460bf4ac96005f051e5f?sel=62dc460bf4ac96005f051e5f
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62dd3320a9b48f006957484b?sel=62dd3320a9b48f006957484b
 * "Wilson primes" https://www.codewars.com/kumite/62ddf5e61f708700258e9801?sel=62ddf5e61f708700258e9801
+* "Frog jumping" https://www.codewars.com/kumite/62de16b1aa60a6002ac8ed15?sel=62de16b1aa60a6002ac8ed15
