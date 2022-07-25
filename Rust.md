@@ -166,4 +166,5 @@
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbcf47f4ac96001c050fc7?sel=62dbcf47f4ac96001c050fc7
 * "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62dc4263f4ac96004f051dfe?sel=62dc4263f4ac96004f051dfe
 * "Frog jumping" https://www.codewars.com/kumite/62de0b90f4ac96001c0551a7?sel=62de0b90f4ac96001c0551a7
+* "List Filtering" https://www.codewars.com/kumite/62de2ba7d80f150028492158?sel=62de2ba7d80f150028492158
 
