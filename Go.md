@@ -140,3 +140,4 @@
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62dd3320a9b48f006957484b?sel=62dd3320a9b48f006957484b
 * "Wilson primes" https://www.codewars.com/kumite/62ddf5e61f708700258e9801?sel=62ddf5e61f708700258e9801
 * "Frog jumping" https://www.codewars.com/kumite/62de16b1aa60a6002ac8ed15?sel=62de16b1aa60a6002ac8ed15
+* "String -> N iterations -> String" https://www.codewars.com/kumite/62de3c3a7850d60022b12ee8?sel=62de3c3a7850d60022b12ee8
