@@ -14,6 +14,8 @@
 * "Convert number to reversed array of digits" https://www.codewars.com/kumite/62dd7c6c4a506f000e7813fb?sel=62dd7c6c4a506f000e7813fb
 * "Count ones in a segment" https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62de1dcef4ac9600140551ac?sel=62de1dcef4ac9600140551ac
+* "Count the divisors of a number" https://www.codewars.com/kumite/62de3328a7e5690016d151ae?sel=62de3328a7e5690016d151ae
+
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
