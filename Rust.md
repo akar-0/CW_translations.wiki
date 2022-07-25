@@ -168,4 +168,5 @@
 * "Frog jumping" https://www.codewars.com/kumite/62de0b90f4ac96001c0551a7?sel=62de0b90f4ac96001c0551a7
 * "List Filtering" https://www.codewars.com/kumite/62de2ba7d80f150028492158?sel=62de2ba7d80f150028492158
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de86e6d6f8e60050d9441b?sel=62de86e6d6f8e60050d9441b
+* "Simple Fun #10: Range Bit Counting" https://www.codewars.com/kumite/62deb5af14c77d0016d597bc?sel=62deb5af14c77d0016d597bc
 
