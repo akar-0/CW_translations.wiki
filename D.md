@@ -20,6 +20,7 @@
 * "Fibonacci" https://www.codewars.com/kumite/62de74d47850d6003fb1383a?sel=62de74d47850d6003fb1383a
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de8fc7a7e5690044d15f42?sel=62de8fc7a7e5690044d15f42
 * "Snail" https://www.codewars.com/kumite/62deabdeb8dd31000eee569f?sel=62deabdeb8dd31000eee569f
+* "Frog jumping" https://www.codewars.com/kumite/62ded5eda7e5690028d1688e?sel=62ded5eda7e5690028d1688e
 
 
 ### Approved
