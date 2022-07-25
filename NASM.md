@@ -40,6 +40,7 @@
 * "Don't give me five!" https://www.codewars.com/kumite/62d92a10dba843003e6c2f40?sel=62d92a10dba843003e6c2f40
 * "Simple Fun #2: Circle of Numbers" https://www.codewars.com/kumite/62d9acf91efcce001785a65f?sel=62d9acf91efcce001785a65f
 * "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62daca54ce85210016122648?sel=62daca54ce85210016122648
+* "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de8eb47850d60066b13b4c?sel=62de8eb47850d60066b13b4c
 
 
 ## Approved
