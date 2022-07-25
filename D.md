@@ -15,6 +15,7 @@
 * "Count ones in a segment" https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62de1dcef4ac9600140551ac?sel=62de1dcef4ac9600140551ac
 * "Count the divisors of a number" https://www.codewars.com/kumite/62de3328a7e5690016d151ae?sel=62de3328a7e5690016d151ae
+* "Going to zero or to infinity?" https://www.codewars.com/kumite/62de442c7850d60059b1302a?sel=62de442c7850d60059b1302a
 
 
 ### Approved
