@@ -22,6 +22,7 @@
 * "Snail" https://www.codewars.com/kumite/62deabdeb8dd31000eee569f?sel=62deabdeb8dd31000eee569f
 * "Frog jumping" https://www.codewars.com/kumite/62ded5eda7e5690028d1688e?sel=62ded5eda7e5690028d1688e
 * "Bit Counting" https://www.codewars.com/kumite/62df9e31970b22110fc3c4aa?sel=62df9e31970b22110fc3c4aa
+* "Moving Zeros To The End" https://www.codewars.com/kumite/62dfa30d412915005d0de4d8?sel=62dfa30d412915005d0de4d8
 
 
 ### Approved
