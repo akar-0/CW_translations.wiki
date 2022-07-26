@@ -24,6 +24,7 @@
 * "Bit Counting" https://www.codewars.com/kumite/62df9e31970b22110fc3c4aa?sel=62df9e31970b22110fc3c4aa
 * "Moving Zeros To The End" https://www.codewars.com/kumite/62dfa30d412915005d0de4d8?sel=62dfa30d412915005d0de4d8
 * "The fusc function -- Part 1" https://www.codewars.com/kumite/62dfac5241291500170de5f2?sel=62dfac5241291500170de5f2
+* "The fusc function -- Part 2" https://www.codewars.com/kumite/62dfaf56c1e63391a2fae391?sel=62dfaf56c1e63391a2fae391
 
 
 ### Approved
