@@ -25,7 +25,7 @@
 * "Moving Zeros To The End" https://www.codewars.com/kumite/62dfa30d412915005d0de4d8?sel=62dfa30d412915005d0de4d8
 * "The fusc function -- Part 1" https://www.codewars.com/kumite/62dfac5241291500170de5f2?sel=62dfac5241291500170de5f2
 * "The fusc function -- Part 2" https://www.codewars.com/kumite/62dfaf56c1e63391a2fae391?sel=62dfaf56c1e63391a2fae391
-
+* "Odd Magic Square" https://www.codewars.com/kumite/62dfcac04c75c190989a3521?sel=62dfcac04c75c190989a3521
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
