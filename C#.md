@@ -6,3 +6,4 @@ dfhwze's translations
 * [myjinxin katas #001 : Rotate, Remove, Return (5 kyu)] https://www.codewars.com/kumite/62bec7870f0b30517cbf452c?sel=62bec7870f0b30517cbf452c
 * [Ratio of Bouncy Numbers (5 kyu)] https://www.codewars.com/kumite/62bed4390f0b30002abf519b?sel=62bed4390f0b30002abf519b
 * [Something similar to RokuLiuYeoseot- Nacci (6 kyu)] https://www.codewars.com/kumite/62c9e2cb8aa6b30040cb2bfe?sel=62c9e2cb8aa6b30040cb2bfe
+* [Increasing Numbers with N Digits (6 kyu)] https://www.codewars.com/kumite/62e030a5970b22e79dc3bb75?sel=62e030a5970b22e79dc3bb75
