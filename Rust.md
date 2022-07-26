@@ -171,4 +171,5 @@
 * "Simple Fun #10: Range Bit Counting" https://www.codewars.com/kumite/62deb5af14c77d0016d597bc?sel=62deb5af14c77d0016d597bc
 * "Area of an arrow" https://www.codewars.com/kumite/62df8ba3970b221238c3c140?sel=62df8ba3970b221238c3c140
 * "Count a Spiral" https://www.codewars.com/kumite/62dfd3f8b0586800307e28bb?sel=62dfd3f8b0586800307e28bb
+* "Binary Representation of an Integer" https://www.codewars.com/kumite/62dfe8414129156ab20de3b3?sel=62dfe8414129156ab20de3b3
 
