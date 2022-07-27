@@ -31,6 +31,7 @@
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62e02dbf533dc114637704f1?sel=62e02dbf533dc114637704f1
 * "Simple Fun #27: Rectangle Rotation" https://www.codewars.com/kumite/62e034a54129156a9d0def9f?sel=62e034a54129156a9d0def9f
 * "Simple Game" https://www.codewars.com/kumite/62e0f41e29618a000fbc022b?sel=62e0f41e29618a000fbc022b\
+* "Number of integer partitions" https://www.codewars.com/kumite/62e0f63529618a0024bc02eb?sel=62e0f63529618a0024bc02eb
 
 
 ### Approved
