@@ -4,3 +4,4 @@
 * "Min Factor Distance" https://www.codewars.com/kumite/62c5a0492aa4570018d03f67?sel=62c5a0492aa4570018d03f67
 * "Mirror object - tcejbo rorriM" https://www.codewars.com/kumite/62cd93cd4ffff63612369cb5?sel=62cd93cd4ffff63612369cb5
 * "Simple Fun #213: Is Function?" https://www.codewars.com/kumite/62d42b1eab9db80049541363?sel=62d42b1eab9db80049541363
+* "Lowest base system" https://www.codewars.com/kumite/62e13d1f2c7c7800427c629a?sel=62e13d1f2c7c7800427c629a
