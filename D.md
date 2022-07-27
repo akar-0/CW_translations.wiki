@@ -31,6 +31,7 @@
 * "Number of integer partitions" https://www.codewars.com/kumite/62e0f63529618a0024bc02eb?sel=62e0f63529618a0024bc02eb
 * "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62e105f72ae6b300179d0c8a?sel=62e105f72ae6b300179d0c8a
 * "Sum of Intervals" https://www.codewars.com/kumite/62e11b7ab3d2c518e6f59ee7?sel=62e11b7ab3d2c518e6f59ee7
+* "Human readable duration format" https://www.codewars.com/kumite/62e1279a29618a004bbc0b8a?sel=62e1279a29618a004bbc0b8a
 
 
 ### Approved
