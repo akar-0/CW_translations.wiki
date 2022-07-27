@@ -26,12 +26,10 @@
 * "The fusc function -- Part 1" https://www.codewars.com/kumite/62dfac5241291500170de5f2?sel=62dfac5241291500170de5f2
 * "The fusc function -- Part 2" https://www.codewars.com/kumite/62dfaf56c1e63391a2fae391?sel=62dfaf56c1e63391a2fae391
 * "Odd Magic Square" https://www.codewars.com/kumite/62dfcac04c75c190989a3521?sel=62dfcac04c75c190989a3521
-* "Most profit from stock quotes" https://www.codewars.com/kumite/62dfd9c0d577c7004419de21?sel=62dfd9c0d577c7004419de21
 * "The Clockwise Spiral" https://www.codewars.com/kumite/62dff17fc1e633e215fae1e0?sel=62dff17fc1e633e215fae1e0
-* "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62e02dbf533dc114637704f1?sel=62e02dbf533dc114637704f1
 * "Simple Fun #27: Rectangle Rotation" https://www.codewars.com/kumite/62e034a54129156a9d0def9f?sel=62e034a54129156a9d0def9f
-* "Simple Game" https://www.codewars.com/kumite/62e0f41e29618a000fbc022b?sel=62e0f41e29618a000fbc022b\
 * "Number of integer partitions" https://www.codewars.com/kumite/62e0f63529618a0024bc02eb?sel=62e0f63529618a0024bc02eb
+* "Number of Proper Fractions with Denominator d" https://www.codewars.com/kumite/62e0fbbe2ae6b300179d0b5a?sel=62e0fbbe2ae6b300179d0b5a
 
 
 ### Approved
@@ -39,3 +37,6 @@
 * "Race Ceremony" https://www.codewars.com/kumite/62dc5a71f4ac960014052027?sel=62dc5a71f4ac960014052027
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/62dd2e92ed7143a97fc85e19?sel=62dd2e92ed7143a97fc85e19
 * "Sum of odd numbers" https://www.codewars.com/kumite/62dafbf0ce8521003d122d66?sel=62dafbf0ce8521003d122d66
+* "Simple Game" https://www.codewars.com/kumite/62e0f41e29618a000fbc022b?sel=62e0f41e29618a000fbc022b\
+* "Most profit from stock quotes" https://www.codewars.com/kumite/62dfd9c0d577c7004419de21?sel=62dfd9c0d577c7004419de21
+* "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62e02dbf533dc114637704f1?sel=62e02dbf533dc114637704f1
