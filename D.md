@@ -30,6 +30,7 @@
 * "Simple Fun #27: Rectangle Rotation" https://www.codewars.com/kumite/62e034a54129156a9d0def9f?sel=62e034a54129156a9d0def9f
 * "Number of integer partitions" https://www.codewars.com/kumite/62e0f63529618a0024bc02eb?sel=62e0f63529618a0024bc02eb
 * "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62e105f72ae6b300179d0c8a?sel=62e105f72ae6b300179d0c8a
+* "Sum of Intervals" https://www.codewars.com/kumite/62e11b7ab3d2c518e6f59ee7?sel=62e11b7ab3d2c518e6f59ee7
 
 
 ### Approved
