@@ -32,7 +32,7 @@
 * "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62e105f72ae6b300179d0c8a?sel=62e105f72ae6b300179d0c8a
 * "Sum of Intervals" https://www.codewars.com/kumite/62e11b7ab3d2c518e6f59ee7?sel=62e11b7ab3d2c518e6f59ee7
 * "Human readable duration format" https://www.codewars.com/kumite/62e1279a29618a004bbc0b8a?sel=62e1279a29618a004bbc0b8a
-* "Counting Change Combinations" https://www.codewars.com/kumite/62e134802c7c7800137c6158?sel=62e134802c7c7800137c6158
+* "Lowest base system" https://www.codewars.com/kumite/62e13be319d25c003b5c3a20?sel=62e13be319d25c003b5c3a20
 
 
 ### Approved
@@ -45,3 +45,4 @@
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62e02dbf533dc114637704f1?sel=62e02dbf533dc114637704f1
 * "Number of Proper Fractions with Denominator d" https://www.codewars.com/kumite/62e0fbbe2ae6b300179d0b5a?sel=62e0fbbe2ae6b300179d0b5a
 * "Hamming Numbers" https://www.codewars.com/kumite/62e1004129618a0058bc053d?sel=62e1004129618a0058bc053d
+* "Counting Change Combinations" https://www.codewars.com/kumite/62e134802c7c7800137c6158?sel=62e134802c7c7800137c6158
