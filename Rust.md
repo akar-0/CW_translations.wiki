@@ -172,4 +172,5 @@
 * "Area of an arrow" https://www.codewars.com/kumite/62df8ba3970b221238c3c140?sel=62df8ba3970b221238c3c140
 * "Count a Spiral" https://www.codewars.com/kumite/62dfd3f8b0586800307e28bb?sel=62dfd3f8b0586800307e28bb
 * "Binary Representation of an Integer" https://www.codewars.com/kumite/62dfe8414129156ab20de3b3?sel=62dfe8414129156ab20de3b3
+* "Lowest base system" https://www.codewars.com/kumite/62e14830b3d2c5000ff5a8f1?sel=62e14830b3d2c5000ff5a8f1
 
