@@ -33,6 +33,7 @@
 * "Sum of Intervals" https://www.codewars.com/kumite/62e11b7ab3d2c518e6f59ee7?sel=62e11b7ab3d2c518e6f59ee7
 * "Human readable duration format" https://www.codewars.com/kumite/62e1279a29618a004bbc0b8a?sel=62e1279a29618a004bbc0b8a
 * "Lowest base system" https://www.codewars.com/kumite/62e13be319d25c003b5c3a20?sel=62e13be319d25c003b5c3a20
+* "Shortest Knight Path" https://www.codewars.com/kumite/62e17b077c4a53000eacb48c?sel=62e17b077c4a53000eacb48c
 
 
 ### Approved
