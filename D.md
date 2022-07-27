@@ -30,6 +30,7 @@
 * "Simple Fun #27: Rectangle Rotation" https://www.codewars.com/kumite/62e034a54129156a9d0def9f?sel=62e034a54129156a9d0def9f
 * "Number of integer partitions" https://www.codewars.com/kumite/62e0f63529618a0024bc02eb?sel=62e0f63529618a0024bc02eb
 * "Number of Proper Fractions with Denominator d" https://www.codewars.com/kumite/62e0fbbe2ae6b300179d0b5a?sel=62e0fbbe2ae6b300179d0b5a
+* "Hamming Numbers" https://www.codewars.com/kumite/62e1004129618a0058bc053d?sel=62e1004129618a0058bc053d
 
 
 ### Approved
