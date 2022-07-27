@@ -30,6 +30,8 @@
 * "The Clockwise Spiral" https://www.codewars.com/kumite/62dff17fc1e633e215fae1e0?sel=62dff17fc1e633e215fae1e0
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62e02dbf533dc114637704f1?sel=62e02dbf533dc114637704f1
 * "Simple Fun #27: Rectangle Rotation" https://www.codewars.com/kumite/62e034a54129156a9d0def9f?sel=62e034a54129156a9d0def9f
+* "Simple Game" https://www.codewars.com/kumite/62e0f41e29618a000fbc022b?sel=62e0f41e29618a000fbc022b\
+
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
