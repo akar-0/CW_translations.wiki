@@ -142,3 +142,4 @@
 * "Frog jumping" https://www.codewars.com/kumite/62de16b1aa60a6002ac8ed15?sel=62de16b1aa60a6002ac8ed15
 * "String -> N iterations -> String" https://www.codewars.com/kumite/62de3c3a7850d60022b12ee8?sel=62de3c3a7850d60022b12ee8
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de88aa14c77d0016d5910d?sel=62de88aa14c77d0016d5910d
+* "Binary Representation of an Integer" https://www.codewars.com/kumite/62e0eff729618a0017bc01b1?sel=62e0eff729618a0017bc01b1
