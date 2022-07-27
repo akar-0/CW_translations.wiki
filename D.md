@@ -29,8 +29,7 @@
 * "The Clockwise Spiral" https://www.codewars.com/kumite/62dff17fc1e633e215fae1e0?sel=62dff17fc1e633e215fae1e0
 * "Simple Fun #27: Rectangle Rotation" https://www.codewars.com/kumite/62e034a54129156a9d0def9f?sel=62e034a54129156a9d0def9f
 * "Number of integer partitions" https://www.codewars.com/kumite/62e0f63529618a0024bc02eb?sel=62e0f63529618a0024bc02eb
-* "Number of Proper Fractions with Denominator d" https://www.codewars.com/kumite/62e0fbbe2ae6b300179d0b5a?sel=62e0fbbe2ae6b300179d0b5a
-* "Hamming Numbers" https://www.codewars.com/kumite/62e1004129618a0058bc053d?sel=62e1004129618a0058bc053d
+* "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62e105f72ae6b300179d0c8a?sel=62e105f72ae6b300179d0c8a
 
 
 ### Approved
@@ -41,3 +40,5 @@
 * "Simple Game" https://www.codewars.com/kumite/62e0f41e29618a000fbc022b?sel=62e0f41e29618a000fbc022b\
 * "Most profit from stock quotes" https://www.codewars.com/kumite/62dfd9c0d577c7004419de21?sel=62dfd9c0d577c7004419de21
 * "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62e02dbf533dc114637704f1?sel=62e02dbf533dc114637704f1
+* "Number of Proper Fractions with Denominator d" https://www.codewars.com/kumite/62e0fbbe2ae6b300179d0b5a?sel=62e0fbbe2ae6b300179d0b5a
+* "Hamming Numbers" https://www.codewars.com/kumite/62e1004129618a0058bc053d?sel=62e1004129618a0058bc053d
