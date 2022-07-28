@@ -41,6 +41,7 @@
 * "Screen Locking Patterns" https://www.codewars.com/kumite/62e27fc15d64d4003db391b4?sel=62e27fc15d64d4003db391b4
 * "Range Extraction" https://www.codewars.com/kumite/62e2962ac0d7a04c84687a94?sel=62e2962ac0d7a04c84687a94
 * "Count a Spiral" https://www.codewars.com/kumite/62e2a5ec29618a0017bc3b3c?sel=62e2a5ec29618a0017bc3b3c
+* "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62e2bbec29618ae658bc1dfd?sel=62e2bbec29618ae658bc1dfd
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
