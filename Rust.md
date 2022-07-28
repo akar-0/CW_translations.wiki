@@ -161,14 +161,12 @@
 * "Is the King in check ?" https://www.codewars.com/kumite/62da4c6edba843004b6c4cf2?sel=62da4c6edba843004b6c4cf2
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62da8e1046c944000ff57c0c?sel=62da8e1046c944000ff57c0c
 * "Pawn Promotion" https://www.codewars.com/kumite/62daa3e2f4ac96005f04ea21?sel=62daa3e2f4ac96005f04ea21
-* "Divide and Conquer" https://www.codewars.com/kumite/62dafea5ea256f003e9f3939?sel=62dafea5ea256f003e9f3939
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbcf47f4ac96001c050fc7?sel=62dbcf47f4ac96001c050fc7
 * "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62dc4263f4ac96004f051dfe?sel=62dc4263f4ac96004f051dfe
 * "Frog jumping" https://www.codewars.com/kumite/62de0b90f4ac96001c0551a7?sel=62de0b90f4ac96001c0551a7
 * "List Filtering" https://www.codewars.com/kumite/62de2ba7d80f150028492158?sel=62de2ba7d80f150028492158
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de86e6d6f8e60050d9441b?sel=62de86e6d6f8e60050d9441b
 * "Simple Fun #10: Range Bit Counting" https://www.codewars.com/kumite/62deb5af14c77d0016d597bc?sel=62deb5af14c77d0016d597bc
-* "Area of an arrow" https://www.codewars.com/kumite/62df8ba3970b221238c3c140?sel=62df8ba3970b221238c3c140
 * "Count a Spiral" https://www.codewars.com/kumite/62dfd3f8b0586800307e28bb?sel=62dfd3f8b0586800307e28bb
 * "Binary Representation of an Integer" https://www.codewars.com/kumite/62dfe8414129156ab20de3b3?sel=62dfe8414129156ab20de3b3
 * "Lowest base system" https://www.codewars.com/kumite/62e14830b3d2c5000ff5a8f1?sel=62e14830b3d2c5000ff5a8f1
