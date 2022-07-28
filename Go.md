@@ -144,3 +144,4 @@
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de88aa14c77d0016d5910d?sel=62de88aa14c77d0016d5910d
 * "Binary Representation of an Integer" https://www.codewars.com/kumite/62e0eff729618a0017bc01b1?sel=62e0eff729618a0017bc01b1
 * "Lowest base system" https://www.codewars.com/kumite/62e1549729618a0058bc11d9?sel=62e1549729618a0058bc11d9
+* "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e261f1c0d7a0004968a1d2?sel=62e261f1c0d7a0004968a1d2
