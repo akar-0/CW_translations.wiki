@@ -37,6 +37,7 @@
 * "Next bigger number with the same digits" https://www.codewars.com/kumite/62e19bc419d25c00435c4593?sel=62e19bc419d25c00435c4593
 * "Next smaller number with the same digits" https://www.codewars.com/kumite/62e2399dc0d7a00be86878eb?sel=62e2399dc0d7a00be86878eb
 * ["Last digit of a huge number"](https://www.codewars.com/kumite/62e252c744134600415fd2fc?sel=62e252c744134600415fd2fc)
+* "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e25c6329618ae658bc1005?sel=62e25c6329618ae658bc1005
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
