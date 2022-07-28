@@ -43,6 +43,7 @@
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de8eb47850d60066b13b4c?sel=62de8eb47850d60066b13b4c
 * "Simple Fun #10: Range Bit Counting" https://www.codewars.com/kumite/62debba9b8dd31002fee5888?sel=62debba9b8dd31002fee5888
 * "Area of an arrow" https://www.codewars.com/kumite/62df929d0371af0017868dd6?sel=62df929d0371af0017868dd6
+* "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e273b94d807d004801158f?sel=62e273b94d807d004801158f
 
 
 ## Approved
