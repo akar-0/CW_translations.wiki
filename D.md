@@ -43,6 +43,8 @@
 * "Count a Spiral" https://www.codewars.com/kumite/62e2a5ec29618a0017bc3b3c?sel=62e2a5ec29618a0017bc3b3c
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62e2bbec29618ae658bc1dfd?sel=62e2bbec29618ae658bc1dfd
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/62e2ce0729618a1a55bc1735?sel=62e2ce0729618a1a55bc1735
+* "Find Nearest square number" https://www.codewars.com/kumite/62e3004a9db63b005af3bbe8?sel=62e3004a9db63b005af3bbe8
+
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
