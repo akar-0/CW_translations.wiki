@@ -170,4 +170,5 @@
 * "Count a Spiral" https://www.codewars.com/kumite/62dfd3f8b0586800307e28bb?sel=62dfd3f8b0586800307e28bb
 * "Binary Representation of an Integer" https://www.codewars.com/kumite/62dfe8414129156ab20de3b3?sel=62dfe8414129156ab20de3b3
 * "Lowest base system" https://www.codewars.com/kumite/62e14830b3d2c5000ff5a8f1?sel=62e14830b3d2c5000ff5a8f1
+* "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e25f6029618afa94bc0c7f?sel=62e25f6029618afa94bc0c7f
 
