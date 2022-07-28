@@ -39,6 +39,7 @@
 * ["Last digit of a huge number"](https://www.codewars.com/kumite/62e252c744134600415fd2fc?sel=62e252c744134600415fd2fc)
 * "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e25c6329618ae658bc1005?sel=62e25c6329618ae658bc1005
 * "Screen Locking Patterns" https://www.codewars.com/kumite/62e27fc15d64d4003db391b4?sel=62e27fc15d64d4003db391b4
+* "Range Extraction" https://www.codewars.com/kumite/62e2962ac0d7a04c84687a94?sel=62e2962ac0d7a04c84687a94
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
