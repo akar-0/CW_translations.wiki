@@ -51,6 +51,7 @@
 * "Ordered Count of Characters" https://www.codewars.com/kumite/62e39f3d16d2d6006a7ade00?sel=62e39f3d16d2d6006a7ade00
 * "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3b522a17536001f9a5148?sel=62e3b522a17536001f9a5148
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62e3ac0fa17536001f9a50ab?sel=62e3ac0fa17536001f9a50ab
+* "Count by X" https://www.codewars.com/kumite/62e3e6808852229ad0cbfe34?sel=62e3e6808852229ad0cbfe34
 
 
 ### Approved
