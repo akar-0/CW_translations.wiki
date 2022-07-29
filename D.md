@@ -47,7 +47,6 @@
 * "Tribonacci Sequence" https://www.codewars.com/kumite/62e3231d8852220016cbf846?sel=62e3231d8852220016cbf846
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62e389239db63b001bf3c7b8?sel=62e389239db63b001bf3c7b8
 * "Square(n) Sum" https://www.codewars.com/kumite/62e396397eea76005fdaa867?sel=62e396397eea76005fdaa867
-* "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3b522a17536001f9a5148?sel=62e3b522a17536001f9a5148
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62e3ac0fa17536001f9a50ab?sel=62e3ac0fa17536001f9a50ab
 * "Collatz" https://www.codewars.com/kumite/62e3f14c9db63b0020f3d810?sel=62e3f14c9db63b0020f3d810
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62e40ccf8852229e60cc020a?sel=62e40ccf8852229e60cc020a
@@ -69,3 +68,4 @@
 * "Count by X" https://www.codewars.com/kumite/62e3e6808852229ad0cbfe34?sel=62e3e6808852229ad0cbfe34
 * "Ordered Count of Characters" https://www.codewars.com/kumite/62e39f3d16d2d6006a7ade00?sel=62e39f3d16d2d6006a7ade00
 * "Screen Locking Patterns" https://www.codewars.com/kumite/62e27fc15d64d4003db391b4?sel=62e27fc15d64d4003db391b4
+* "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3b522a17536001f9a5148?sel=62e3b522a17536001f9a5148
