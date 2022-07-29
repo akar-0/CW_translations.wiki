@@ -147,4 +147,5 @@
 * "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e261f1c0d7a0004968a1d2?sel=62e261f1c0d7a0004968a1d2
 * "Count a Spiral" https://www.codewars.com/kumite/62e29bb6c0d7a080cb687266?sel=62e29bb6c0d7a080cb687266
 * "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3baac9db63b003af3cfd7?sel=62e3baac9db63b003af3cfd7
+* "Count by X" https://www.codewars.com/kumite/62e3e9a816d2d6000f7ae92c?sel=62e3e9a816d2d6000f7ae92c
 
