@@ -45,6 +45,7 @@
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/62e2ce0729618a1a55bc1735?sel=62e2ce0729618a1a55bc1735
 * "Find Nearest square number" https://www.codewars.com/kumite/62e3004a9db63b005af3bbe8?sel=62e3004a9db63b005af3bbe8
 * "Sort the odd" https://www.codewars.com/kumite/62e30bd216d2d6000f7accb2?sel=62e30bd216d2d6000f7accb2
+* "Tribonacci Sequence" https://www.codewars.com/kumite/62e3231d8852220016cbf846?sel=62e3231d8852220016cbf846
 
 
 ### Approved
