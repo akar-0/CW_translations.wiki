@@ -52,6 +52,7 @@
 * "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3b522a17536001f9a5148?sel=62e3b522a17536001f9a5148
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62e3ac0fa17536001f9a50ab?sel=62e3ac0fa17536001f9a50ab
 * "Count by X" https://www.codewars.com/kumite/62e3e6808852229ad0cbfe34?sel=62e3e6808852229ad0cbfe34
+* "Collatz" https://www.codewars.com/kumite/62e3f14c9db63b0020f3d810?sel=62e3f14c9db63b0020f3d810
 
 
 ### Approved
