@@ -51,6 +51,7 @@
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62e3ac0fa17536001f9a50ab?sel=62e3ac0fa17536001f9a50ab
 * "Collatz" https://www.codewars.com/kumite/62e3f14c9db63b0020f3d810?sel=62e3f14c9db63b0020f3d810
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62e40ccf8852229e60cc020a?sel=62e40ccf8852229e60cc020a
+* "Where is my parent!?(cry)" https://www.codewars.com/kumite/62e421158c30c0005b3569d5?sel=62e421158c30c0005b3569d5
 
 
 ### Approved
