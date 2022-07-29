@@ -171,4 +171,5 @@
 * "Binary Representation of an Integer" https://www.codewars.com/kumite/62dfe8414129156ab20de3b3?sel=62dfe8414129156ab20de3b3
 * "Lowest base system" https://www.codewars.com/kumite/62e14830b3d2c5000ff5a8f1?sel=62e14830b3d2c5000ff5a8f1
 * "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e25f6029618afa94bc0c7f?sel=62e25f6029618afa94bc0c7f
+* "Histogram - H1" https://www.codewars.com/kumite/62e4521c16d2d609f77af135?sel=62e4521c16d2d609f77af135
 
