@@ -38,7 +38,6 @@
 * "Next smaller number with the same digits" https://www.codewars.com/kumite/62e2399dc0d7a00be86878eb?sel=62e2399dc0d7a00be86878eb
 * ["Last digit of a huge number"](https://www.codewars.com/kumite/62e252c744134600415fd2fc?sel=62e252c744134600415fd2fc)
 * "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e25c6329618ae658bc1005?sel=62e25c6329618ae658bc1005
-* "Screen Locking Patterns" https://www.codewars.com/kumite/62e27fc15d64d4003db391b4?sel=62e27fc15d64d4003db391b4
 * "Range Extraction" https://www.codewars.com/kumite/62e2962ac0d7a04c84687a94?sel=62e2962ac0d7a04c84687a94
 * "Count a Spiral" https://www.codewars.com/kumite/62e2a5ec29618a0017bc3b3c?sel=62e2a5ec29618a0017bc3b3c
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62e2bbec29618ae658bc1dfd?sel=62e2bbec29618ae658bc1dfd
@@ -67,3 +66,4 @@
 * "Valid Parentheses" https://www.codewars.com/kumite/62e2acbd8b820100563e921c?sel=62e2acbd8b820100563e921c
 * "Count by X" https://www.codewars.com/kumite/62e3e6808852229ad0cbfe34?sel=62e3e6808852229ad0cbfe34
 * "Ordered Count of Characters" https://www.codewars.com/kumite/62e39f3d16d2d6006a7ade00?sel=62e39f3d16d2d6006a7ade00
+* "Screen Locking Patterns" https://www.codewars.com/kumite/62e27fc15d64d4003db391b4?sel=62e27fc15d64d4003db391b4
