@@ -48,6 +48,7 @@
 * "Tribonacci Sequence" https://www.codewars.com/kumite/62e3231d8852220016cbf846?sel=62e3231d8852220016cbf846
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62e389239db63b001bf3c7b8?sel=62e389239db63b001bf3c7b8
 * "Square(n) Sum" https://www.codewars.com/kumite/62e396397eea76005fdaa867?sel=62e396397eea76005fdaa867
+* "Ordered Count of Characters" https://www.codewars.com/kumite/62e39f3d16d2d6006a7ade00?sel=62e39f3d16d2d6006a7ade00
 
 
 ### Approved
