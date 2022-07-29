@@ -47,6 +47,7 @@
 * "Sort the odd" https://www.codewars.com/kumite/62e30bd216d2d6000f7accb2?sel=62e30bd216d2d6000f7accb2
 * "Tribonacci Sequence" https://www.codewars.com/kumite/62e3231d8852220016cbf846?sel=62e3231d8852220016cbf846
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62e389239db63b001bf3c7b8?sel=62e389239db63b001bf3c7b8
+* "Square(n) Sum" https://www.codewars.com/kumite/62e396397eea76005fdaa867?sel=62e396397eea76005fdaa867
 
 
 ### Approved
