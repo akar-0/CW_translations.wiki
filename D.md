@@ -52,6 +52,7 @@
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62e40ccf8852229e60cc020a?sel=62e40ccf8852229e60cc020a
 * "Where is my parent!?(cry)" https://www.codewars.com/kumite/62e421158c30c0005b3569d5?sel=62e421158c30c0005b3569d5
 * "Rail Fence Cipher: Encoding and Decoding " https://www.codewars.com/kumite/62e43aad5ea90600645d5f75?sel=62e43aad5ea90600645d5f75
+* "Histogram - H1" https://www.codewars.com/kumite/62e45a3d16d2d6005d7af65a?sel=62e45a3d16d2d6005d7af65a
 
 
 ### Approved
