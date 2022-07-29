@@ -48,10 +48,8 @@
 * "Tribonacci Sequence" https://www.codewars.com/kumite/62e3231d8852220016cbf846?sel=62e3231d8852220016cbf846
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62e389239db63b001bf3c7b8?sel=62e389239db63b001bf3c7b8
 * "Square(n) Sum" https://www.codewars.com/kumite/62e396397eea76005fdaa867?sel=62e396397eea76005fdaa867
-* "Ordered Count of Characters" https://www.codewars.com/kumite/62e39f3d16d2d6006a7ade00?sel=62e39f3d16d2d6006a7ade00
 * "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3b522a17536001f9a5148?sel=62e3b522a17536001f9a5148
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62e3ac0fa17536001f9a50ab?sel=62e3ac0fa17536001f9a50ab
-* "Count by X" https://www.codewars.com/kumite/62e3e6808852229ad0cbfe34?sel=62e3e6808852229ad0cbfe34
 * "Collatz" https://www.codewars.com/kumite/62e3f14c9db63b0020f3d810?sel=62e3f14c9db63b0020f3d810
 
 
@@ -67,3 +65,5 @@
 * "Hamming Numbers" https://www.codewars.com/kumite/62e1004129618a0058bc053d?sel=62e1004129618a0058bc053d
 * "Counting Change Combinations" https://www.codewars.com/kumite/62e134802c7c7800137c6158?sel=62e134802c7c7800137c6158
 * "Valid Parentheses" https://www.codewars.com/kumite/62e2acbd8b820100563e921c?sel=62e2acbd8b820100563e921c
+* "Count by X" https://www.codewars.com/kumite/62e3e6808852229ad0cbfe34?sel=62e3e6808852229ad0cbfe34
+* "Ordered Count of Characters" https://www.codewars.com/kumite/62e39f3d16d2d6006a7ade00?sel=62e39f3d16d2d6006a7ade00
