@@ -54,6 +54,7 @@
 * "Rail Fence Cipher: Encoding and Decoding " https://www.codewars.com/kumite/62e43aad5ea90600645d5f75?sel=62e43aad5ea90600645d5f75
 * "Histogram - H1" https://www.codewars.com/kumite/62e45a3d16d2d6005d7af65a?sel=62e45a3d16d2d6005d7af65a
 * "Hanoi record" https://www.codewars.com/kumite/62e4e114323f4400175442a9?sel=62e4e114323f4400175442a9
+* "Coloured Triangles" https://www.codewars.com/kumite/62e50ec39db63bca34f3dbef?sel=62e50ec39db63bca34f3dbef
 
 
 ### Approved
