@@ -60,6 +60,7 @@
 * "Find the unique string" https://www.codewars.com/kumite/62e553619db63bacf6f3ca95?sel=62e553619db63bacf6f3ca95
 * "Factorial" https://www.codewars.com/kumite/62e570499db63b28a4f3bae8?sel=62e570499db63b28a4f3bae8
 * "Spinning Rings" https://www.codewars.com/kumite/62e5793a9db63bc13bf3cc82?sel=62e5793a9db63bc13bf3cc82
+* "Find the unique number" https://www.codewars.com/kumite/62e57f7112bac2003f0fbe7c?sel=62e57f7112bac2003f0fbe7c
 
 
 ### Approved
