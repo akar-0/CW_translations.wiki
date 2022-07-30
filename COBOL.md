@@ -158,6 +158,7 @@
 * "Race Ceremony" https://www.codewars.com/kumite/62ceedb9bf218d8f23bd1648?sel=62ceedb9bf218d8f23bd1648
 * "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62dac3bace85211c20121f88?sel=62dac3bace85211c20121f88
 * "Reverse list" https://www.codewars.com/kumite/62dc307db86e0700498b508a?sel=62dc307db86e0700498b508a
+* "Insane Coloured Triangles" https://www.codewars.com/kumite/620aac4d57240a000e312e3f?sel=620aac4d57240a000e312e3f
 
 
 > forks
