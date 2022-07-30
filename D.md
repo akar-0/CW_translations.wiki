@@ -57,6 +57,7 @@
 * "Coloured Triangles" https://www.codewars.com/kumite/62e50ec39db63bca34f3dbef?sel=62e50ec39db63bca34f3dbef
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/62e519309db63b001bf3f6ca?sel=62e519309db63b001bf3f6ca
 * "Insane Coloured Triangles" https://www.codewars.com/kumite/62e53356323f440065544cb4?sel=62e53356323f440065544cb4
+* "Find the unique string" https://www.codewars.com/kumite/62e553619db63bacf6f3ca95?sel=62e553619db63bacf6f3ca95
 
 
 ### Approved
