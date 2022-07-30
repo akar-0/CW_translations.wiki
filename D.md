@@ -59,6 +59,7 @@
 * "Insane Coloured Triangles" https://www.codewars.com/kumite/62e53356323f440065544cb4?sel=62e53356323f440065544cb4
 * "Find the unique string" https://www.codewars.com/kumite/62e553619db63bacf6f3ca95?sel=62e553619db63bacf6f3ca95
 * "Factorial" https://www.codewars.com/kumite/62e570499db63b28a4f3bae8?sel=62e570499db63b28a4f3bae8
+* "Spinning Rings" https://www.codewars.com/kumite/62e5793a9db63bc13bf3cc82?sel=62e5793a9db63bc13bf3cc82
 
 
 ### Approved
