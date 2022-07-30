@@ -173,4 +173,5 @@
 * "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e25f6029618afa94bc0c7f?sel=62e25f6029618afa94bc0c7f
 * "Histogram - H1" https://www.codewars.com/kumite/62e4521c16d2d609f77af135?sel=62e4521c16d2d609f77af135
 * "Insane Coloured Triangles" https://www.codewars.com/kumite/62e4ed099db63b001bf3f093?sel=62e4ed099db63b001bf3f093
+* "Histogram - V1" https://www.codewars.com/kumite/62e5a54d16d2d6005d7b1b5e?sel=62e5a54d16d2d6005d7b1b5e
 
