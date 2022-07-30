@@ -44,6 +44,7 @@
 * "Simple Fun #10: Range Bit Counting" https://www.codewars.com/kumite/62debba9b8dd31002fee5888?sel=62debba9b8dd31002fee5888
 * "Area of an arrow" https://www.codewars.com/kumite/62df929d0371af0017868dd6?sel=62df929d0371af0017868dd6
 * "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e273b94d807d004801158f?sel=62e273b94d807d004801158f
+* "Hanoi record" https://www.codewars.com/kumite/62e4defe16d2d6005d7b029d?sel=62e4defe16d2d6005d7b029d
 
 
 ## Approved
