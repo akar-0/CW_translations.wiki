@@ -148,4 +148,5 @@
 * "Count a Spiral" https://www.codewars.com/kumite/62e29bb6c0d7a080cb687266?sel=62e29bb6c0d7a080cb687266
 * "Count by X" https://www.codewars.com/kumite/62e3e9a816d2d6000f7ae92c?sel=62e3e9a816d2d6000f7ae92c
 * "Coloured Triangles" https://www.codewars.com/kumite/62e506ea16d2d6897f7ad092?sel=62e506ea16d2d6897f7ad092
+* "Histogram - H1" https://www.codewars.com/kumite/62e59f58b553e00036eca4d8?sel=62e59f58b553e00036eca4d8
 
