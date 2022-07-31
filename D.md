@@ -67,6 +67,7 @@
 * "Create Phone Number" https://www.codewars.com/kumite/62e6d29b16d2d600297b3c4a?sel=62e6d29b16d2d600297b3c4a
 * "Pyramid Slide Down" https://www.codewars.com/kumite/62e6dc4749d75a00295297ef?sel=62e6dc4749d75a00295297ef
 * "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
+* "Number of Decimal Digits" https://www.codewars.com/kumite/62e7075916d2d6d2a87b1a0b?sel=62e7075916d2d6d2a87b1a0b
 
 
 ### Approved
