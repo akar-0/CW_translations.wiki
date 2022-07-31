@@ -65,6 +65,7 @@
 * ""Debug Sum of Digits of a Number https://www.codewars.com/kumite/62e68ca19db63ba75ff3cb5f?sel=62e68ca19db63ba75ff3cb5f
 * "Upper <body> Strength" https://www.codewars.com/kumite/62e6a311323f445f99545058?sel=62e6a311323f445f99545058
 * "Create Phone Number" https://www.codewars.com/kumite/62e6d29b16d2d600297b3c4a?sel=62e6d29b16d2d600297b3c4a
+* "Pyramid Slide Down" https://www.codewars.com/kumite/62e6dc4749d75a00295297ef?sel=62e6dc4749d75a00295297ef
 
 
 ### Approved
