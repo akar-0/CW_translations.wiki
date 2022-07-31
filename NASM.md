@@ -46,6 +46,7 @@
 * "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e273b94d807d004801158f?sel=62e273b94d807d004801158f
 * "Hanoi record" https://www.codewars.com/kumite/62e4defe16d2d6005d7b029d?sel=62e4defe16d2d6005d7b029d
 * "Upper <body> Strength" https://www.codewars.com/kumite/62e6a881323f44f1ad546030?sel=62e6a881323f44f1ad546030   BSR / LZCNT (iLOG2)
+* "Number of Decimal Digits" https://www.codewars.com/kumite/62e6fa2c84f6a2003c6dbb73?sel=62e6fa2c84f6a2003c6dbb73
 
 
 ## Approved
