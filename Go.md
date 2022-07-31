@@ -150,4 +150,5 @@
 * "Coloured Triangles" https://www.codewars.com/kumite/62e506ea16d2d6897f7ad092?sel=62e506ea16d2d6897f7ad092
 * "Histogram - H1" https://www.codewars.com/kumite/62e59f58b553e00036eca4d8?sel=62e59f58b553e00036eca4d8
 * "Upper <body> Strength" https://www.codewars.com/kumite/62e6a133e77ca70015eca342?sel=62e6a133e77ca70015eca342
+* [Histograms - V1](https://www.codewars.com/kumite/62e6b65dd93c5a004b9d3acd?sel=62e6b65dd93c5a004b9d3acd)
 
