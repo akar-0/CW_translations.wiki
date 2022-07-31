@@ -63,6 +63,7 @@
 * "Bananas" https://www.codewars.com/kumite/62e63c77d93c5a00249d2d9f?sel=62e63c77d93c5a00249d2d9f
 * "Valid Braces" https://www.codewars.com/kumite/62e67d0e16d2d6d2a87b094b?sel=62e67d0e16d2d6d2a87b094b
 * ""Debug Sum of Digits of a Number https://www.codewars.com/kumite/62e68ca19db63ba75ff3cb5f?sel=62e68ca19db63ba75ff3cb5f
+* "Upper <body> Strength" https://www.codewars.com/kumite/62e6a311323f445f99545058?sel=62e6a311323f445f99545058
 
 
 ### Approved
