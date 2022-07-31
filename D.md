@@ -68,6 +68,7 @@
 * "Pyramid Slide Down" https://www.codewars.com/kumite/62e6dc4749d75a00295297ef?sel=62e6dc4749d75a00295297ef
 * "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
 * "Number of Decimal Digits" https://www.codewars.com/kumite/62e7075916d2d6d2a87b1a0b?sel=62e7075916d2d6d2a87b1a0b
+* "Multiples of 3 or 5" https://www.codewars.com/kumite/62e70e069db63b3847f3c77d?sel=62e70e069db63b3847f3c77d
 
 
 ### Approved
