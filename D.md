@@ -58,11 +58,10 @@
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/62e519309db63b001bf3f6ca?sel=62e519309db63b001bf3f6ca
 * "Insane Coloured Triangles" https://www.codewars.com/kumite/62e53356323f440065544cb4?sel=62e53356323f440065544cb4
 * "Find the unique string" https://www.codewars.com/kumite/62e553619db63bacf6f3ca95?sel=62e553619db63bacf6f3ca95
-* "Factorial" https://www.codewars.com/kumite/62e570499db63b28a4f3bae8?sel=62e570499db63b28a4f3bae8
 * "Spinning Rings" https://www.codewars.com/kumite/62e5793a9db63bc13bf3cc82?sel=62e5793a9db63bc13bf3cc82
-* "Find the unique number" https://www.codewars.com/kumite/62e57f7112bac2003f0fbe7c?sel=62e57f7112bac2003f0fbe7c
 * "ROT13" https://www.codewars.com/kumite/62e589ae9db63bc13bf3ce2d?sel=62e589ae9db63bc13bf3ce2d
 * "Bananas" https://www.codewars.com/kumite/62e63c77d93c5a00249d2d9f?sel=62e63c77d93c5a00249d2d9f
+* "Valid Braces" https://www.codewars.com/kumite/62e67d0e16d2d6d2a87b094b?sel=62e67d0e16d2d6d2a87b094b
 
 
 ### Approved
@@ -81,3 +80,5 @@
 * "Ordered Count of Characters" https://www.codewars.com/kumite/62e39f3d16d2d6006a7ade00?sel=62e39f3d16d2d6006a7ade00
 * "Screen Locking Patterns" https://www.codewars.com/kumite/62e27fc15d64d4003db391b4?sel=62e27fc15d64d4003db391b4
 * "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3b522a17536001f9a5148?sel=62e3b522a17536001f9a5148
+* "Factorial" https://www.codewars.com/kumite/62e570499db63b28a4f3bae8?sel=62e570499db63b28a4f3bae8
+* "Find the unique number" https://www.codewars.com/kumite/62e57f7112bac2003f0fbe7c?sel=62e57f7112bac2003f0fbe7c
