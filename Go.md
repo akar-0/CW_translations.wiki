@@ -152,4 +152,5 @@
 * "Upper <body> Strength" https://www.codewars.com/kumite/62e6a133e77ca70015eca342?sel=62e6a133e77ca70015eca342
 * [Histograms - V1](https://www.codewars.com/kumite/62e6b65dd93c5a004b9d3acd?sel=62e6b65dd93c5a004b9d3acd)
 * "Number of Decimal Digits" https://www.codewars.com/kumite/62e703c09db63bca34f41641?sel=62e703c09db63bca34f41641
+* "Alphabetically ordered " https://www.codewars.com/kumite/62e773e4323f440065548bc7?sel=62e773e4323f440065548bc7
 
