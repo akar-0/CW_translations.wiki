@@ -71,6 +71,7 @@
 * "Multiples of 3 or 5" https://www.codewars.com/kumite/62e70e069db63b3847f3c77d?sel=62e70e069db63b3847f3c77d
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e77c94474e95003067928c?sel=62e77c94474e95003067928c
 * "Death by Coffee" https://www.codewars.com/kumite/62e7891f474e9500166793d6?sel=62e7891f474e9500166793d6
+* "Your order, please" https://www.codewars.com/kumite/62e7a2da323f445648544f1d?sel=62e7a2da323f445648544f1d
 
 
 ### Approved
