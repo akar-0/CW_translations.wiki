@@ -176,3 +176,4 @@
 * "Histogram - V1" https://www.codewars.com/kumite/62e5a54d16d2d6005d7b1b5e?sel=62e5a54d16d2d6005d7b1b5e
 * "Upper <body> Strength"  https://www.codewars.com/kumite/62e69f65323f44ce8b545f6e?sel=62e69f65323f44ce8b545f6e
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e76bc516d2d683717ad633?sel=62e76bc516d2d683717ad633
+* "Death by Coffee" https://www.codewars.com/kumite/62e791dd2fd1b1000fce2056?sel=62e791dd2fd1b1000fce2056
