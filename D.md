@@ -76,6 +76,8 @@
 * "Sum of Digits / Digital Root" https://www.codewars.com/kumite/62e7bc769db63ba75ff3ee92?sel=62e7bc769db63ba75ff3ee92
 * "Least Larger" https://www.codewars.com/kumite/62e7c5239db63b6638f3d74c?sel=62e7c5239db63b6638f3d74c
 * "Are the numbers in order?" https://www.codewars.com/kumite/62e80dce16d2d6532d7ad330?sel=62e80dce16d2d6532d7ad330
+* "String incrementer" https://www.codewars.com/kumite/62e818828e990b005f613442?sel=62e818828e990b005f613442
+* "Least Larger" https://www.codewars.com/kumite/62e7c5239db63b6638f3d74c?sel=62e7c5239db63b6638f3d74c
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
@@ -95,7 +97,7 @@
 * "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3b522a17536001f9a5148?sel=62e3b522a17536001f9a5148
 * "Factorial" https://www.codewars.com/kumite/62e570499db63b28a4f3bae8?sel=62e570499db63b28a4f3bae8
 * "Find the unique number" https://www.codewars.com/kumite/62e57f7112bac2003f0fbe7c?sel=62e57f7112bac2003f0fbe7c
-* "Least Larger" https://www.codewars.com/kumite/62e7c5239db63b6638f3d74c?sel=62e7c5239db63b6638f3d74c
+
 
 
 
