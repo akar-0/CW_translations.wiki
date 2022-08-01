@@ -72,6 +72,7 @@
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e77c94474e95003067928c?sel=62e77c94474e95003067928c
 * "Death by Coffee" https://www.codewars.com/kumite/62e7891f474e9500166793d6?sel=62e7891f474e9500166793d6
 * "Your order, please" https://www.codewars.com/kumite/62e7a2da323f445648544f1d?sel=62e7a2da323f445648544f1d
+* "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/62e7ad5916d2d683717ade8c?sel=62e7ad5916d2d683717ade8c
 
 
 ### Approved
