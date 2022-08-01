@@ -73,6 +73,7 @@
 * "Death by Coffee" https://www.codewars.com/kumite/62e7891f474e9500166793d6?sel=62e7891f474e9500166793d6
 * "Your order, please" https://www.codewars.com/kumite/62e7a2da323f445648544f1d?sel=62e7a2da323f445648544f1d
 * "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/62e7ad5916d2d683717ade8c?sel=62e7ad5916d2d683717ade8c
+* "Sum of Digits / Digital Root" https://www.codewars.com/kumite/62e7bc769db63ba75ff3ee92?sel=62e7bc769db63ba75ff3ee92
 
 
 ### Approved
