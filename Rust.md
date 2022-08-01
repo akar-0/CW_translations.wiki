@@ -177,3 +177,4 @@
 * "Upper <body> Strength"  https://www.codewars.com/kumite/62e69f65323f44ce8b545f6e?sel=62e69f65323f44ce8b545f6e
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e76bc516d2d683717ad633?sel=62e76bc516d2d683717ad633
 * "Death by Coffee" https://www.codewars.com/kumite/62e791dd2fd1b1000fce2056?sel=62e791dd2fd1b1000fce2056
+* "Sort rectangles and circles by area II" https://www.codewars.com/kumite/62e7e63a323f44002954a32f?sel=62e7e63a323f44002954a32f
