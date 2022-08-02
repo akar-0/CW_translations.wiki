@@ -155,4 +155,5 @@
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e773e4323f440065548bc7?sel=62e773e4323f440065548bc7
 * "Death by Coffee" https://www.codewars.com/kumite/62e79867323f445e70544bf1?sel=62e79867323f445e70544bf1
 * "Prime Factors" https://www.codewars.com/kumite/62e8d7870b7f2c005d2358ea?sel=62e8d7870b7f2c005d2358ea
+* "Pack Some Chocolates" https://www.codewars.com/kumite/62e9457930e5dc003d65ef2c?sel=62e9457930e5dc003d65ef2c
 
