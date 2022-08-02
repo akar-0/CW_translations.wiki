@@ -81,11 +81,10 @@
 * "Prime Factors" https://www.codewars.com/kumite/62e8d9ad8c5e9a001209d982?sel=62e8d9ad8c5e9a001209d982
 * "Strings: starts with" https://www.codewars.com/kumite/62e8f2958c5e9a001209ddbd?sel=62e8f2958c5e9a001209ddbd
 * "Love vs friendship" https://www.codewars.com/kumite/62e8fb41e9e5ef000fde5d36?sel=62e8fb41e9e5ef000fde5d36
-* "Feynman's square question" https://www.codewars.com/kumite/62e93617db446c0018225b45?sel=62e93617db446c0018225b45
 * "Rule 30" https://www.codewars.com/kumite/62e901e3c220900030ca5a35?sel=62e901e3c220900030ca5a35
 * "int32 to IPv4" https://www.codewars.com/kumite/62e937dec220907a7aca53f7?sel=62e937dec220907a7aca53f7
 * "Pack Some Chocolates" https://www.codewars.com/kumite/62e946b8b60d0d003d8cc258?sel=62e946b8b60d0d003d8cc258
-* "Find the next perfect square!" https://www.codewars.com/kumite/62e92667db446c005c76357e?sel=62e92667db446c005c76357e
+* "Arrh, grabscrab!" https://www.codewars.com/kumite/62e9678df5be69003eae214a?sel=62e9678df5be69003eae214a
 
 
 ### Approved
@@ -107,6 +106,5 @@
 * "Factorial" https://www.codewars.com/kumite/62e570499db63b28a4f3bae8?sel=62e570499db63b28a4f3bae8
 * "Find the unique number" https://www.codewars.com/kumite/62e57f7112bac2003f0fbe7c?sel=62e57f7112bac2003f0fbe7c
 * "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
-
-
-
+* "Find the next perfect square!" https://www.codewars.com/kumite/62e92667db446c005c76357e?sel=62e92667db446c005c76357e
+* "Feynman's square question" https://www.codewars.com/kumite/62e93617db446c0018225b45?sel=62e93617db446c0018225b45
