@@ -179,3 +179,4 @@
 * "Death by Coffee" https://www.codewars.com/kumite/62e791dd2fd1b1000fce2056?sel=62e791dd2fd1b1000fce2056
 * "Sort rectangles and circles by area II" https://www.codewars.com/kumite/62e7e63a323f44002954a32f?sel=62e7e63a323f44002954a32f
 * "Are the numbers in order?" https://www.codewars.com/kumite/62e805479db63b3847f3e6b9?sel=62e805479db63b3847f3e6b9
+* "Prime Factors" https://www.codewars.com/kumite/62e8d403e9e5ef0058de5822?sel=62e8d403e9e5ef0058de5822
