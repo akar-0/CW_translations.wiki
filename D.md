@@ -66,7 +66,6 @@
 * "Upper <body> Strength" https://www.codewars.com/kumite/62e6a311323f445f99545058?sel=62e6a311323f445f99545058
 * "Create Phone Number" https://www.codewars.com/kumite/62e6d29b16d2d600297b3c4a?sel=62e6d29b16d2d600297b3c4a
 * "Pyramid Slide Down" https://www.codewars.com/kumite/62e6dc4749d75a00295297ef?sel=62e6dc4749d75a00295297ef
-* "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
 * "Number of Decimal Digits" https://www.codewars.com/kumite/62e7075916d2d6d2a87b1a0b?sel=62e7075916d2d6d2a87b1a0b
 * "Multiples of 3 or 5" https://www.codewars.com/kumite/62e70e069db63b3847f3c77d?sel=62e70e069db63b3847f3c77d
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e77c94474e95003067928c?sel=62e77c94474e95003067928c
@@ -80,6 +79,7 @@
 * "Least Larger" https://www.codewars.com/kumite/62e7c5239db63b6638f3d74c?sel=62e7c5239db63b6638f3d74c
 * "Smallest possible sum " https://www.codewars.com/kumite/62e832959db63b49b3f3c420?sel=62e832959db63b49b3f3c420
 * "Prime Factors" https://www.codewars.com/kumite/62e8d9ad8c5e9a001209d982?sel=62e8d9ad8c5e9a001209d982
+* "Strings: starts with" https://www.codewars.com/kumite/62e8f2958c5e9a001209ddbd?sel=62e8f2958c5e9a001209ddbd
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
@@ -99,8 +99,7 @@
 * "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3b522a17536001f9a5148?sel=62e3b522a17536001f9a5148
 * "Factorial" https://www.codewars.com/kumite/62e570499db63b28a4f3bae8?sel=62e570499db63b28a4f3bae8
 * "Find the unique number" https://www.codewars.com/kumite/62e57f7112bac2003f0fbe7c?sel=62e57f7112bac2003f0fbe7c
-
-
+* "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
 
 
 
