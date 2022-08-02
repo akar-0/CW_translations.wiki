@@ -86,6 +86,7 @@
 * "Pack Some Chocolates" https://www.codewars.com/kumite/62e946b8b60d0d003d8cc258?sel=62e946b8b60d0d003d8cc258
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e9678df5be69003eae214a?sel=62e9678df5be69003eae214a
 * "Array.diff" https://www.codewars.com/kumite/62e9792930e5dc005765f5ac?sel=62e9792930e5dc005765f5ac
+* "Equal Sides Of An Array" https://www.codewars.com/kumite/62e981bfc22090792dca615e?sel=62e981bfc22090792dca615e
 
 
 ### Approved
