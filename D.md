@@ -79,6 +79,7 @@
 * "String incrementer" https://www.codewars.com/kumite/62e818828e990b005f613442?sel=62e818828e990b005f613442
 * "Least Larger" https://www.codewars.com/kumite/62e7c5239db63b6638f3d74c?sel=62e7c5239db63b6638f3d74c
 * "Smallest possible sum " https://www.codewars.com/kumite/62e832959db63b49b3f3c420?sel=62e832959db63b49b3f3c420
+* "Prime Factors" https://www.codewars.com/kumite/62e8d9ad8c5e9a001209d982?sel=62e8d9ad8c5e9a001209d982
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
