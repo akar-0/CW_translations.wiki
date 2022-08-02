@@ -84,6 +84,8 @@
 * "Feynman's square question" https://www.codewars.com/kumite/62e93617db446c0018225b45?sel=62e93617db446c0018225b45
 * "Rule 30" https://www.codewars.com/kumite/62e901e3c220900030ca5a35?sel=62e901e3c220900030ca5a35
 * "int32 to IPv4" https://www.codewars.com/kumite/62e937dec220907a7aca53f7?sel=62e937dec220907a7aca53f7
+* "Pack Some Chocolates" https://www.codewars.com/kumite/62e946b8b60d0d003d8cc258?sel=62e946b8b60d0d003d8cc258
+
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
