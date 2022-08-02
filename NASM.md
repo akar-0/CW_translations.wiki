@@ -48,6 +48,7 @@
 * "Upper <body> Strength" https://www.codewars.com/kumite/62e6a881323f44f1ad546030?sel=62e6a881323f44f1ad546030   BSR / LZCNT (iLOG2)
 * "Number of Decimal Digits" https://www.codewars.com/kumite/62e6fa2c84f6a2003c6dbb73?sel=62e6fa2c84f6a2003c6dbb73
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e7da64474e950016679ded?sel=62e7da64474e950016679ded
+* "Love vs friendship" https://www.codewars.com/kumite/62e911960b7f2c65ed235401?sel=62e911960b7f2c65ed235401
 
 
 ## Approved
