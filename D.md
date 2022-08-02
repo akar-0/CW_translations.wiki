@@ -101,6 +101,7 @@
 * "Factorial" https://www.codewars.com/kumite/62e570499db63b28a4f3bae8?sel=62e570499db63b28a4f3bae8
 * "Find the unique number" https://www.codewars.com/kumite/62e57f7112bac2003f0fbe7c?sel=62e57f7112bac2003f0fbe7c
 * "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
+* "Rule 30" https://www.codewars.com/kumite/62e901e3c220900030ca5a35?sel=62e901e3c220900030ca5a35
 
 
 
