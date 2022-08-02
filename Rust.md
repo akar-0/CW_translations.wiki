@@ -181,3 +181,4 @@
 * "Are the numbers in order?" https://www.codewars.com/kumite/62e805479db63b3847f3e6b9?sel=62e805479db63b3847f3e6b9
 * "Prime Factors" https://www.codewars.com/kumite/62e8d403e9e5ef0058de5822?sel=62e8d403e9e5ef0058de5822
 * "Pack Some Chocolates" https://www.codewars.com/kumite/62e93cf6f5be69003eae1bd7?sel=62e93cf6f5be69003eae1bd7
+* "Arrh, grabscrab!" https://www.codewars.com/kumite/62e94ea330e5dc003065f04c?sel=62e961e1c1268c003dbeac11
