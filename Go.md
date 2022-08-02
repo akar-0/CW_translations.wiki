@@ -156,4 +156,5 @@
 * "Death by Coffee" https://www.codewars.com/kumite/62e79867323f445e70544bf1?sel=62e79867323f445e70544bf1
 * "Prime Factors" https://www.codewars.com/kumite/62e8d7870b7f2c005d2358ea?sel=62e8d7870b7f2c005d2358ea
 * "Pack Some Chocolates" https://www.codewars.com/kumite/62e9457930e5dc003d65ef2c?sel=62e9457930e5dc003d65ef2c
+* "Arrh, grabscrab!" https://www.codewars.com/kumite/62e96fd4c0b06b0031338532?sel=62e96fd4c0b06b0031338532
 
