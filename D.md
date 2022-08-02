@@ -87,6 +87,7 @@
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e9678df5be69003eae214a?sel=62e9678df5be69003eae214a
 * "Array.diff" https://www.codewars.com/kumite/62e9792930e5dc005765f5ac?sel=62e9792930e5dc005765f5ac
 * "Equal Sides Of An Array" https://www.codewars.com/kumite/62e981bfc22090792dca615e?sel=62e981bfc22090792dca615e
+* "Tic-Tac-Toe Checker" https://www.codewars.com/kumite/62e9ac3cf5be6911beae2650?sel=62e9ac3cf5be6911beae2650
 
 
 ### Approved
