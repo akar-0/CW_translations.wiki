@@ -89,6 +89,7 @@
 * "Tic-Tac-Toe Checker" https://www.codewars.com/kumite/62e9ac3cf5be6911beae2650?sel=62e9ac3cf5be6911beae2650
 * "Count the divisible numbers" https://www.codewars.com/kumite/62ea363f87989900308d8af3?sel=62ea363f87989900308d8af3
 * "Counting Duplicates" https://www.codewars.com/kumite/62ea3bc970f3950042eb90de?sel=62ea3bc970f3950042eb90de
+* "Factorial tail" https://www.codewars.com/kumite/62ea4789de9db4003bb7295e?sel=62ea4789de9db4003bb7295e
 
 
 ### Approved
