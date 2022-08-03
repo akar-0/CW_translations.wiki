@@ -89,7 +89,6 @@
 * "Tic-Tac-Toe Checker" https://www.codewars.com/kumite/62e9ac3cf5be6911beae2650?sel=62e9ac3cf5be6911beae2650
 * "Count the divisible numbers" https://www.codewars.com/kumite/62ea363f87989900308d8af3?sel=62ea363f87989900308d8af3
 * "Counting Duplicates" https://www.codewars.com/kumite/62ea3bc970f3950042eb90de?sel=62ea3bc970f3950042eb90de
-* "Factorial tail" https://www.codewars.com/kumite/62ea4789de9db4003bb7295e?sel=62ea4789de9db4003bb7295e
 
 
 ### Approved
@@ -115,5 +114,5 @@
 * "Feynman's square question" https://www.codewars.com/kumite/62e93617db446c0018225b45?sel=62e93617db446c0018225b45
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/62e519309db63b001bf3f6ca?sel=62e519309db63b001bf3f6ca
 * "When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum" https://www.codewars.com/kumite/62ea6b21de9db4006c7e030c?sel=62ea6b21de9db4006c7e030c
-
+* "Factorial tail" https://www.codewars.com/kumite/62ea4789de9db4003bb7295e?sel=62ea4789de9db4003bb7295e
 
