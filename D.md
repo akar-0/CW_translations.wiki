@@ -92,6 +92,7 @@
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eab8a4879899004f82539c?sel=62eab8a4879899004f82539c
 * "Remove String Spaces" https://www.codewars.com/kumite/62eacf1d888e17004bf38333?sel=62eacf1d888e17004bf38333
 * "If you can't sleep, just count sheep!!" https://www.codewars.com/kumite/62ead5b987989900638256f7?sel=62ead5b987989900638256f7
+* "Beginner - Lost Without a Map" https://www.codewars.com/kumite/62eadd3c4b8830004c2910e4?sel=62eadd3c4b8830004c2910e4
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
