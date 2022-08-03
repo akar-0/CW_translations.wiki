@@ -114,5 +114,6 @@
 * "Find the next perfect square!" https://www.codewars.com/kumite/62e92667db446c005c76357e?sel=62e92667db446c005c76357e
 * "Feynman's square question" https://www.codewars.com/kumite/62e93617db446c0018225b45?sel=62e93617db446c0018225b45
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/62e519309db63b001bf3f6ca?sel=62e519309db63b001bf3f6ca
+* "When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum" https://www.codewars.com/kumite/62ea6b21de9db4006c7e030c?sel=62ea6b21de9db4006c7e030c
 
 
