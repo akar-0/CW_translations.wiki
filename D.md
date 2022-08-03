@@ -117,3 +117,4 @@
 * "When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum" https://www.codewars.com/kumite/62ea6b21de9db4006c7e030c?sel=62ea6b21de9db4006c7e030c
 * "Factorial tail" https://www.codewars.com/kumite/62ea4789de9db4003bb7295e?sel=62ea4789de9db4003bb7295e
 * "Count the divisible numbers" https://www.codewars.com/kumite/62ea363f87989900308d8af3?sel=62ea363f87989900308d8af3
+* "Remove String Spaces" https://www.codewars.com/kumite/62eacf1d888e17004bf38333?sel=62eacf1d888e17004bf38333
