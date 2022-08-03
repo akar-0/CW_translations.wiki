@@ -183,3 +183,4 @@
 * "Pack Some Chocolates" https://www.codewars.com/kumite/62e93cf6f5be69003eae1bd7?sel=62e93cf6f5be69003eae1bd7
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e94ea330e5dc003065f04c?sel=62e961e1c1268c003dbeac11
 * "Does my number look big in this?" https://www.codewars.com/kumite/62e98b0430e5dc003065f8ba?sel=62e98b0430e5dc003065f8ba
+* "Permute a Palindrome" https://www.codewars.com/kumite/62ea8e9e70f395002dc3abc0?sel=62ea8e9e70f395002dc3abc0
