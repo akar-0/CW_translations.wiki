@@ -90,7 +90,7 @@
 * "Counting Duplicates" https://www.codewars.com/kumite/62ea3bc970f3950042eb90de?sel=62ea3bc970f3950042eb90de
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea9a688f8ab400572a2773?sel=62ea9a688f8ab400572a2773
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eab8a4879899004f82539c?sel=62eab8a4879899004f82539c
-
+* "Remove String Spaces" https://www.codewars.com/kumite/62eacf1d888e17004bf38333?sel=62eacf1d888e17004bf38333
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
@@ -110,11 +110,10 @@
 * "Goldbach's Conjecture" https://www.codewars.com/kumite/62e3b522a17536001f9a5148?sel=62e3b522a17536001f9a5148
 * "Factorial" https://www.codewars.com/kumite/62e570499db63b28a4f3bae8?sel=62e570499db63b28a4f3bae8
 * "Find the unique number" https://www.codewars.com/kumite/62e57f7112bac2003f0fbe7c?sel=62e57f7112bac2003f0fbe7c
-* "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
 * "Find the next perfect square!" https://www.codewars.com/kumite/62e92667db446c005c76357e?sel=62e92667db446c005c76357e
 * "Feynman's square question" https://www.codewars.com/kumite/62e93617db446c0018225b45?sel=62e93617db446c0018225b45
 * "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/62e519309db63b001bf3f6ca?sel=62e519309db63b001bf3f6ca
 * "When The Sum of The Divisors Is A Multiple Of The Prime Factors Sum" https://www.codewars.com/kumite/62ea6b21de9db4006c7e030c?sel=62ea6b21de9db4006c7e030c
 * "Factorial tail" https://www.codewars.com/kumite/62ea4789de9db4003bb7295e?sel=62ea4789de9db4003bb7295e
 * "Count the divisible numbers" https://www.codewars.com/kumite/62ea363f87989900308d8af3?sel=62ea363f87989900308d8af3
-* "Remove String Spaces" https://www.codewars.com/kumite/62eacf1d888e17004bf38333?sel=62eacf1d888e17004bf38333
+* "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
