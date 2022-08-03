@@ -88,6 +88,7 @@
 * "Equal Sides Of An Array" https://www.codewars.com/kumite/62e981bfc22090792dca615e?sel=62e981bfc22090792dca615e
 * "Tic-Tac-Toe Checker" https://www.codewars.com/kumite/62e9ac3cf5be6911beae2650?sel=62e9ac3cf5be6911beae2650
 * "Counting Duplicates" https://www.codewars.com/kumite/62ea3bc970f3950042eb90de?sel=62ea3bc970f3950042eb90de
+* "Permute a Palindrome" https://www.codewars.com/kumite/62ea9a688f8ab400572a2773?sel=62ea9a688f8ab400572a2773
 
 
 ### Approved
