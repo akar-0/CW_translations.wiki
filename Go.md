@@ -157,4 +157,5 @@
 * "Prime Factors" https://www.codewars.com/kumite/62e8d7870b7f2c005d2358ea?sel=62e8d7870b7f2c005d2358ea
 * "Pack Some Chocolates" https://www.codewars.com/kumite/62e9457930e5dc003d65ef2c?sel=62e9457930e5dc003d65ef2c
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e96fd4c0b06b0031338532?sel=62e96fd4c0b06b0031338532
+* "Permute a Palindrome" https://www.codewars.com/kumite/62eaa5f1888e170017f37e1f?sel=62eaa5f1888e170017f37e1f
 
