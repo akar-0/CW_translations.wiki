@@ -55,7 +55,6 @@
 * "Histogram - H1" https://www.codewars.com/kumite/62e45a3d16d2d6005d7af65a?sel=62e45a3d16d2d6005d7af65a
 * "Hanoi record" https://www.codewars.com/kumite/62e4e114323f4400175442a9?sel=62e4e114323f4400175442a9
 * "Coloured Triangles" https://www.codewars.com/kumite/62e50ec39db63bca34f3dbef?sel=62e50ec39db63bca34f3dbef
-* "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/62e519309db63b001bf3f6ca?sel=62e519309db63b001bf3f6ca
 * "Insane Coloured Triangles" https://www.codewars.com/kumite/62e53356323f440065544cb4?sel=62e53356323f440065544cb4
 * "Find the unique string" https://www.codewars.com/kumite/62e553619db63bacf6f3ca95?sel=62e553619db63bacf6f3ca95
 * "Spinning Rings" https://www.codewars.com/kumite/62e5793a9db63bc13bf3cc82?sel=62e5793a9db63bc13bf3cc82
@@ -111,3 +110,6 @@
 * "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
 * "Find the next perfect square!" https://www.codewars.com/kumite/62e92667db446c005c76357e?sel=62e92667db446c005c76357e
 * "Feynman's square question" https://www.codewars.com/kumite/62e93617db446c0018225b45?sel=62e93617db446c0018225b45
+* "Longest Common Subsequence (Performance version)" https://www.codewars.com/kumite/62e519309db63b001bf3f6ca?sel=62e519309db63b001bf3f6ca
+
+
