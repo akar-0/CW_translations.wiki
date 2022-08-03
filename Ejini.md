@@ -6,8 +6,6 @@ https://www.codewars.com/kata/5513795bd3fafb56c200049e/translations (needs updat
 
 https://www.codewars.com/kata/5ac6932b2f317b96980000ca/translations
 
-https://www.codewars.com/kata/56d8f14cba01a83cdb0002a2/translations
-
 https://www.codewars.com/kata/5a87449ab1710171300000fd/translations
 
 https://www.codewars.com/kata/5aa1bcda373c2eb596000112/translations
