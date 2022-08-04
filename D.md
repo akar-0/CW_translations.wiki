@@ -96,6 +96,7 @@
 * "Tidy Number (Special Numbers Series #9)" https://www.codewars.com/kumite/62eb13108f8ab400572a3353?sel=62eb13108f8ab400572a3353
 * "See You Next Happy Year " https://www.codewars.com/kumite/62eb1bbb70f3950065c3bc09?sel=62eb1bbb70f3950065c3bc09
 * "16+18=214" https://www.codewars.com/kumite/62eb22b14b883000302917c8?sel=62eb22b14b883000302917c8
+* "Beginner - Reduce but Grow" https://www.codewars.com/kumite/62eb297d8f8ab400302a365e?sel=62eb297d8f8ab400302a365e
 
 
 
