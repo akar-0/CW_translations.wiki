@@ -96,6 +96,7 @@
 * "Switcheroo" https://www.codewars.com/kumite/62ebf2174b8830ca66291fd5?sel=62ebf2174b8830ca66291fd5
 * "Sort by Last Char" https://www.codewars.com/kumite/62ebf5fd70f3950024c3db2a?sel=62ebf5fd70f3950024c3db2a
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
+* "Find the smallest integer in the array" https://www.codewars.com/kumite/62ec02d2a29959004307ee2a?sel=62ec02d2a29959004307ee2a
 
 
 ### Approved
