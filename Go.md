@@ -158,6 +158,6 @@
 * "Pack Some Chocolates" https://www.codewars.com/kumite/62e9457930e5dc003d65ef2c?sel=62e9457930e5dc003d65ef2c
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e96fd4c0b06b0031338532?sel=62e96fd4c0b06b0031338532
 * "Permute a Palindrome" https://www.codewars.com/kumite/62eaa5f1888e170017f37e1f?sel=62eaa5f1888e170017f37e1f
-* "Non Decomposable Primes as Sums of Perfect Squares" https://www.codewars.com/kumite/62eab4d0879899004282533f?sel=62eab4d0879899004282533f
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eacb6f8f8ab400302a2d30?sel=62eacb6f8f8ab400302a2d30
+* "16+18=214" https://www.codewars.com/kumite/62eb26134b883000302917fb?sel=62eb26134b883000302917fb
 
