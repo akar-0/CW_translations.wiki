@@ -92,6 +92,7 @@
 * "Product Array (Array Series #5)" https://www.codewars.com/kumite/62ebbb5e4b88300016292e3f?sel=62ebbb5e4b88300016292e3f
 * "Form The Minimum" https://www.codewars.com/kumite/62ebc30470f3950058c3d2bf?sel=62ebc30470f3950058c3d2bf
 * "Levenshtein Distance" https://www.codewars.com/kumite/62ebd7004b8830000e292ea0?sel=62ebd7004b8830000e292ea0
+* "Reversed Strings" https://www.codewars.com/kumite/62ebdb59d6f0ec004aba856d?sel=62ebdb59d6f0ec004aba856d
 
 
 
