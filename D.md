@@ -92,7 +92,7 @@
 * "Product Array (Array Series #5)" https://www.codewars.com/kumite/62ebbb5e4b88300016292e3f?sel=62ebbb5e4b88300016292e3f
 * "Form The Minimum" https://www.codewars.com/kumite/62ebc30470f3950058c3d2bf?sel=62ebc30470f3950058c3d2bf
 * "Return Negative" https://www.codewars.com/kumite/62ebcdba8f8ab4003d2a4d4e?sel=62ebcdba8f8ab4003d2a4d4e
-* "Highest and Lowest" https://www.codewars.com/kumite/62ebd1cee47648003f10340a?sel=62ebd1cee47648003f10340a
+* "Levenshtein Distance" https://www.codewars.com/kumite/62ebd7004b8830000e292ea0?sel=62ebd7004b8830000e292ea0
 
 
 
@@ -134,3 +134,4 @@
 * "Fibonacci" https://www.codewars.com/kumite/62de74d47850d6003fb1383a?sel=62de74d47850d6003fb1383a
 * "Convert number to reversed array of digits" https://www.codewars.com/kumite/62dd7c6c4a506f000e7813fb?sel=62dd7c6c4a506f000e7813fb
 * "The fusc function -- Part 1" https://www.codewars.com/kumite/62dfac5241291500170de5f2?sel=62dfac5241291500170de5f2
+* "Highest and Lowest" https://www.codewars.com/kumite/62ebd1cee47648003f10340a?sel=62ebd1cee47648003f10340a
