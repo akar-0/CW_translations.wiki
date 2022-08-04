@@ -98,6 +98,7 @@
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
 * "Duck Shoot - Easy Version" https://www.codewars.com/kumite/62ec09d2d6f0ec5f8fba7f73?sel=62ec09d2d6f0ec5f8fba7f73
 * "Framed Reflection" https://www.codewars.com/kumite/62ec148676db9d003145a537?sel=62ec148676db9d003145a537
+* "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 
 
 ### Approved
