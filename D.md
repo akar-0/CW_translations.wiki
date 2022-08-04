@@ -90,9 +90,7 @@
 * "Counting Duplicates" https://www.codewars.com/kumite/62ea3bc970f3950042eb90de?sel=62ea3bc970f3950042eb90de
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea9a688f8ab400572a2773?sel=62ea9a688f8ab400572a2773
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eab8a4879899004f82539c?sel=62eab8a4879899004f82539c
-* "Remove String Spaces" https://www.codewars.com/kumite/62eacf1d888e17004bf38333?sel=62eacf1d888e17004bf38333
 * "If you can't sleep, just count sheep!!" https://www.codewars.com/kumite/62ead5b987989900638256f7?sel=62ead5b987989900638256f7
-* "Beginner - Lost Without a Map" https://www.codewars.com/kumite/62eadd3c4b8830004c2910e4?sel=62eadd3c4b8830004c2910e4
 * "Group Anagrams" https://www.codewars.com/kumite/62eafd604b88300057291544?sel=62eafd604b88300057291544
 * "Maximum Triplet Sum (Array Series #7) " https://www.codewars.com/kumite/62eb0dbf70f395003cc3bb2e?sel=62eb0dbf70f395003cc3bb2e
 
@@ -124,3 +122,5 @@
 * "Factorial tail" https://www.codewars.com/kumite/62ea4789de9db4003bb7295e?sel=62ea4789de9db4003bb7295e
 * "Count the divisible numbers" https://www.codewars.com/kumite/62ea363f87989900308d8af3?sel=62ea363f87989900308d8af3
 * "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
+* "Remove String Spaces" https://www.codewars.com/kumite/62eacf1d888e17004bf38333?sel=62eacf1d888e17004bf38333
+* "Beginner - Lost Without a Map" https://www.codewars.com/kumite/62eadd3c4b8830004c2910e4?sel=62eadd3c4b8830004c2910e4
