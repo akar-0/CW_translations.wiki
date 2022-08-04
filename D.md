@@ -91,6 +91,7 @@
 * "Product Of Maximums Of Array (Array Series #2) " https://www.codewars.com/kumite/62ebb7694b8830015c290e61?sel=62ebb7694b8830015c290e61
 * "Product Array (Array Series #5)" https://www.codewars.com/kumite/62ebbb5e4b88300016292e3f?sel=62ebbb5e4b88300016292e3f
 * "Form The Minimum" https://www.codewars.com/kumite/62ebc30470f3950058c3d2bf?sel=62ebc30470f3950058c3d2bf
+* "Return Negative" https://www.codewars.com/kumite/62ebcdba8f8ab4003d2a4d4e?sel=62ebcdba8f8ab4003d2a4d4e
 
 
 
