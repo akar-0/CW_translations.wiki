@@ -1,29 +1,21 @@
 
-* "Quarter of the year" https://www.codewars.com/kumite/62db8494ed71430064c85ccc?sel=62db8494ed71430064c85ccc
 * "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62dc12a5ed71430023c86df7?sel=62dc12a5ed71430023c86df7
-* "Is It Negative Zero (-0)?" https://www.codewars.com/kumite/62dc17a2b86e07005c8b4ddb?sel=62dc17a2b86e07005c8b4ddb
-* "Is a number prime?" https://www.codewars.com/kumite/62dcd2e7aa60a6b72fc8a277?sel=62dcd2e7aa60a6b72fc8a277
-* "Reverse list" https://www.codewars.com/kumite/62dcdc34f4ac96aaf304ecdb?sel=62dcdc34f4ac96aaf304ecdb
 * "Fun with binary numbers" https://www.codewars.com/kumite/62dce9abaa60a6a7c8c88674?sel=62dce9abaa60a6a7c8c88674
-* "Wilson primes" https://www.codewars.com/kumite/62dd0096f4ac96000e052d94?sel=62dd0096f4ac96000e052d94
 * "Euler Totient Function" https://www.codewars.com/kumite/62dd0521aa60a60047c8cc74?sel=62dd0521aa60a60047c8cc74
 * "Number of trailing zeros of N!" https://www.codewars.com/kumite/62dd0d51aa60a60050c8c82c?sel=62dd0d51aa60a60050c8c82c
 * [Count ones in a segment](https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87)
 * "Can you really count divisors?" https://www.codewars.com/kumite/62dd4709f4ac96001c0537dc?sel=62dd4709f4ac96001c0537dc
 * "Make a spiral" https://www.codewars.com/kumite/62dd6cd6f4ac960014053c5d?sel=62dd6cd6f4ac960014053c5d
-* "Convert number to reversed array of digits" https://www.codewars.com/kumite/62dd7c6c4a506f000e7813fb?sel=62dd7c6c4a506f000e7813fb
 * "Count ones in a segment" https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62de1dcef4ac9600140551ac?sel=62de1dcef4ac9600140551ac
 * "Count the divisors of a number" https://www.codewars.com/kumite/62de3328a7e5690016d151ae?sel=62de3328a7e5690016d151ae
 * "Going to zero or to infinity?" https://www.codewars.com/kumite/62de442c7850d60059b1302a?sel=62de442c7850d60059b1302a
 * "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62de53ffd6f8e60064d93f6e?sel=62de53ffd6f8e60064d93f6e
-* "Fibonacci" https://www.codewars.com/kumite/62de74d47850d6003fb1383a?sel=62de74d47850d6003fb1383a
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de8fc7a7e5690044d15f42?sel=62de8fc7a7e5690044d15f42
 * "Snail" https://www.codewars.com/kumite/62deabdeb8dd31000eee569f?sel=62deabdeb8dd31000eee569f
 * "Frog jumping" https://www.codewars.com/kumite/62ded5eda7e5690028d1688e?sel=62ded5eda7e5690028d1688e
 * "Bit Counting" https://www.codewars.com/kumite/62df9e31970b22110fc3c4aa?sel=62df9e31970b22110fc3c4aa
 * "Moving Zeros To The End" https://www.codewars.com/kumite/62dfa30d412915005d0de4d8?sel=62dfa30d412915005d0de4d8
-* "The fusc function -- Part 1" https://www.codewars.com/kumite/62dfac5241291500170de5f2?sel=62dfac5241291500170de5f2
 * "The fusc function -- Part 2" https://www.codewars.com/kumite/62dfaf56c1e63391a2fae391?sel=62dfaf56c1e63391a2fae391
 * "Odd Magic Square" https://www.codewars.com/kumite/62dfcac04c75c190989a3521?sel=62dfcac04c75c190989a3521
 * "The Clockwise Spiral" https://www.codewars.com/kumite/62dff17fc1e633e215fae1e0?sel=62dff17fc1e633e215fae1e0
@@ -90,14 +82,13 @@
 * "Counting Duplicates" https://www.codewars.com/kumite/62ea3bc970f3950042eb90de?sel=62ea3bc970f3950042eb90de
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea9a688f8ab400572a2773?sel=62ea9a688f8ab400572a2773
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eab8a4879899004f82539c?sel=62eab8a4879899004f82539c
-* "If you can't sleep, just count sheep!!" https://www.codewars.com/kumite/62ead5b987989900638256f7?sel=62ead5b987989900638256f7
 * "Group Anagrams" https://www.codewars.com/kumite/62eafd604b88300057291544?sel=62eafd604b88300057291544
 * "Maximum Triplet Sum (Array Series #7) " https://www.codewars.com/kumite/62eb0dbf70f395003cc3bb2e?sel=62eb0dbf70f395003cc3bb2e
 * "Tidy Number (Special Numbers Series #9)" https://www.codewars.com/kumite/62eb13108f8ab400572a3353?sel=62eb13108f8ab400572a3353
 * "See You Next Happy Year " https://www.codewars.com/kumite/62eb1bbb70f3950065c3bc09?sel=62eb1bbb70f3950065c3bc09
 * "16+18=214" https://www.codewars.com/kumite/62eb22b14b883000302917c8?sel=62eb22b14b883000302917c8
-* "Beginner - Reduce but Grow" https://www.codewars.com/kumite/62eb297d8f8ab400302a365e?sel=62eb297d8f8ab400302a365e
 * "Highest Scoring Word" https://www.codewars.com/kumite/62eb92504b883000162927e9?sel=62eb92504b883000162927e9
+* "Product Of Maximums Of Array (Array Series #2) " https://www.codewars.com/kumite/62ebb7694b8830015c290e61?sel=62ebb7694b8830015c290e61
 
 
 
@@ -129,3 +120,13 @@
 * "String ends with?" https://www.codewars.com/kumite/62e6ecd09db63bca34f413c8?sel=62e6ecd09db63bca34f413c8
 * "Remove String Spaces" https://www.codewars.com/kumite/62eacf1d888e17004bf38333?sel=62eacf1d888e17004bf38333
 * "Beginner - Lost Without a Map" https://www.codewars.com/kumite/62eadd3c4b8830004c2910e4?sel=62eadd3c4b8830004c2910e4
+* "Beginner - Reduce but Grow" https://www.codewars.com/kumite/62eb297d8f8ab400302a365e?sel=62eb297d8f8ab400302a365e
+* "If you can't sleep, just count sheep!!" https://www.codewars.com/kumite/62ead5b987989900638256f7?sel=62ead5b987989900638256f7
+* "Quarter of the year" https://www.codewars.com/kumite/62db8494ed71430064c85ccc?sel=62db8494ed71430064c85ccc
+* "Is It Negative Zero (-0)?" https://www.codewars.com/kumite/62dc17a2b86e07005c8b4ddb?sel=62dc17a2b86e07005c8b4ddb
+* "Is a number prime?" https://www.codewars.com/kumite/62dcd2e7aa60a6b72fc8a277?sel=62dcd2e7aa60a6b72fc8a277
+* "Reverse list" https://www.codewars.com/kumite/62dcdc34f4ac96aaf304ecdb?sel=62dcdc34f4ac96aaf304ecdb
+* "Wilson primes" https://www.codewars.com/kumite/62dd0096f4ac96000e052d94?sel=62dd0096f4ac96000e052d94
+* "Fibonacci" https://www.codewars.com/kumite/62de74d47850d6003fb1383a?sel=62de74d47850d6003fb1383a
+* "Convert number to reversed array of digits" https://www.codewars.com/kumite/62dd7c6c4a506f000e7813fb?sel=62dd7c6c4a506f000e7813fb
+* "The fusc function -- Part 1" https://www.codewars.com/kumite/62dfac5241291500170de5f2?sel=62dfac5241291500170de5f2
