@@ -93,6 +93,7 @@
 * "If you can't sleep, just count sheep!!" https://www.codewars.com/kumite/62ead5b987989900638256f7?sel=62ead5b987989900638256f7
 * "Group Anagrams" https://www.codewars.com/kumite/62eafd604b88300057291544?sel=62eafd604b88300057291544
 * "Maximum Triplet Sum (Array Series #7) " https://www.codewars.com/kumite/62eb0dbf70f395003cc3bb2e?sel=62eb0dbf70f395003cc3bb2e
+* "Tidy Number (Special Numbers Series #9)" https://www.codewars.com/kumite/62eb13108f8ab400572a3353?sel=62eb13108f8ab400572a3353
 
 
 
