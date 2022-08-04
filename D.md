@@ -96,7 +96,7 @@
 * "Switcheroo" https://www.codewars.com/kumite/62ebf2174b8830ca66291fd5?sel=62ebf2174b8830ca66291fd5
 * "Sort by Last Char" https://www.codewars.com/kumite/62ebf5fd70f3950024c3db2a?sel=62ebf5fd70f3950024c3db2a
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
-* "Find the smallest integer in the array" https://www.codewars.com/kumite/62ec02d2a29959004307ee2a?sel=62ec02d2a29959004307ee2a
+* "Duck Shoot - Easy Version" https://www.codewars.com/kumite/62ec09d2d6f0ec5f8fba7f73?sel=62ec09d2d6f0ec5f8fba7f73
 
 
 ### Approved
@@ -138,3 +138,4 @@
 * "The fusc function -- Part 1" https://www.codewars.com/kumite/62dfac5241291500170de5f2?sel=62dfac5241291500170de5f2
 * "Highest and Lowest" https://www.codewars.com/kumite/62ebd1cee47648003f10340a?sel=62ebd1cee47648003f10340a
 * "Return Negative" https://www.codewars.com/kumite/62ebcdba8f8ab4003d2a4d4e?sel=62ebcdba8f8ab4003d2a4d4e
+* "Find the smallest integer in the array" https://www.codewars.com/kumite/62ec02d2a29959004307ee2a?sel=62ec02d2a29959004307ee2a
