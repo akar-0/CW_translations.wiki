@@ -4,17 +4,6 @@ https://www.codewars.com/kata/5513795bd3fafb56c200049e/translations (needs updat
 
 **please review and approve OwO**
 
-https://www.codewars.com/kata/5ac6932b2f317b96980000ca/translations
-
-https://www.codewars.com/kata/5a87449ab1710171300000fd/translations
-
-https://www.codewars.com/kata/5aa1bcda373c2eb596000112/translations
-
-https://www.codewars.com/kata/5a63948acadebff56f000018/translations
-
-https://www.codewars.com/kata/5a905c2157c562994900009d/translations
-
-https://www.codewars.com/kata/5ae7e3f068e6445bc8000046/translations
 
 
 > Don't wanna review those ones (annoying crap katas)
