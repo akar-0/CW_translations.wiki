@@ -95,9 +95,7 @@
 * "Reversed Strings" https://www.codewars.com/kumite/62ebdb59d6f0ec004aba856d?sel=62ebdb59d6f0ec004aba856d
 * "Switcheroo" https://www.codewars.com/kumite/62ebf2174b8830ca66291fd5?sel=62ebf2174b8830ca66291fd5
 * "Sort by Last Char" https://www.codewars.com/kumite/62ebf5fd70f3950024c3db2a?sel=62ebf5fd70f3950024c3db2a
-
-
-
+* "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
 
 
 ### Approved
