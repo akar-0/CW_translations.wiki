@@ -89,6 +89,7 @@
 * "16+18=214" https://www.codewars.com/kumite/62eb22b14b883000302917c8?sel=62eb22b14b883000302917c8
 * "Highest Scoring Word" https://www.codewars.com/kumite/62eb92504b883000162927e9?sel=62eb92504b883000162927e9
 * "Product Of Maximums Of Array (Array Series #2) " https://www.codewars.com/kumite/62ebb7694b8830015c290e61?sel=62ebb7694b8830015c290e61
+* "Product Array (Array Series #5)" https://www.codewars.com/kumite/62ebbb5e4b88300016292e3f?sel=62ebbb5e4b88300016292e3f
 
 
 
