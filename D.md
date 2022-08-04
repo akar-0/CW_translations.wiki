@@ -93,11 +93,7 @@
 * "Form The Minimum" https://www.codewars.com/kumite/62ebc30470f3950058c3d2bf?sel=62ebc30470f3950058c3d2bf
 * "Levenshtein Distance" https://www.codewars.com/kumite/62ebd7004b8830000e292ea0?sel=62ebd7004b8830000e292ea0
 * "Reversed Strings" https://www.codewars.com/kumite/62ebdb59d6f0ec004aba856d?sel=62ebdb59d6f0ec004aba856d
-* "Switcheroo" https://www.codewars.com/kumite/62ebf2174b8830ca66291fd5?sel=62ebf2174b8830ca66291fd5
-* "Sort by Last Char" https://www.codewars.com/kumite/62ebf5fd70f3950024c3db2a?sel=62ebf5fd70f3950024c3db2a
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
-* "Duck Shoot - Easy Version" https://www.codewars.com/kumite/62ec09d2d6f0ec5f8fba7f73?sel=62ec09d2d6f0ec5f8fba7f73
-* "Framed Reflection" https://www.codewars.com/kumite/62ec148676db9d003145a537?sel=62ec148676db9d003145a537
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 
 
@@ -141,3 +137,7 @@
 * "Highest and Lowest" https://www.codewars.com/kumite/62ebd1cee47648003f10340a?sel=62ebd1cee47648003f10340a
 * "Return Negative" https://www.codewars.com/kumite/62ebcdba8f8ab4003d2a4d4e?sel=62ebcdba8f8ab4003d2a4d4e
 * "Find the smallest integer in the array" https://www.codewars.com/kumite/62ec02d2a29959004307ee2a?sel=62ec02d2a29959004307ee2a
+* "Duck Shoot - Easy Version" https://www.codewars.com/kumite/62ec09d2d6f0ec5f8fba7f73?sel=62ec09d2d6f0ec5f8fba7f73
+* "Framed Reflection" https://www.codewars.com/kumite/62ec148676db9d003145a537?sel=62ec148676db9d003145a537
+* "Switcheroo" https://www.codewars.com/kumite/62ebf2174b8830ca66291fd5?sel=62ebf2174b8830ca66291fd5
+* "Sort by Last Char" https://www.codewars.com/kumite/62ebf5fd70f3950024c3db2a?sel=62ebf5fd70f3950024c3db2a
