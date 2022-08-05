@@ -95,6 +95,7 @@
 * "Reversed Strings" https://www.codewars.com/kumite/62ebdb59d6f0ec004aba856d?sel=62ebdb59d6f0ec004aba856d
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
+* "Which color is the brightest?" https://www.codewars.com/kumite/62ecd90870f3950017c3eefa?sel=62ecd90870f3950017c3eefa
 
 
 ### Approved
