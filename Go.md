@@ -160,4 +160,5 @@
 * "Permute a Palindrome" https://www.codewars.com/kumite/62eaa5f1888e170017f37e1f?sel=62eaa5f1888e170017f37e1f
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eacb6f8f8ab400302a2d30?sel=62eacb6f8f8ab400302a2d30
 * "16+18=214" https://www.codewars.com/kumite/62eb26134b883000302917fb?sel=62eb26134b883000302917fb
+* "Which color is the brightest?" https://www.codewars.com/kumite/62ecd1ae70f3950058c3f19c?sel=62ecd1ae70f3950058c3f19c
 
