@@ -143,3 +143,4 @@
 * "Framed Reflection" https://www.codewars.com/kumite/62ec148676db9d003145a537?sel=62ec148676db9d003145a537
 * "Switcheroo" https://www.codewars.com/kumite/62ebf2174b8830ca66291fd5?sel=62ebf2174b8830ca66291fd5
 * "Sort by Last Char" https://www.codewars.com/kumite/62ebf5fd70f3950024c3db2a?sel=62ebf5fd70f3950024c3db2a
+* "Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate" https://www.codewars.com/kumite/62ecf9ef8f8ab400572a6f53?sel=62ecf9ef8f8ab400572a6f53
