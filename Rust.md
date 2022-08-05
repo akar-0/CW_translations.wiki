@@ -185,5 +185,3 @@
 * "Does my number look big in this?" https://www.codewars.com/kumite/62e98b0430e5dc003065f8ba?sel=62e98b0430e5dc003065f8ba
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea8e9e70f395002dc3abc0?sel=62ea8e9e70f395002dc3abc0
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eac857888e170034f3827d?sel=62eac857888e170034f3827d
-* "Prime Sextuplets" https://www.codewars.com/kumite/62ed4baab2779b0017be57de?sel=62ed4baab2779b0017be57de
-* "Sequence of Power Digits Sum" https://www.codewars.com/kumite/62ed5257a175af0058596166?sel=62ed5257a175af0058596166
