@@ -99,7 +99,6 @@
 * "Primes with Even Digits" https://www.codewars.com/kumite/62ed124c70f3952001c3ae68?sel=62ed124c70f3952001c3ae68
 * "How many numbers III?" https://www.codewars.com/kumite/62ed384c4b8830015c293790?sel=62ed384c4b8830015c293790
 * "Prime Sextuplets" https://www.codewars.com/kumite/62ed4319054b12000e8364de?sel=62ed4319054b12000e8364de
-* "Sequence of Power Digits Sum" https://www.codewars.com/kumite/62ed5ce74b88300016295c60?sel=62ed5ce74b88300016295c60
 * "Build Tower" https://www.codewars.com/kumite/62ed64b9b2779b0024be593e?sel=62ed64b9b2779b0024be593e
 
 
@@ -149,3 +148,4 @@
 * "Sort by Last Char" https://www.codewars.com/kumite/62ebf5fd70f3950024c3db2a?sel=62ebf5fd70f3950024c3db2a
 * "Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate" https://www.codewars.com/kumite/62ecf9ef8f8ab400572a6f53?sel=62ecf9ef8f8ab400572a6f53
 * "Pentabonacci" https://www.codewars.com/kumite/62ecee638f8ab478812a3a2c?sel=62ecee638f8ab478812a3a2c
+* "Sequence of Power Digits Sum" https://www.codewars.com/kumite/62ed5ce74b88300016295c60?sel=62ed5ce74b88300016295c60
