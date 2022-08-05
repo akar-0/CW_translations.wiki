@@ -100,6 +100,7 @@
 * "How many numbers III?" https://www.codewars.com/kumite/62ed384c4b8830015c293790?sel=62ed384c4b8830015c293790
 * "Prime Sextuplets" https://www.codewars.com/kumite/62ed4319054b12000e8364de?sel=62ed4319054b12000e8364de
 * "Sequence of Power Digits Sum" https://www.codewars.com/kumite/62ed5ce74b88300016295c60?sel=62ed5ce74b88300016295c60
+* "Build Tower" https://www.codewars.com/kumite/62ed64b9b2779b0024be593e?sel=62ed64b9b2779b0024be593e
 
 
 ### Approved
