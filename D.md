@@ -97,6 +97,7 @@
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 * "Which color is the brightest?" https://www.codewars.com/kumite/62ecd90870f3950017c3eefa?sel=62ecd90870f3950017c3eefa
 * "Primes with Even Digits" https://www.codewars.com/kumite/62ed124c70f3952001c3ae68?sel=62ed124c70f3952001c3ae68
+* "How many numbers III?" https://www.codewars.com/kumite/62ed384c4b8830015c293790?sel=62ed384c4b8830015c293790
 
 
 ### Approved
