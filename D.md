@@ -100,6 +100,7 @@
 * "How many numbers III?" https://www.codewars.com/kumite/62ed384c4b8830015c293790?sel=62ed384c4b8830015c293790
 * "Prime Sextuplets" https://www.codewars.com/kumite/62ed4319054b12000e8364de?sel=62ed4319054b12000e8364de
 * "Build Tower" https://www.codewars.com/kumite/62ed64b9b2779b0024be593e?sel=62ed64b9b2779b0024be593e
+* "Transformation of a Number Through Prime Factorization" https://www.codewars.com/kumite/62ed6949a175af003e59659b?sel=62ed6949a175af003e59659b
 
 
 ### Approved
