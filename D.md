@@ -96,7 +96,7 @@
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 * "Which color is the brightest?" https://www.codewars.com/kumite/62ecd90870f3950017c3eefa?sel=62ecd90870f3950017c3eefa
-* "Pentabonacci" https://www.codewars.com/kumite/62ecee638f8ab478812a3a2c?sel=62ecee638f8ab478812a3a2c
+* "Primes with Even Digits" https://www.codewars.com/kumite/62ed124c70f3952001c3ae68?sel=62ed124c70f3952001c3ae68
 
 
 ### Approved
@@ -144,3 +144,4 @@
 * "Switcheroo" https://www.codewars.com/kumite/62ebf2174b8830ca66291fd5?sel=62ebf2174b8830ca66291fd5
 * "Sort by Last Char" https://www.codewars.com/kumite/62ebf5fd70f3950024c3db2a?sel=62ebf5fd70f3950024c3db2a
 * "Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate" https://www.codewars.com/kumite/62ecf9ef8f8ab400572a6f53?sel=62ecf9ef8f8ab400572a6f53
+* "Pentabonacci" https://www.codewars.com/kumite/62ecee638f8ab478812a3a2c?sel=62ecee638f8ab478812a3a2c
