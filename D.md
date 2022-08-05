@@ -98,6 +98,7 @@
 * "Which color is the brightest?" https://www.codewars.com/kumite/62ecd90870f3950017c3eefa?sel=62ecd90870f3950017c3eefa
 * "Primes with Even Digits" https://www.codewars.com/kumite/62ed124c70f3952001c3ae68?sel=62ed124c70f3952001c3ae68
 * "How many numbers III?" https://www.codewars.com/kumite/62ed384c4b8830015c293790?sel=62ed384c4b8830015c293790
+* "Prime Sextuplets" https://www.codewars.com/kumite/62ed4319054b12000e8364de?sel=62ed4319054b12000e8364de
 
 
 ### Approved
