@@ -96,6 +96,7 @@
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 * "Which color is the brightest?" https://www.codewars.com/kumite/62ecd90870f3950017c3eefa?sel=62ecd90870f3950017c3eefa
+* "Pentabonacci" https://www.codewars.com/kumite/62ecee638f8ab478812a3a2c?sel=62ecee638f8ab478812a3a2c
 
 
 ### Approved
