@@ -151,3 +151,4 @@
 * "Pentabonacci" https://www.codewars.com/kumite/62ecee638f8ab478812a3a2c?sel=62ecee638f8ab478812a3a2c
 * "Sequence of Power Digits Sum" https://www.codewars.com/kumite/62ed5ce74b88300016295c60?sel=62ed5ce74b88300016295c60
 *  "Find Product Partitions With Maximum or Minimum Score" https://www.codewars.com/kumite/62ed728a70f3959764c3a753?sel=62ed728a70f3959764c3a753
+* "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee10b5729041000ea066ca?sel=62ee10b5729041000ea066ca
