@@ -31,9 +31,7 @@
 * "Number of integer partitions with distinct parts" https://www.codewars.com/kumite/629203c6b5ee6a15449e4c47?sel=629203c6b5ee6a15449e4c47
 * "Detect Pangram" https://www.codewars.com/kumite/62922d9e38050cc07bfb8339?sel=62922d9e38050cc07bfb8339
 * "Sum of differences in array" https://www.codewars.com/kumite/62924489b5ee6a23c19e516b?sel=62924489b5ee6a23c19e516b
-* "Matrix Determinant" https://www.codewars.com/kumite/62933655eb816ec51e3ba82d?sel=62933655eb816ec51e3ba82d
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/62938ac8eb816e0a113b91ae?sel=62938ac8eb816e0a113b91ae
-* "Narcissistic Numbers " https://www.codewars.com/kumite/6293b1701bd1bb359ddb0c63?sel=6293b1701bd1bb359ddb0c63
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a151928c560014e335e1?sel=6294a151928c560014e335e1
 * "Handshake problem" https://www.codewars.com/kumite/6294e50b38050cc600fbafcf?sel=6294e50b38050cc600fbafcf
 * "Shortest Knight Path" https://www.codewars.com/kumite/6294f0b2fc848100356735cf?sel=6294f0b2fc848100356735cf
@@ -95,7 +93,6 @@
 * "Moving Zeros To The End" https://www.codewars.com/kumite/62b831baa9bbf783f5f2084e?sel=62b831baa9bbf783f5f2084e
 * "[Geometry A-1] Locate point - to the right, to the left or on the vector?" https://www.codewars.com/kumite/62b8391d0ee74bcf439f9ec7?sel=62b8391d0ee74bcf439f9ec7
 * "Subsequence Product Sum" https://www.codewars.com/kumite/62b86ad5a9bbf70046f219ee?sel=62b86ad5a9bbf70046f219ee
-* ""Dead ants" https://www.codewars.com/kumite/62b9224bb16c6336e5076292?sel=62b9224bb16c6336e5076292
 * "Hanoi record" https://www.codewars.com/kumite/62b98a0d0ee74b0058a01545?sel=62b98a0d0ee74b0058a01545
 * "Stanton measure" https://www.codewars.com/kumite/62b9c48c3d0e4c003e844d10?sel=62b9c48c3d0e4c003e844d10
 * "Simple Fun #170: Sum Groups" https://www.codewars.com/kumite/62ba807868ffeb0057a70f84?sel=62ba807868ffeb0057a70f84
@@ -182,6 +179,4 @@
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e94ea330e5dc003065f04c?sel=62e961e1c1268c003dbeac11
 * "Does my number look big in this?" https://www.codewars.com/kumite/62e98b0430e5dc003065f8ba?sel=62e98b0430e5dc003065f8ba
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea8e9e70f395002dc3abc0?sel=62ea8e9e70f395002dc3abc0
-* "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eac857888e170034f3827d?sel=62eac857888e170034f3827d
-* "The Primes as a Result of the Longest Consecutive Sum I " https://www.codewars.com/kumite/62ee44ae2fd1f80023afa2c8?sel=62ee44ae2fd1f80023afa2c8
-
+* "Check a Curious Divisibility. (Brute force version)" https://www.codewars.com/kumite/62ee6d892fd1f80057afa825?sel=62ee6d892fd1f80057afa825
