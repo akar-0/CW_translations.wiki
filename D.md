@@ -97,6 +97,7 @@
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 * "The Primes as a Result of the Longest Consecutive Sum I " https://www.codewars.com/kumite/62ee3b702fd1f8004aafa236?sel=62ee3b702fd1f8004aafa236
 * "Check a Curious Divisibility. (Brute force version)" https://www.codewars.com/kumite/62ee64cf2fd1f80016afa77b?sel=62ee64cf2fd1f80016afa77b
+* "The Sum of The First and The Last Prime Factor Make Chains of Numbers" https://www.codewars.com/kumite/62ee8e4448d49a002fac46e0?sel=62ee8e4448d49a002fac46e0
 
 
 ### Approved
