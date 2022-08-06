@@ -18,7 +18,6 @@
 * "Count ones in a segment" https://www.codewars.com/kumite/629097fe1bd1bb8723f7f8d6?sel=629097fe1bd1bb8723f7f8d6
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290bd0358d87b17628c8aa3?sel=6290bd0358d87b17628c8aa3
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/6291f0d7eb816eb9573b84a3?sel=6291f0d7eb816eb9573b84a3
-* "Convert a String to a Number!" https://www.codewars.com/kumite/62920fbc38050c0028fb8844?sel=62920fbc38050c0028fb8844
 * "What is between?" https://www.codewars.com/kumite/62921247eb816ec51e3b877c?sel=62921247eb816ec51e3b877c
 * "Bin to Decimal" https://www.codewars.com/kumite/629215b938050ccf7cfb7f8e?sel=629215b938050ccf7cfb7f8e
 * "Detect Pangram" https://www.codewars.com/kumite/62923cb4eb816eb9573b8e83?sel=62923cb4eb816eb9573b8e83
@@ -104,7 +103,6 @@
 * "The Spider and the Fly (Jumping Spider)" https://www.codewars.com/kumite/62c6c4129012c30017decaa0?sel=62c6c4129012c30017decaa0
 * "Find Duplicates " https://www.codewars.com/kumite/62c6fdfa20d291638537f6f7?sel=62c6fdfa20d291638537f6f7
 * "Spacify" https://www.codewars.com/kumite/62c758e70ca1ab00577cc061?sel=62c758e70ca1ab00577cc061
-* "V A P O R C O D E" https://www.codewars.com/kumite/62c75f20291d50026cea8e58?sel=62c75f20291d50026cea8e58
 * "Fold an array" https://www.codewars.com/kumite/62c7623a1a1211000e746a84?sel=62c7623a1a1211000e746a84
 * "Friend or Foe?" https://www.codewars.com/kumite/62c7d3c8b8d7c800183b226a?sel=62c7d3c8b8d7c800183b226a
 * "Luck check" https://www.codewars.com/kumite/62c7fc28f66174003d3b9469?sel=62c7fc28f66174003d3b9469
@@ -163,6 +161,4 @@
 * "Which color is the brightest?" https://www.codewars.com/kumite/62ecd1ae70f3950058c3f19c?sel=62ecd1ae70f3950058c3f19c
 * "Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate" https://www.codewars.com/kumite/62ed1958ee6f7f000fabff77?sel=62ed1958ee6f7f000fabff77
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
-* "Find the Longest Increasing or Decreasing Combination in an Array" https://www.codewars.com/kumite/62ee2dc8266d3b005cba5da3?sel=62ee2dc8266d3b005cba5da3
-* "The Primes as a Result of the Longest Consecutive Sum I " https://www.codewars.com/kumite/62ee55807290410016a0701b?sel=62ee55807290410016a0701b
-* "" https://www.codewars.com/kumite/62ee74132fd1f8c52faf927f?sel=62ee74132fd1f8c52faf927f
+* "Check a Curious Divisibility. (Brute force version)" https://www.codewars.com/kumite/62ee74132fd1f8c52faf927f?sel=62ee74132fd1f8c52faf927f
