@@ -102,6 +102,7 @@
 * "Build Tower" https://www.codewars.com/kumite/62ed64b9b2779b0024be593e?sel=62ed64b9b2779b0024be593e
 * "Transformation of a Number Through Prime Factorization" https://www.codewars.com/kumite/62ed6949a175af003e59659b?sel=62ed6949a175af003e59659b
 * "Probabilities for Sums in Rolling Cubic Dice" https://www.codewars.com/kumite/62ee21d1f47ee90069a0032d?sel=62ee21d1f47ee90069a0032d
+* "The Primes as a Result of the Longest Consecutive Sum I " https://www.codewars.com/kumite/62ee3b702fd1f8004aafa236?sel=62ee3b702fd1f8004aafa236
 
 
 ### Approved
