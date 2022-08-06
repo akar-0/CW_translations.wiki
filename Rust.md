@@ -1,5 +1,4 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
-* "Spinning Rings - Fidget Spinner Edition" https://www.codewars.com/kumite/62807b58cc17534ea05e1ebe?sel=62807b58cc17534ea05e1ebe
 * "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
 * "Count the divisible numbers" https://www.codewars.com/kumite/6283b77c515b50004bf8cb81?sel=6283b77c515b50004bf8cb81
 * "Incrementer" https://www.codewars.com/kumite/628491472f9a233fc8f29791?sel=628491472f9a233fc8f29791
@@ -184,5 +183,5 @@
 * "Does my number look big in this?" https://www.codewars.com/kumite/62e98b0430e5dc003065f8ba?sel=62e98b0430e5dc003065f8ba
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea8e9e70f395002dc3abc0?sel=62ea8e9e70f395002dc3abc0
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eac857888e170034f3827d?sel=62eac857888e170034f3827d
-* "Find the Partition with Maximum Product Value" https://www.codewars.com/kumite/62ee33ec2fd1f80030afa104?sel=62ee33ec2fd1f80030afa104
+* "The Primes as a Result of the Longest Consecutive Sum I " https://www.codewars.com/kumite/62ee44ae2fd1f80023afa2c8?sel=62ee44ae2fd1f80023afa2c8
 
