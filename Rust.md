@@ -179,4 +179,4 @@
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e94ea330e5dc003065f04c?sel=62e961e1c1268c003dbeac11
 * "Does my number look big in this?" https://www.codewars.com/kumite/62e98b0430e5dc003065f8ba?sel=62e98b0430e5dc003065f8ba
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea8e9e70f395002dc3abc0?sel=62ea8e9e70f395002dc3abc0
-* "Check a Curious Divisibility. (Brute force version)" https://www.codewars.com/kumite/62ee6d892fd1f80057afa825?sel=62ee6d892fd1f80057afa825
+* "Get the Sum of Multiples of Triangular Numbers " https://www.codewars.com/kumite/62ee87b7729041004fa076ab?sel=62ee87b7729041004fa076ab
