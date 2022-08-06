@@ -180,3 +180,4 @@
 * "Does my number look big in this?" https://www.codewars.com/kumite/62e98b0430e5dc003065f8ba?sel=62e98b0430e5dc003065f8ba
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea8e9e70f395002dc3abc0?sel=62ea8e9e70f395002dc3abc0
 * "Get the Sum of Multiples of Triangular Numbers " https://www.codewars.com/kumite/62ee87b7729041004fa076ab?sel=62ee87b7729041004fa076ab
+* "The Sum of The First and The Last Prime Factor Make Chains of Numbers" https://www.codewars.com/kumite/62ee91853dad8d000fcc641e?sel=62ee91853dad8d000fcc641e
