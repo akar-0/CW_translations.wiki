@@ -95,13 +95,6 @@
 * "Reversed Strings" https://www.codewars.com/kumite/62ebdb59d6f0ec004aba856d?sel=62ebdb59d6f0ec004aba856d
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
-* "Which color is the brightest?" https://www.codewars.com/kumite/62ecd90870f3950017c3eefa?sel=62ecd90870f3950017c3eefa
-* "Primes with Even Digits" https://www.codewars.com/kumite/62ed124c70f3952001c3ae68?sel=62ed124c70f3952001c3ae68
-* "How many numbers III?" https://www.codewars.com/kumite/62ed384c4b8830015c293790?sel=62ed384c4b8830015c293790
-* "Prime Sextuplets" https://www.codewars.com/kumite/62ed4319054b12000e8364de?sel=62ed4319054b12000e8364de
-* "Build Tower" https://www.codewars.com/kumite/62ed64b9b2779b0024be593e?sel=62ed64b9b2779b0024be593e
-* "Transformation of a Number Through Prime Factorization" https://www.codewars.com/kumite/62ed6949a175af003e59659b?sel=62ed6949a175af003e59659b
-* "Probabilities for Sums in Rolling Cubic Dice" https://www.codewars.com/kumite/62ee21d1f47ee90069a0032d?sel=62ee21d1f47ee90069a0032d
 * "The Primes as a Result of the Longest Consecutive Sum I " https://www.codewars.com/kumite/62ee3b702fd1f8004aafa236?sel=62ee3b702fd1f8004aafa236
 
 
@@ -154,3 +147,10 @@
 * "Sequence of Power Digits Sum" https://www.codewars.com/kumite/62ed5ce74b88300016295c60?sel=62ed5ce74b88300016295c60
 *  "Find Product Partitions With Maximum or Minimum Score" https://www.codewars.com/kumite/62ed728a70f3959764c3a753?sel=62ed728a70f3959764c3a753
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee10b5729041000ea066ca?sel=62ee10b5729041000ea066ca
+* "Which color is the brightest?" https://www.codewars.com/kumite/62ecd90870f3950017c3eefa?sel=62ecd90870f3950017c3eefa
+* "Primes with Even Digits" https://www.codewars.com/kumite/62ed124c70f3952001c3ae68?sel=62ed124c70f3952001c3ae68
+* "How many numbers III?" https://www.codewars.com/kumite/62ed384c4b8830015c293790?sel=62ed384c4b8830015c293790
+* "Prime Sextuplets" https://www.codewars.com/kumite/62ed4319054b12000e8364de?sel=62ed4319054b12000e8364de
+* "Build Tower" https://www.codewars.com/kumite/62ed64b9b2779b0024be593e?sel=62ed64b9b2779b0024be593e
+* "Transformation of a Number Through Prime Factorization" https://www.codewars.com/kumite/62ed6949a175af003e59659b?sel=62ed6949a175af003e59659b
+* "Probabilities for Sums in Rolling Cubic Dice" https://www.codewars.com/kumite/62ee21d1f47ee90069a0032d?sel=62ee21d1f47ee90069a0032d
