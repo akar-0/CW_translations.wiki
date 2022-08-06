@@ -162,4 +162,5 @@
 * "16+18=214" https://www.codewars.com/kumite/62eb26134b883000302917fb?sel=62eb26134b883000302917fb
 * "Which color is the brightest?" https://www.codewars.com/kumite/62ecd1ae70f3950058c3f19c?sel=62ecd1ae70f3950058c3f19c
 * "Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate" https://www.codewars.com/kumite/62ed1958ee6f7f000fabff77?sel=62ed1958ee6f7f000fabff77
+* "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
 
