@@ -163,3 +163,4 @@
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
 * "Check a Curious Divisibility. (Brute force version)" https://www.codewars.com/kumite/62ee74132fd1f8c52faf927f?sel=62ee74132fd1f8c52faf927f
 * "The Sum of The First and The Last Prime Factor Make Chains of Numbers" https://www.codewars.com/kumite/62ee9514f47ee9003da01525?sel=62ee9514f47ee9003da01525
+* "A Challenging Sequence." https://www.codewars.com/kumite/62eeaa7cf47ee90069a0164d?sel=62eeaa7cf47ee90069a0164d
