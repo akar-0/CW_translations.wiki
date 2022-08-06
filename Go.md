@@ -164,4 +164,5 @@
 * "Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate" https://www.codewars.com/kumite/62ed1958ee6f7f000fabff77?sel=62ed1958ee6f7f000fabff77
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
 * "Find the Longest Increasing or Decreasing Combination in an Array" https://www.codewars.com/kumite/62ee2dc8266d3b005cba5da3?sel=62ee2dc8266d3b005cba5da3
+* "The Primes as a Result of the Longest Consecutive Sum I " https://www.codewars.com/kumite/62ee55807290410016a0701b?sel=62ee55807290410016a0701b
 
