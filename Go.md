@@ -162,3 +162,4 @@
 * "Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate" https://www.codewars.com/kumite/62ed1958ee6f7f000fabff77?sel=62ed1958ee6f7f000fabff77
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
 * "Check a Curious Divisibility. (Brute force version)" https://www.codewars.com/kumite/62ee74132fd1f8c52faf927f?sel=62ee74132fd1f8c52faf927f
+* "The Sum of The First and The Last Prime Factor Make Chains of Numbers" https://www.codewars.com/kumite/62ee9514f47ee9003da01525?sel=62ee9514f47ee9003da01525
