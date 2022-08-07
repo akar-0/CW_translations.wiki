@@ -99,6 +99,7 @@
 * "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/62ef83c1f47ee9678aa02325?sel=62ef83c1f47ee9678aa02325
 * "Square into Squares. Protect trees!" https://www.codewars.com/kumite/62ef6ecd7290410063a08eb3?sel=62ef6ecd7290410063a08eb3
 * "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef886b7290410023a094f6?sel=62ef886b7290410023a094f6
+* "Special Multiples" https://www.codewars.com/kumite/62eff9902fd1f80023afd712?sel=62eff9902fd1f80023afd712
 
 
 ### Approved
