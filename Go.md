@@ -160,4 +160,3 @@
 * "16+18=214" https://www.codewars.com/kumite/62eb26134b883000302917fb?sel=62eb26134b883000302917fb
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
 * "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef99377290410016a097c5?sel=62ef99377290410016a097c5
-* "Get the Sum of Multiples of Triangular Numbers " https://www.codewars.com/kumite/62efb60adcde2e0024513891?sel=62efb60adcde2e0024513891
