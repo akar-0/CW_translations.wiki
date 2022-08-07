@@ -183,3 +183,4 @@
 * "The Sum of The First and The Last Prime Factor Make Chains of Numbers" https://www.codewars.com/kumite/62ee91853dad8d000fcc641e?sel=62ee91853dad8d000fcc641e
 * "Complete the table pattern" https://www.codewars.com/kumite/62ef59502fd1f80423af9f55?sel=62ef59502fd1f80423af9f55
 * "The Sum Of The Prime Factors Of a Number... What For?" https://www.codewars.com/kumite/62efa9607290410023a09a33?sel=62efa9607290410023a09a33
+* "Rearrangement of Numbers to Have The Minimum Divisible by a Given Factor" https://www.codewars.com/kumite/62efc01bf47ee9000ea039cd?sel=62efc01bf47ee9000ea039cd
