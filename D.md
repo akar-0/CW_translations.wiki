@@ -164,3 +164,4 @@
 * "Merge two sorted arrays into one" https://www.codewars.com/kumite/62eeb820f47ee90023a017dd?sel=62eeb820f47ee90023a017dd
 * "Multiples of Ten in a Sequence Which Values Climb Up" https://www.codewars.com/kumite/62ef43f6f47ee90069a025c8?sel=62ef43f6f47ee90069a025c8
 * "Sum and Rest the Number with its Reversed and See What Happens" https://www.codewars.com/kumite/62ef6b822fd1f80057afc2c3?sel=62ef6b822fd1f80057afc2c3
+* "The Sum Of The Prime Factors Of a Number... What For?" https://www.codewars.com/kumite/62efad162fd1f8005cafcc94?sel=62efad162fd1f8005cafcc94
