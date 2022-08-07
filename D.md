@@ -99,6 +99,7 @@
 * "Square into Squares. Protect trees!" https://www.codewars.com/kumite/62ef6ecd7290410063a08eb3?sel=62ef6ecd7290410063a08eb3
 * "Vowel Count" https://www.codewars.com/kumite/62efff8a729041e8f0a08688?sel=62efff8a729041e8f0a08688
 * "Bob's Short Forms" https://www.codewars.com/kumite/62f00822f47ee9d1ffa002de?sel=62f00822f47ee9d1ffa002de
+* "Find a Very Special Set Of Numbers In a Certain Range" https://www.codewars.com/kumite/62f00a2bf47ee9678aa0366f?sel=62f00a2bf47ee9678aa0366f
 
 
 ### Approved
