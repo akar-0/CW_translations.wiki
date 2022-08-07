@@ -96,6 +96,7 @@
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 * "Complete the table pattern" https://www.codewars.com/kumite/62ef61cb729041000ea08f79?sel=62ef61cb729041000ea08f79
+* "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/62ef83c1f47ee9678aa02325?sel=62ef83c1f47ee9678aa02325
 
 
 ### Approved
