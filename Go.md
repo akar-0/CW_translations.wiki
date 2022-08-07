@@ -160,3 +160,4 @@
 * "16+18=214" https://www.codewars.com/kumite/62eb26134b883000302917fb?sel=62eb26134b883000302917fb
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
 * "Sum and Rest the Number with its Reversed and See What Happens" https://www.codewars.com/kumite/62ef7bf1f47ee90023a02c7e?sel=62ef7bf1f47ee90023a02c7e
+* "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef99377290410016a097c5?sel=62ef99377290410016a097c5
