@@ -97,6 +97,8 @@
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 * "Complete the table pattern" https://www.codewars.com/kumite/62ef61cb729041000ea08f79?sel=62ef61cb729041000ea08f79
 * "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/62ef83c1f47ee9678aa02325?sel=62ef83c1f47ee9678aa02325
+* "Square into Squares. Protect trees!" https://www.codewars.com/kumite/62ef6ecd7290410063a08eb3?sel=62ef6ecd7290410063a08eb3
+* "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef886b7290410023a094f6?sel=62ef886b7290410023a094f6
 
 
 ### Approved
@@ -162,4 +164,3 @@
 * "Merge two sorted arrays into one" https://www.codewars.com/kumite/62eeb820f47ee90023a017dd?sel=62eeb820f47ee90023a017dd
 * "Multiples of Ten in a Sequence Which Values Climb Up" https://www.codewars.com/kumite/62ef43f6f47ee90069a025c8?sel=62ef43f6f47ee90069a025c8
 * "Sum and Rest the Number with its Reversed and See What Happens" https://www.codewars.com/kumite/62ef6b822fd1f80057afc2c3?sel=62ef6b822fd1f80057afc2c3
-* "Square into Squares. Protect trees!" https://www.codewars.com/kumite/62ef6ecd7290410063a08eb3?sel=62ef6ecd7290410063a08eb3
