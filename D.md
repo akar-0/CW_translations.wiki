@@ -96,10 +96,8 @@
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 * "Complete the table pattern" https://www.codewars.com/kumite/62ef61cb729041000ea08f79?sel=62ef61cb729041000ea08f79
-* "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/62ef83c1f47ee9678aa02325?sel=62ef83c1f47ee9678aa02325
 * "Square into Squares. Protect trees!" https://www.codewars.com/kumite/62ef6ecd7290410063a08eb3?sel=62ef6ecd7290410063a08eb3
-* "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef886b7290410023a094f6?sel=62ef886b7290410023a094f6
-* "Special Multiples" https://www.codewars.com/kumite/62eff9902fd1f80023afd712?sel=62eff9902fd1f80023afd712
+* "Vowel Count" https://www.codewars.com/kumite/62efff8a729041e8f0a08688?sel=62efff8a729041e8f0a08688
 
 
 ### Approved
@@ -166,3 +164,6 @@
 * "Multiples of Ten in a Sequence Which Values Climb Up" https://www.codewars.com/kumite/62ef43f6f47ee90069a025c8?sel=62ef43f6f47ee90069a025c8
 * "Sum and Rest the Number with its Reversed and See What Happens" https://www.codewars.com/kumite/62ef6b822fd1f80057afc2c3?sel=62ef6b822fd1f80057afc2c3
 * "The Sum Of The Prime Factors Of a Number... What For?" https://www.codewars.com/kumite/62efad162fd1f8005cafcc94?sel=62efad162fd1f8005cafcc94
+* "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/62ef83c1f47ee9678aa02325?sel=62ef83c1f47ee9678aa02325
+* "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef886b7290410023a094f6?sel=62ef886b7290410023a094f6
+* "Special Multiples" https://www.codewars.com/kumite/62eff9902fd1f80023afd712?sel=62eff9902fd1f80023afd712
