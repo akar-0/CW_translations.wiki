@@ -158,9 +158,5 @@
 * "Permute a Palindrome" https://www.codewars.com/kumite/62eaa5f1888e170017f37e1f?sel=62eaa5f1888e170017f37e1f
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eacb6f8f8ab400302a2d30?sel=62eacb6f8f8ab400302a2d30
 * "16+18=214" https://www.codewars.com/kumite/62eb26134b883000302917fb?sel=62eb26134b883000302917fb
-* "Which color is the brightest?" https://www.codewars.com/kumite/62ecd1ae70f3950058c3f19c?sel=62ecd1ae70f3950058c3f19c
-* "Sorting Arrays by the Amount of Perfect Squares that Each Element May Generate" https://www.codewars.com/kumite/62ed1958ee6f7f000fabff77?sel=62ed1958ee6f7f000fabff77
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
-* "Check a Curious Divisibility. (Brute force version)" https://www.codewars.com/kumite/62ee74132fd1f8c52faf927f?sel=62ee74132fd1f8c52faf927f
-* "The Sum of The First and The Last Prime Factor Make Chains of Numbers" https://www.codewars.com/kumite/62ee9514f47ee9003da01525?sel=62ee9514f47ee9003da01525
-* "A Challenging Sequence." https://www.codewars.com/kumite/62eeaa7cf47ee90069a0164d?sel=62eeaa7cf47ee90069a0164d
+* "Sum and Rest the Number with its Reversed and See What Happens" https://www.codewars.com/kumite/62ef7bf1f47ee90023a02c7e?sel=62ef7bf1f47ee90023a02c7e
