@@ -181,3 +181,4 @@
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea8e9e70f395002dc3abc0?sel=62ea8e9e70f395002dc3abc0
 * "Get the Sum of Multiples of Triangular Numbers " https://www.codewars.com/kumite/62ee87b7729041004fa076ab?sel=62ee87b7729041004fa076ab
 * "The Sum of The First and The Last Prime Factor Make Chains of Numbers" https://www.codewars.com/kumite/62ee91853dad8d000fcc641e?sel=62ee91853dad8d000fcc641e
+* "Complete the table pattern" https://www.codewars.com/kumite/62ef59502fd1f80423af9f55?sel=62ef59502fd1f80423af9f55
