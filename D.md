@@ -97,6 +97,7 @@
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
 * "Integer triangles" https://www.codewars.com/kumite/62eeaebe729041003da07c87?sel=62eeaebe729041003da07c87
 * "Merge two sorted arrays into one" https://www.codewars.com/kumite/62eeb820f47ee90023a017dd?sel=62eeb820f47ee90023a017dd
+* "Multiples of Ten in a Sequence Which Values Climb Up" https://www.codewars.com/kumite/62ef43f6f47ee90069a025c8?sel=62ef43f6f47ee90069a025c8
 
 
 ### Approved
