@@ -95,9 +95,7 @@
 * "Reversed Strings" https://www.codewars.com/kumite/62ebdb59d6f0ec004aba856d?sel=62ebdb59d6f0ec004aba856d
 * "Difference of 2" https://www.codewars.com/kumite/62ebfb21d6f0ec5f82ba7dab?sel=62ebfb21d6f0ec5f82ba7dab
 * "Find four numbers" https://www.codewars.com/kumite/62ec1e5a76db9d006545a5f2?sel=62ec22c6d6f0ec004aba8e50
-* "Integer triangles" https://www.codewars.com/kumite/62eeaebe729041003da07c87?sel=62eeaebe729041003da07c87
-* "Merge two sorted arrays into one" https://www.codewars.com/kumite/62eeb820f47ee90023a017dd?sel=62eeb820f47ee90023a017dd
-* "Multiples of Ten in a Sequence Which Values Climb Up" https://www.codewars.com/kumite/62ef43f6f47ee90069a025c8?sel=62ef43f6f47ee90069a025c8
+* "Complete the table pattern" https://www.codewars.com/kumite/62ef61cb729041000ea08f79?sel=62ef61cb729041000ea08f79
 
 
 ### Approved
@@ -159,3 +157,6 @@
 * "The Primes as a Result of the Longest Consecutive Sum I " https://www.codewars.com/kumite/62ee3b702fd1f8004aafa236?sel=62ee3b702fd1f8004aafa236
 * "Check a Curious Divisibility. (Brute force version)" https://www.codewars.com/kumite/62ee64cf2fd1f80016afa77b?sel=62ee64cf2fd1f80016afa77b
 * "The Sum of The First and The Last Prime Factor Make Chains of Numbers" https://www.codewars.com/kumite/62ee8e4448d49a002fac46e0?sel=62ee8e4448d49a002fac46e0
+* "Integer triangles" https://www.codewars.com/kumite/62eeaebe729041003da07c87?sel=62eeaebe729041003da07c87
+* "Merge two sorted arrays into one" https://www.codewars.com/kumite/62eeb820f47ee90023a017dd?sel=62eeb820f47ee90023a017dd
+* "Multiples of Ten in a Sequence Which Values Climb Up" https://www.codewars.com/kumite/62ef43f6f47ee90069a025c8?sel=62ef43f6f47ee90069a025c8
