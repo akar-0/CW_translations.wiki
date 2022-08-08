@@ -105,7 +105,6 @@
 * "Get number from string" https://www.codewars.com/kumite/62f0f5b1729041003da0c311?sel=62f0f5b1729041003da0c311
 * "Add Length" https://www.codewars.com/kumite/62f0fb83f47ee90069a05ff5?sel=62f0fb83f47ee90069a05ff5
 * "All unique" https://www.codewars.com/kumite/62f108e07290410063a0c1f3?sel=62f108e07290410063a0c1f3
-* "Find the odd int" https://www.codewars.com/kumite/62f14dddf47ee9d1ffa02d76?sel=62f14dddf47ee9d1ffa02d76
 
 
 ### Approved
@@ -177,3 +176,5 @@
 * "Special Multiples" https://www.codewars.com/kumite/62eff9902fd1f80023afd712?sel=62eff9902fd1f80023afd712
 * "Primitive Pythagorean Triples" https://www.codewars.com/kumite/62f09d5f2fd1f83ce1af9e53?sel=62f09d5f2fd1f83ce1af9e53
 * "Find a Very Special Set Of Numbers In a Certain Range" https://www.codewars.com/kumite/62f00a2bf47ee9678aa0366f?sel=62f00a2bf47ee9678aa0366f
+* "Find the odd int" https://www.codewars.com/kumite/62f14dddf47ee9d1ffa02d76?sel=62f14dddf47ee9d1ffa02d76
+
