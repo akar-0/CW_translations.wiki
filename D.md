@@ -102,6 +102,7 @@
 * "Find a Very Special Set Of Numbers In a Certain Range" https://www.codewars.com/kumite/62f00a2bf47ee9678aa0366f?sel=62f00a2bf47ee9678aa0366f
 * "Persistent Bugger." https://www.codewars.com/kumite/62f0137bf47ee90023a042ce?sel=62f0137bf47ee90023a042ce
 * "String repeat" https://www.codewars.com/kumite/62f08c082fd1f80016afe65a?sel=62f08c082fd1f80016afe65a
+* "Primitive Pythagorean Triples" https://www.codewars.com/kumite/62f09d5f2fd1f83ce1af9e53?sel=62f09d5f2fd1f83ce1af9e53
 
 
 ### Approved
