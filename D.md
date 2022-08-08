@@ -103,6 +103,7 @@
 * "Persistent Bugger." https://www.codewars.com/kumite/62f0137bf47ee90023a042ce?sel=62f0137bf47ee90023a042ce
 * "String repeat" https://www.codewars.com/kumite/62f08c082fd1f80016afe65a?sel=62f08c082fd1f80016afe65a
 * "Numbers that are a power of their sum of digits" https://www.codewars.com/kumite/62f0d736f47ee9d1ffa01bac?sel=62f0d736f47ee9d1ffa01bac
+* "Get number from string" https://www.codewars.com/kumite/62f0f5b1729041003da0c311?sel=62f0f5b1729041003da0c311
 
 
 ### Approved
