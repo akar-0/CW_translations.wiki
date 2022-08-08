@@ -102,7 +102,7 @@
 * "Find a Very Special Set Of Numbers In a Certain Range" https://www.codewars.com/kumite/62f00a2bf47ee9678aa0366f?sel=62f00a2bf47ee9678aa0366f
 * "Persistent Bugger." https://www.codewars.com/kumite/62f0137bf47ee90023a042ce?sel=62f0137bf47ee90023a042ce
 * "String repeat" https://www.codewars.com/kumite/62f08c082fd1f80016afe65a?sel=62f08c082fd1f80016afe65a
-* "Primitive Pythagorean Triples" https://www.codewars.com/kumite/62f09d5f2fd1f83ce1af9e53?sel=62f09d5f2fd1f83ce1af9e53
+* "Numbers that are a power of their sum of digits" https://www.codewars.com/kumite/62f0d736f47ee9d1ffa01bac?sel=62f0d736f47ee9d1ffa01bac
 
 
 ### Approved
@@ -172,3 +172,4 @@
 * "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/62ef83c1f47ee9678aa02325?sel=62ef83c1f47ee9678aa02325
 * "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef886b7290410023a094f6?sel=62ef886b7290410023a094f6
 * "Special Multiples" https://www.codewars.com/kumite/62eff9902fd1f80023afd712?sel=62eff9902fd1f80023afd712
+* "Primitive Pythagorean Triples" https://www.codewars.com/kumite/62f09d5f2fd1f83ce1af9e53?sel=62f09d5f2fd1f83ce1af9e53
