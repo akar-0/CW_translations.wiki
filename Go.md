@@ -7,7 +7,6 @@
 * "Merged String Checker" https://www.codewars.com/kumite/628bbe1885a2d5004a9da8d3?sel=628bbe1885a2d5004a9da8d3
 * "Bijective Binary" https://www.codewars.com/kumite/628c684fc5a3f30035e8dbdf?sel=628c684fc5a3f30035e8dbdf
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/628c9272c5a3f30028e8e146?sel=628c9272c5a3f30028e8e146
-* "Matrix Transpose" https://www.codewars.com/kumite/628cb9491174fd3cb14096ed?sel=628cb9491174fd3cb14096ed
 * "int32 to IPv4" https://www.codewars.com/kumite/628e43b8790b4a004b897345?sel=628e43b8790b4a004b897345
 * "Base -2" https://www.codewars.com/kumite/628e21082324190013cd8838?sel=628e21082324190013cd8838
 * "Rot13" https://www.codewars.com/kumite/628e4fa62324192cabcd8818?sel=628e4fa62324192cabcd8818
