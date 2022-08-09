@@ -108,6 +108,7 @@
 * "Matrix Determinant" https://www.codewars.com/kumite/62f1d7f91b9bfe004054b0bc?sel=62f1d7f91b9bfe004054b0bc
 * "get character from ASCII Value" https://www.codewars.com/kumite/62f24eec43471f0042e2d3cd?sel=62f24eec43471f0042e2d3cd
 * "Selecting Quotients From an Array" https://www.codewars.com/kumite/62f258a443471f001ee2d52b?sel=62f258a443471f001ee2d52b
+* "Who likes it?" https://www.codewars.com/kumite/62f26d44de5166005db5fcfb?sel=62f26d44de5166005db5fcfb
 
 
 ### Approved
