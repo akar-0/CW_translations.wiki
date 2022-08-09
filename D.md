@@ -110,6 +110,9 @@
 * "Who likes it?" https://www.codewars.com/kumite/62f26d44de5166005db5fcfb?sel=62f26d44de5166005db5fcfb
 * "Convert boolean values to strings 'Yes' or 'No'." https://www.codewars.com/kumite/62f283c5de5166004bb601a6?sel=62f283c5de5166004bb601a6
 * "Convert a Boolean to a String" https://www.codewars.com/kumite/62f2830fd3787e79d6f63d08?sel=62f2830fd3787e79d6f63d08
+* "Take the Derivative" https://www.codewars.com/kumite/62f28896a12b127467f62de4?sel=62f28896a12b127467f62de4
+
+
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
