@@ -112,7 +112,7 @@
 * "Convert a Boolean to a String" https://www.codewars.com/kumite/62f2830fd3787e79d6f63d08?sel=62f2830fd3787e79d6f63d08
 * "Check if two words are isomorphic to each other" https://www.codewars.com/kumite/62f2a4ffde51660026c4d556?sel=62f2a4ffde51660026c4d556
 * "The observed PIN" https://www.codewars.com/kumite/62f2bbf03ae4d0005792f927?sel=62f2bbf03ae4d0005792f927
-
+* "" 
 
 
 ### Approved
