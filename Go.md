@@ -24,14 +24,11 @@
 * "The observed PIN" https://www.codewars.com/kumite/62927bb11bd1bb8c8adafe63?sel=62927bb11bd1bb8c8adafe63
 * "Permutations" https://www.codewars.com/kumite/629287c838050ccf7cfb8c76?sel=629287c838050ccf7cfb8c76
 * "Pyramid Slide Down" https://www.codewars.com/kumite/629345c8eb816ec91e3b8d2a?sel=629345c8eb816ec91e3b8d2a
-* "Count the divisible numbers" https://www.codewars.com/kumite/62935864eb816eaef73b91da?sel=62935864eb816eaef73b91da
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/629391201bd1bb34cfdb06a3?sel=629391201bd1bb34cfdb06a3
 * "Narcissistic Numbers " https://www.codewars.com/kumite/6293cf3fa2c92a004722aa02?sel=6293cf3fa2c92a004722aa02
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a3ae983b3e00162817e3?sel=6294a3ae983b3e00162817e3
 * "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62939dfaeb816eaef73b9ba8?sel=62939dfaeb816eaef73b9ba8
 * "Shortest Knight Path" https://www.codewars.com/kumite/6295b150fc6365003d180ea5?sel=6295b8f1fc6365003d181009
-* "Factorial tail" https://www.codewars.com/kumite/629672e2d1dc45006a73dedc?sel=629672e2d1dc45006a73dedc
-* "Build Tower" https://www.codewars.com/kumite/62978e3f013f74004cfd0791?sel=62978e3f013f74004cfd0791
 * "Mystery Function" https://www.codewars.com/kumite/6297b8cf8f7e360049d4a7da?sel=6297b8cf8f7e360049d4a7da
 * "Differentiate a polynomial" https://www.codewars.com/kumite/62989548870df10cc179c821?sel=62989548870df10cc179c821
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/629b1ed6448d0b0377683b94?sel=629b1ed6448d0b0377683b94
