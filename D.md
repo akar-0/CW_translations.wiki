@@ -107,9 +107,9 @@
 * "All unique" https://www.codewars.com/kumite/62f108e07290410063a0c1f3?sel=62f108e07290410063a0c1f3
 * "Matrix Determinant" https://www.codewars.com/kumite/62f1d7f91b9bfe004054b0bc?sel=62f1d7f91b9bfe004054b0bc
 * "get character from ASCII Value" https://www.codewars.com/kumite/62f24eec43471f0042e2d3cd?sel=62f24eec43471f0042e2d3cd
-* "Selecting Quotients From an Array" https://www.codewars.com/kumite/62f258a443471f001ee2d52b?sel=62f258a443471f001ee2d52b
 * "Who likes it?" https://www.codewars.com/kumite/62f26d44de5166005db5fcfb?sel=62f26d44de5166005db5fcfb
-
+* "Convert boolean values to strings 'Yes' or 'No'." https://www.codewars.com/kumite/62f283c5de5166004bb601a6?sel=62f283c5de5166004bb601a6
+* "Convert a Boolean to a String" https://www.codewars.com/kumite/62f2830fd3787e79d6f63d08?sel=62f2830fd3787e79d6f63d08
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
@@ -183,4 +183,4 @@
 * "Find the odd int" https://www.codewars.com/kumite/62f14dddf47ee9d1ffa02d76?sel=62f14dddf47ee9d1ffa02d76
 * "Score From Permutations Of Combinations of an Integer" https://www.codewars.com/kumite/62f20a1b43471f0042e2c8c3?sel=62f20a1b43471f0042e2c8c3
 * "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/62f21771a12b12000ef63423?sel=62f21771a12b12000ef63423
-
+* "Selecting Quotients From an Array" https://www.codewars.com/kumite/62f258a443471f001ee2d52b?sel=62f258a443471f001ee2d52b
