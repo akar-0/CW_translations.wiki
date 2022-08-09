@@ -186,3 +186,4 @@
 * "Rearrangement of Numbers to Have The Minimum Divisible by a Given Factor" https://www.codewars.com/kumite/62efc01bf47ee9000ea039cd?sel=62efc01bf47ee9000ea039cd
 * "Numbers that are a power of their sum of digits" https://www.codewars.com/kumite/62f0b9d17290410023a0bae7?sel=62f0b9d17290410023a0bae7
 * "Score From Permutations Of Combinations of an Integer" https://www.codewars.com/kumite/62f155eef47ee90069a06cd2?sel=62f155eef47ee90069a06cd2
+* "Selecting Quotients From an Array" https://www.codewars.com/kumite/62f242a4a12b120030f63b44?sel=62f242a4a12b120030f63b44
