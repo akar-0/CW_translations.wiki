@@ -25,7 +25,6 @@
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/629391201bd1bb34cfdb06a3?sel=629391201bd1bb34cfdb06a3
 * "Narcissistic Numbers " https://www.codewars.com/kumite/6293cf3fa2c92a004722aa02?sel=6293cf3fa2c92a004722aa02
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a3ae983b3e00162817e3?sel=6294a3ae983b3e00162817e3
-* "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62939dfaeb816eaef73b9ba8?sel=62939dfaeb816eaef73b9ba8
 * "Shortest Knight Path" https://www.codewars.com/kumite/6295b150fc6365003d180ea5?sel=6295b8f1fc6365003d181009
 * "Mystery Function" https://www.codewars.com/kumite/6297b8cf8f7e360049d4a7da?sel=6297b8cf8f7e360049d4a7da
 * "Differentiate a polynomial" https://www.codewars.com/kumite/62989548870df10cc179c821?sel=62989548870df10cc179c821
@@ -36,7 +35,6 @@
 * "CSV representation of array" https://www.codewars.com/kumite/629e6cbcca718c0b5d6750f3?sel=629e6cbcca718c0b5d6750f3
 * "Rotate Array" https://www.codewars.com/kumite/629e845a24b9810c4c3b34fd?sel=629e845a24b9810c4c3b34fd
 * "Longest Palindromic Substring (Linear)" https://www.codewars.com/kumite/62a168df0d57ba0017de37f2?sel=62a168df0d57ba0017de37f2
-* "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62a1aa02afeead002c954549?sel=62a1aa02afeead002c954549
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/62a23e9db070a3001653b5cf?sel=62a23e9db070a3001653b5cf
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a4566a3abc8d003a965ce3?sel=62a4566a3abc8d003a965ce3
 * "Kids and candies" https://www.codewars.com/kumite/62a48f3e3abc8d377f965c1b?sel=62a48f3e3abc8d377f965c1b
