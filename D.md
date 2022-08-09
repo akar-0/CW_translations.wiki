@@ -179,4 +179,5 @@
 * "Find a Very Special Set Of Numbers In a Certain Range" https://www.codewars.com/kumite/62f00a2bf47ee9678aa0366f?sel=62f00a2bf47ee9678aa0366f
 * "Find the odd int" https://www.codewars.com/kumite/62f14dddf47ee9d1ffa02d76?sel=62f14dddf47ee9d1ffa02d76
 * "Score From Permutations Of Combinations of an Integer" https://www.codewars.com/kumite/62f20a1b43471f0042e2c8c3?sel=62f20a1b43471f0042e2c8c3
+* "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/62f21771a12b12000ef63423?sel=62f21771a12b12000ef63423
 
