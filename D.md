@@ -106,6 +106,7 @@
 * "Add Length" https://www.codewars.com/kumite/62f0fb83f47ee90069a05ff5?sel=62f0fb83f47ee90069a05ff5
 * "All unique" https://www.codewars.com/kumite/62f108e07290410063a0c1f3?sel=62f108e07290410063a0c1f3
 * "Matrix Determinant" https://www.codewars.com/kumite/62f1d7f91b9bfe004054b0bc?sel=62f1d7f91b9bfe004054b0bc
+* "get character from ASCII Value" https://www.codewars.com/kumite/62f24eec43471f0042e2d3cd?sel=62f24eec43471f0042e2d3cd
 
 
 ### Approved
