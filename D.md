@@ -112,7 +112,7 @@
 * "Convert a Boolean to a String" https://www.codewars.com/kumite/62f2830fd3787e79d6f63d08?sel=62f2830fd3787e79d6f63d08
 * "Take the Derivative" https://www.codewars.com/kumite/62f28896a12b127467f62de4?sel=62f28896a12b127467f62de4
 * "Even or Odd" https://www.codewars.com/kumite/62f28b97eb2533805de507b3?sel=62f28b97eb2533805de507b3
-* "The Supermarket Queue" https://www.codewars.com/kumite/62f28f19e81187006ad9cca1?sel=62f28f19e81187006ad9cca1
+* "Check if two words are isomorphic to each other" https://www.codewars.com/kumite/62f2a4ffde51660026c4d556?sel=62f2a4ffde51660026c4d556
 
 
 
@@ -189,3 +189,5 @@
 * "Score From Permutations Of Combinations of an Integer" https://www.codewars.com/kumite/62f20a1b43471f0042e2c8c3?sel=62f20a1b43471f0042e2c8c3
 * "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/62f21771a12b12000ef63423?sel=62f21771a12b12000ef63423
 * "Selecting Quotients From an Array" https://www.codewars.com/kumite/62f258a443471f001ee2d52b?sel=62f258a443471f001ee2d52b
+* "The Supermarket Queue" https://www.codewars.com/kumite/62f28f19e81187006ad9cca1?sel=62f28f19e81187006ad9cca1
+
