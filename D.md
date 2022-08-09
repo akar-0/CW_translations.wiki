@@ -112,6 +112,7 @@
 * "Convert a Boolean to a String" https://www.codewars.com/kumite/62f2830fd3787e79d6f63d08?sel=62f2830fd3787e79d6f63d08
 * "Take the Derivative" https://www.codewars.com/kumite/62f28896a12b127467f62de4?sel=62f28896a12b127467f62de4
 * "Even or Odd" https://www.codewars.com/kumite/62f28b97eb2533805de507b3?sel=62f28b97eb2533805de507b3
+* "The Supermarket Queue" https://www.codewars.com/kumite/62f28f19e81187006ad9cca1?sel=62f28f19e81187006ad9cca1
 
 
 
