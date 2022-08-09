@@ -158,7 +158,5 @@
 * "16+18=214" https://www.codewars.com/kumite/62eb26134b883000302917fb?sel=62eb26134b883000302917fb
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
 * "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef99377290410016a097c5?sel=62ef99377290410016a097c5
-* "Rearrangement of Numbers to Have The Minimum Divisible by a Given Factor" https://www.codewars.com/kumite/62efe207f47ee9d1ff9ffda6?sel=62efe207f47ee9d1ff9ffda6
-* "Primitive Pythagorean Triples" https://www.codewars.com/kumite/62f0dd1ddd427300235dba8a?sel=62f0dd1ddd427300235dba8a
 *  "Take the Derivative" https://www.codewars.com/kumite/62f289c4eb25338086e50786?sel=62f289c4eb25338086e50786
 * "Check if two words are isomorphic to each other" https://www.codewars.com/kumite/62f2ad8243471f003c654713?sel=62f2ad8243471f003c654713
