@@ -26,7 +26,6 @@
 * "Pyramid Slide Down" https://www.codewars.com/kumite/629345c8eb816ec91e3b8d2a?sel=629345c8eb816ec91e3b8d2a
 * "Count the divisible numbers" https://www.codewars.com/kumite/62935864eb816eaef73b91da?sel=62935864eb816eaef73b91da
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/629391201bd1bb34cfdb06a3?sel=629391201bd1bb34cfdb06a3
-* "The Supermarket Queue" https://www.codewars.com/kumite/6293c3a91bd1bb3549db1118?sel=6293c3a91bd1bb3549db1118
 * "Narcissistic Numbers " https://www.codewars.com/kumite/6293cf3fa2c92a004722aa02?sel=6293cf3fa2c92a004722aa02
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a3ae983b3e00162817e3?sel=6294a3ae983b3e00162817e3
 * "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62939dfaeb816eaef73b9ba8?sel=62939dfaeb816eaef73b9ba8
@@ -129,7 +128,6 @@
 * "Odd-Even String Sort" https://www.codewars.com/kumite/62da44f1153509bcca69d871?sel=62da44f1153509bcca69d871
 * "Is It Negative Zero (-0)?" https://www.codewars.com/kumite/62daf020f4ac96004704f535?sel=62daf020f4ac96004704f535
 * "What century is it?" https://www.codewars.com/kumite/62db8dfdf4ac96005f050837?sel=62db8dfdf4ac96005f050837
-* "Is the King in check ?" https://www.codewars.com/kumite/62dbb0fdf4ac96005f050c58?sel=62dbb0fdf4ac96005f050c58
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbe44db86e0700238b4854?sel=62dbe44db86e0700238b4854
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/62dbf4bdaa60a60014c8aaad?sel=62dbf4bdaa60a60014c8aaad
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62dc03bbb86e0700498b4b72?sel=62dc03bbb86e0700498b4b72
@@ -163,3 +161,4 @@
 * "Rearrangement of Numbers to Have The Minimum Divisible by a Given Factor" https://www.codewars.com/kumite/62efe207f47ee9d1ff9ffda6?sel=62efe207f47ee9d1ff9ffda6
 * "Primitive Pythagorean Triples" https://www.codewars.com/kumite/62f0dd1ddd427300235dba8a?sel=62f0dd1ddd427300235dba8a
 *  "Take the Derivative" https://www.codewars.com/kumite/62f289c4eb25338086e50786?sel=62f289c4eb25338086e50786
+* "Check if two words are isomorphic to each other" https://www.codewars.com/kumite/62f2ad8243471f003c654713?sel=62f2ad8243471f003c654713
