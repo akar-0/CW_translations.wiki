@@ -14,7 +14,6 @@
 * "Simple Pig Latin" https://www.codewars.com/kumite/628e6515513d4f0064e6b84f?sel=628e6515513d4f0064e6b84f
 * "count '9's from 1 to n" https://www.codewars.com/kumite/628e72c3790b4a0016897995?sel=628e72c3790b4a0016897995
 * "Valid Chess Moves" https://www.codewars.com/kumite/628ef968b10f2fc2cab5fad9?sel=628ef968b10f2fc2cab5fad9
-* "Count ones in a segment" https://www.codewars.com/kumite/629097fe1bd1bb8723f7f8d6?sel=629097fe1bd1bb8723f7f8d6
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290bd0358d87b17628c8aa3?sel=6290bd0358d87b17628c8aa3
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/6291f0d7eb816eb9573b84a3?sel=6291f0d7eb816eb9573b84a3
 * "What is between?" https://www.codewars.com/kumite/62921247eb816ec51e3b877c?sel=62921247eb816ec51e3b877c
