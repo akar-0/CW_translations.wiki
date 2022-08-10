@@ -152,4 +152,4 @@
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
 * "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef99377290410016a097c5?sel=62ef99377290410016a097c5
 * "Check if two words are isomorphic to each other" https://www.codewars.com/kumite/62f2ad8243471f003c654713?sel=62f2ad8243471f003c654713
-* "Give The Biggest Prime Factor And The Biggest Divisor Of A Number" https://www.codewars.com/kumite/62f3e3e5d83a24003754b8d9?sel=62f3e3e5d83a24003754b8d9
+* "Polynomials II: Coefficients In a List" https://www.codewars.com/kumite/62f40a76ee0c2f003f4a8d71?sel=62f40a76ee0c2f003f4a8d71
