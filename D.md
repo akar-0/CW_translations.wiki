@@ -116,6 +116,7 @@
 * "Matrix Transpose" https://www.codewars.com/kumite/62f377bdec164f0030c256f7?sel=62f377bdec164f0030c256f7
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/62f37bec3ae4d00063930dd1?sel=62f37bec3ae4d00063930dd1
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/62f38c32ec164f0016c25897?sel=62f38c32ec164f0016c25897
+* "Simple Fun #335: Two Programmers And Gold" https://www.codewars.com/kumite/62f3948643471f003c656298?sel=62f3948643471f003c656298
 
 
 ### Approved
