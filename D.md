@@ -114,6 +114,7 @@
 * "The observed PIN" https://www.codewars.com/kumite/62f2bbf03ae4d0005792f927?sel=62f2bbf03ae4d0005792f927
 * "count '9's from 1 to n" https://www.codewars.com/kumite/62f2c28ffdb8d800316751b0?sel=62f2c28ffdb8d800316751b0
 * "Matrix Transpose" https://www.codewars.com/kumite/62f377bdec164f0030c256f7?sel=62f377bdec164f0030c256f7
+* "Base64 Numeric Translator" https://www.codewars.com/kumite/62f37bec3ae4d00063930dd1?sel=62f37bec3ae4d00063930dd1
 
 
 ### Approved
