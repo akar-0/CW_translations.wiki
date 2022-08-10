@@ -179,11 +179,5 @@
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e94ea330e5dc003065f04c?sel=62e961e1c1268c003dbeac11
 * "Does my number look big in this?" https://www.codewars.com/kumite/62e98b0430e5dc003065f8ba?sel=62e98b0430e5dc003065f8ba
 * "Permute a Palindrome" https://www.codewars.com/kumite/62ea8e9e70f395002dc3abc0?sel=62ea8e9e70f395002dc3abc0
-* "Get the Sum of Multiples of Triangular Numbers " https://www.codewars.com/kumite/62ee87b7729041004fa076ab?sel=62ee87b7729041004fa076ab
-* "The Sum of The First and The Last Prime Factor Make Chains of Numbers" https://www.codewars.com/kumite/62ee91853dad8d000fcc641e?sel=62ee91853dad8d000fcc641e
 * "Complete the table pattern" https://www.codewars.com/kumite/62ef59502fd1f80423af9f55?sel=62ef59502fd1f80423af9f55
-* "The Sum Of The Prime Factors Of a Number... What For?" https://www.codewars.com/kumite/62efa9607290410023a09a33?sel=62efa9607290410023a09a33
-* "Rearrangement of Numbers to Have The Minimum Divisible by a Given Factor" https://www.codewars.com/kumite/62efc01bf47ee9000ea039cd?sel=62efc01bf47ee9000ea039cd
-* "Numbers that are a power of their sum of digits" https://www.codewars.com/kumite/62f0b9d17290410023a0bae7?sel=62f0b9d17290410023a0bae7
-* "Score From Permutations Of Combinations of an Integer" https://www.codewars.com/kumite/62f155eef47ee90069a06cd2?sel=62f155eef47ee90069a06cd2
-* "Selecting Quotients From an Array" https://www.codewars.com/kumite/62f242a4a12b120030f63b44?sel=62f242a4a12b120030f63b44
+* "Base64 Numeric Translator" https://www.codewars.com/kumite/62f3847cc1d813003e497ace?sel=62f3847cc1d813003e497ace
