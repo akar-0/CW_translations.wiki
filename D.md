@@ -115,6 +115,7 @@
 * "count '9's from 1 to n" https://www.codewars.com/kumite/62f2c28ffdb8d800316751b0?sel=62f2c28ffdb8d800316751b0
 * "Matrix Transpose" https://www.codewars.com/kumite/62f377bdec164f0030c256f7?sel=62f377bdec164f0030c256f7
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/62f37bec3ae4d00063930dd1?sel=62f37bec3ae4d00063930dd1
+* "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/62f38c32ec164f0016c25897?sel=62f38c32ec164f0016c25897
 
 
 ### Approved
