@@ -120,6 +120,7 @@
 * "Even numbers in an array" https://www.codewars.com/kumite/62f3a836c1d8130024497e8e?sel=62f3a836c1d8130024497e8e
 * "Count of positives / sum of negatives" https://www.codewars.com/kumite/62f3aec9b355920016f87064?sel=62f3aec9b355920016f87064
 * "Find Multiples of a Number" https://www.codewars.com/kumite/62f3c68e144a4d0032f192c4?sel=62f3c68e144a4d0032f192c4
+* "Hex to Decimal" https://www.codewars.com/kumite/62f3f695cd23e50024bc2135?sel=62f3f695cd23e50024bc2135
 
 
 ### Approved
