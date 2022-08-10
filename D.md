@@ -121,6 +121,7 @@
 * "Count of positives / sum of negatives" https://www.codewars.com/kumite/62f3aec9b355920016f87064?sel=62f3aec9b355920016f87064
 * "Find Multiples of a Number" https://www.codewars.com/kumite/62f3c68e144a4d0032f192c4?sel=62f3c68e144a4d0032f192c4
 * "Hex to Decimal" https://www.codewars.com/kumite/62f3f695cd23e50024bc2135?sel=62f3f695cd23e50024bc2135
+* "Polynomials II: Coefficients In a List" https://www.codewars.com/kumite/62f3fcc6d83a24003754bcb4?sel=62f3fcc6d83a24003754bcb4
 
 
 ### Approved
