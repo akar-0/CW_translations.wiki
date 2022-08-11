@@ -150,7 +150,4 @@
 * "Cryptanalysis Word Patterns" https://www.codewars.com/kumite/62eacb6f8f8ab400302a2d30?sel=62eacb6f8f8ab400302a2d30
 * "16+18=214" https://www.codewars.com/kumite/62eb26134b883000302917fb?sel=62eb26134b883000302917fb
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee15232fd1f8000eaf9d4e?sel=62ee15232fd1f8000eaf9d4e
-* "Take a Ten Minutes Walk" https://www.codewars.com/kumite/62ef99377290410016a097c5?sel=62ef99377290410016a097c5
 * "Check if two words are isomorphic to each other" https://www.codewars.com/kumite/62f2ad8243471f003c654713?sel=62f2ad8243471f003c654713
-* "Tracking Sums in a Process" https://www.codewars.com/kumite/62f53b28042b490065efa1a3?sel=62f53b28042b490065efa1a3
-* "Find Amount of Certain Combinations than its Sum of Elements Are Within a Given Range" https://www.codewars.com/kumite/62f55416e74e3d0037a68fb8?sel=62f55416e74e3d0037a68fb8
