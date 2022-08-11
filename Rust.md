@@ -182,3 +182,4 @@
 * "Complete the table pattern" https://www.codewars.com/kumite/62ef59502fd1f80423af9f55?sel=62ef59502fd1f80423af9f55
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/62f3847cc1d813003e497ace?sel=62f3847cc1d813003e497ace
 * "Smallest value of an array" https://www.codewars.com/kumite/62f41ea1125951000edfaf12?sel=62f41ea1125951000edfaf12
+* "Counting Rectangle Triangles " https://www.codewars.com/kumite/62f4e6ceb85a8a000e4641f0?sel=62f4e6ceb85a8a000e4641f0
