@@ -183,3 +183,4 @@
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/62f3847cc1d813003e497ace?sel=62f3847cc1d813003e497ace
 * "Smallest value of an array" https://www.codewars.com/kumite/62f41ea1125951000edfaf12?sel=62f41ea1125951000edfaf12
 * "Find Amount of Certain Combinations than its Sum of Elements Are Within a Given Range" https://www.codewars.com/kumite/62f550c2b85a8a0057465119?sel=62f550c2b85a8a0057465119
+* "Framed Reflection" https://www.codewars.com/kumite/62f55c7f042b496cf8ef8d8c?sel=62f55c7f042b496cf8ef8d8c
