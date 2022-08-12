@@ -127,6 +127,7 @@
 * "Tracking Sums in a Process" https://www.codewars.com/kumite/62f52791057edf005632496c?sel=62f52791057edf005632496c
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62f5f65179439c1339a63fea?sel=62f5f65179439c1339a63fea
 * "Largest Difference in Increasing Indexes" https://www.codewars.com/kumite/62f612752b8fd8001a126a53?sel=62f612752b8fd8001a126a53
+* "Array Mash" https://www.codewars.com/kumite/62f61dafab5b5b1b5e619ee5?sel=62f61dafab5b5b1b5e619ee5
 
 
 ### Approved
