@@ -125,6 +125,7 @@
 * "Smallest value of an array" https://www.codewars.com/kumite/62f41f6dcd23e51ab9bc24ba?sel=62f41f6dcd23e51ab9bc24ba
 * "Collatz Conjecture Length" https://www.codewars.com/kumite/62f4d2e0b85a8a0023463f0f?sel=62f4d2e0b85a8a0023463f0f
 * "Tracking Sums in a Process" https://www.codewars.com/kumite/62f52791057edf005632496c?sel=62f52791057edf005632496c
+* "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62f5f65179439c1339a63fea?sel=62f5f65179439c1339a63fea
 
 
 ### Approved
