@@ -128,6 +128,7 @@
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62f5f65179439c1339a63fea?sel=62f5f65179439c1339a63fea
 * "Largest Difference in Increasing Indexes" https://www.codewars.com/kumite/62f612752b8fd8001a126a53?sel=62f612752b8fd8001a126a53
 * "Array Mash" https://www.codewars.com/kumite/62f61dafab5b5b1b5e619ee5?sel=62f61dafab5b5b1b5e619ee5
+* "The Hashtag Generator" https://www.codewars.com/kumite/62f62694681e750017617779?sel=62f62694681e750017617779
 
 
 ### Approved
