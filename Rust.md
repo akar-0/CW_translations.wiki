@@ -157,7 +157,6 @@
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62da8e1046c944000ff57c0c?sel=62da8e1046c944000ff57c0c
 * "Pawn Promotion" https://www.codewars.com/kumite/62daa3e2f4ac96005f04ea21?sel=62daa3e2f4ac96005f04ea21
 * "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbcf47f4ac96001c050fc7?sel=62dbcf47f4ac96001c050fc7
-* "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62dc4263f4ac96004f051dfe?sel=62dc4263f4ac96004f051dfe
 * "Frog jumping" https://www.codewars.com/kumite/62de0b90f4ac96001c0551a7?sel=62de0b90f4ac96001c0551a7
 * "List Filtering" https://www.codewars.com/kumite/62de2ba7d80f150028492158?sel=62de2ba7d80f150028492158
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de86e6d6f8e60050d9441b?sel=62de86e6d6f8e60050d9441b
