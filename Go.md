@@ -125,7 +125,6 @@
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/62dbf4bdaa60a60014c8aaad?sel=62dbf4bdaa60a60014c8aaad
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62dc03bbb86e0700498b4b72?sel=62dc03bbb86e0700498b4b72
 * "Reverse list" https://www.codewars.com/kumite/62dc286ded71437251c8693f?sel=62dc286ded71437251c8693f
-* "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62dc460bf4ac96005f051e5f?sel=62dc460bf4ac96005f051e5f
 * "Wilson primes" https://www.codewars.com/kumite/62ddf5e61f708700258e9801?sel=62ddf5e61f708700258e9801
 * "Frog jumping" https://www.codewars.com/kumite/62de16b1aa60a6002ac8ed15?sel=62de16b1aa60a6002ac8ed15
 * "String -> N iterations -> String" https://www.codewars.com/kumite/62de3c3a7850d60022b12ee8?sel=62de3c3a7850d60022b12ee8
