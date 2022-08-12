@@ -207,4 +207,5 @@
 * "Selecting Quotients From an Array" https://www.codewars.com/kumite/62f258a443471f001ee2d52b?sel=62f258a443471f001ee2d52b
 * "The Supermarket Queue" https://www.codewars.com/kumite/62f28f19e81187006ad9cca1?sel=62f28f19e81187006ad9cca1
 * "Find The Parity Outlier" https://www.codewars.com/kumite/62f6359bc2d2c214908d9ab7?sel=62f6359bc2d2c214908d9ab7
+* "chmod calculator in octal." https://www.codewars.com/kumite/62f64656c2d2c213da8d9e11?sel=62f64656c2d2c213da8d9e11
 
