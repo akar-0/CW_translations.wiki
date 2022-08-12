@@ -131,6 +131,7 @@
 * "The Hashtag Generator" https://www.codewars.com/kumite/62f62694681e750017617779?sel=62f62694681e750017617779
 * "Packing your backpack" https://www.codewars.com/kumite/62f63eb72a9bef00525d60ff?sel=62f63eb72a9bef00525d60ff
 *"Sort My Textbooks" https://www.codewars.com/kata/5a07e5b7ffe75fd049000051
+* "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62f662f9681e750065618038?sel=62f662f9681e750065618038
 
 
 ### Approved
