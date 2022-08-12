@@ -132,7 +132,10 @@
 * "Packing your backpack" https://www.codewars.com/kumite/62f63eb72a9bef00525d60ff?sel=62f63eb72a9bef00525d60ff
 *"Sort My Textbooks" https://www.codewars.com/kata/5a07e5b7ffe75fd049000051
 * "ASCII Fun #1: X- Shape" https://www.codewars.com/kumite/62f662f9681e750065618038?sel=62f662f9681e750065618038
-
+*"Shortest Word" https://www.codewars.com/kumite/62f6768679439c135ea6563a?sel=62f6768679439c135ea6563a
+* "Find The Parity Outlier" https://www.codewars.com/kumite/62f6359bc2d2c214908d9ab7?sel=62f6359bc2d2c214908d9ab7
+* "chmod calculator in octal." https://www.codewars.com/kumite/62f64656c2d2c213da8d9e11?sel=62f64656c2d2c213da8d9e11
+* "Sort My Textbooks" https://www.codewars.com/kumite/62f65c60c2d2c2146b8da180?sel=62f65c60c2d2c2146b8da180
 
 ### Approved
 * "Don't give me five!" https://www.codewars.com/kumite/62dbfcc5aa60a6000ec8ac8e?sel=62dbfcc5aa60a6000ec8ac8e
@@ -208,7 +211,5 @@
 * "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/62f21771a12b12000ef63423?sel=62f21771a12b12000ef63423
 * "Selecting Quotients From an Array" https://www.codewars.com/kumite/62f258a443471f001ee2d52b?sel=62f258a443471f001ee2d52b
 * "The Supermarket Queue" https://www.codewars.com/kumite/62f28f19e81187006ad9cca1?sel=62f28f19e81187006ad9cca1
-* "Find The Parity Outlier" https://www.codewars.com/kumite/62f6359bc2d2c214908d9ab7?sel=62f6359bc2d2c214908d9ab7
-* "chmod calculator in octal." https://www.codewars.com/kumite/62f64656c2d2c213da8d9e11?sel=62f64656c2d2c213da8d9e11
-* "Sort My Textbooks" https://www.codewars.com/kumite/62f65c60c2d2c2146b8da180?sel=62f65c60c2d2c2146b8da180
+
 
