@@ -137,4 +137,4 @@
 * "chmod calculator in octal." https://www.codewars.com/kumite/62f64656c2d2c213da8d9e11?sel=62f64656c2d2c213da8d9e11
 * "Sort My Textbooks" https://www.codewars.com/kumite/62f65c60c2d2c2146b8da180?sel=62f65c60c2d2c2146b8da180
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee10b5729041000ea066ca?sel=62ee10b5729041000ea066ca
-* "How Many Numbers? II" https://www.codewars.com/kumite/62f6a64c79439c4856a64ed9?sel=62f6a64c79439c4856a64ed9
+* "Ratio of Bouncy Numbers" https://www.codewars.com/kumite/62f7fdce72884885243b34b5?sel=62f7fdce72884885243b34b5
