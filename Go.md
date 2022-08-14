@@ -151,4 +151,5 @@
 * "Check if two words are isomorphic to each other" https://www.codewars.com/kumite/62f2ad8243471f003c654713?sel=62f2ad8243471f003c654713
 * "Array Mash" https://www.codewars.com/kumite/62f62104c2d2c2146b8d97c1?sel=62f62104c2d2c2146b8d97c1
 * "Sort My Textbooks" https://www.codewars.com/kumite/62f65f4479439c4856a64581?sel=62f65f4479439c4856a64581
+* "Binomial Expansion" https://www.codewars.com/kumite/62f9394ed203fd000f3b8256?sel=62f9394ed203fd000f3b8256
 
