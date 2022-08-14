@@ -138,3 +138,4 @@
 * "Sort My Textbooks" https://www.codewars.com/kumite/62f65c60c2d2c2146b8da180?sel=62f65c60c2d2c2146b8da180
 * "Coefficients of the Quadratic Equation" https://www.codewars.com/kumite/62ee10b5729041000ea066ca?sel=62ee10b5729041000ea066ca
 * "Ratio of Bouncy Numbers" https://www.codewars.com/kumite/62f7fdce72884885243b34b5?sel=62f7fdce72884885243b34b5
+* "Binomial Expansion" https://www.codewars.com/kumite/62f908b22b022600570cee6c?sel=62f908b22b022600570cee6c
