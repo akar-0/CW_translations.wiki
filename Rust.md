@@ -185,4 +185,5 @@
 * "Framed Reflection" https://www.codewars.com/kumite/62f55c7f042b496cf8ef8d8c?sel=62f55c7f042b496cf8ef8d8c
 * "Array Mash" https://www.codewars.com/kumite/62f61a1fc2d2c214908d96dd?sel=62f61a1fc2d2c214908d96dd
 * "Sort My Textbooks" https://www.codewars.com/kumite/62f658a3c2d2c234c38d99b0?sel=62f658a3c2d2c234c38d99b0
+* "Binomial Expansion" https://www.codewars.com/kumite/62f91e72d203fd003d3b7ef2?sel=62f91e72d203fd003d3b7ef2
 
