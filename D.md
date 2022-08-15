@@ -146,5 +146,6 @@
 * "Sum of positive" https://www.codewars.com/kumite/62fa53bceb6d08001668d1ee?sel=62fa53bceb6d08001668d1ee
 * "Isograms" https://www.codewars.com/kumite/62fa562850013c006418768e?sel=62fa562850013c006418768e
 * "Complementary DNA" https://www.codewars.com/kumite/62fa5da5f96973f41629b3aa?sel=62fa5da5f96973f41629b3aa
+* "Opposite number" https://www.codewars.com/kumite/62fa6311d7736b7fd12d2b6a?sel=62fa6311d7736b7fd12d2b6a
 
 
