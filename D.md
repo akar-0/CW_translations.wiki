@@ -142,5 +142,6 @@
 * "Compute the Largest Sum of all Contiguous Subsequences" https://www.codewars.com/kumite/62fa3c39eb6d08003b68cdeb?sel=62fa3c39eb6d08003b68cdeb
 * "Square Every Digit" https://www.codewars.com/kumite/62fa48aef96973003429d265?sel=62fa48aef96973003429d265
 * "Get the Middle Character" https://www.codewars.com/kumite/62fa4d3df969737e2c29c464?sel=62fa4d3df969737e2c29c464
+* "You're a square!" https://www.codewars.com/kumite/62fa4fd9f96973001b29d63e?sel=62fa4fd9f96973001b29d63e
 
 
