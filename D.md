@@ -153,5 +153,6 @@
 * "Convert a Number to a String!" https://www.codewars.com/kumite/62fa6f0d7b8b314620a1c886?sel=62fa6f0d7b8b314620a1c886
 * "Sum of two lowest positive integers" https://www.codewars.com/kumite/62fa7236fd487e0016d79f1b?sel=62fa7236fd487e0016d79f1b
 * "Sum of a sequence" https://www.codewars.com/kumite/62faadecd7736b80302d3507?sel=62faadecd7736b80302d3507
+* "Contamination #1 -String-" https://www.codewars.com/kumite/62fab87b7b8b314620a1d128?sel=62fab87b7b8b314620a1d128
 
 
