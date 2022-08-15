@@ -10,7 +10,6 @@
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62de1dcef4ac9600140551ac?sel=62de1dcef4ac9600140551ac
 * "Count the divisors of a number" https://www.codewars.com/kumite/62de3328a7e5690016d151ae?sel=62de3328a7e5690016d151ae
 * "Going to zero or to infinity?" https://www.codewars.com/kumite/62de442c7850d60059b1302a?sel=62de442c7850d60059b1302a
-* "N-Parasitic Numbers Ending in N" https://www.codewars.com/kumite/62de53ffd6f8e60064d93f6e?sel=62de53ffd6f8e60064d93f6e
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de8fc7a7e5690044d15f42?sel=62de8fc7a7e5690044d15f42
 * "Snail" https://www.codewars.com/kumite/62deabdeb8dd31000eee569f?sel=62deabdeb8dd31000eee569f
 * "Frog jumping" https://www.codewars.com/kumite/62ded5eda7e5690028d1688e?sel=62ded5eda7e5690028d1688e
@@ -27,7 +26,6 @@
 * "Lowest base system" https://www.codewars.com/kumite/62e13be319d25c003b5c3a20?sel=62e13be319d25c003b5c3a20
 * "Shortest Knight Path" https://www.codewars.com/kumite/62e17b077c4a53000eacb48c?sel=62e17b077c4a53000eacb48c
 * "Next bigger number with the same digits" https://www.codewars.com/kumite/62e19bc419d25c00435c4593?sel=62e19bc419d25c00435c4593
-* "Next smaller number with the same digits" https://www.codewars.com/kumite/62e2399dc0d7a00be86878eb?sel=62e2399dc0d7a00be86878eb
 * ["Last digit of a huge number"](https://www.codewars.com/kumite/62e252c744134600415fd2fc?sel=62e252c744134600415fd2fc)
 * "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e25c6329618ae658bc1005?sel=62e25c6329618ae658bc1005
 * "Range Extraction" https://www.codewars.com/kumite/62e2962ac0d7a04c84687a94?sel=62e2962ac0d7a04c84687a94
