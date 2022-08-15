@@ -152,4 +152,5 @@
 * "Array Mash" https://www.codewars.com/kumite/62f62104c2d2c2146b8d97c1?sel=62f62104c2d2c2146b8d97c1
 * "Sort My Textbooks" https://www.codewars.com/kumite/62f65f4479439c4856a64581?sel=62f65f4479439c4856a64581
 * "Binomial Expansion" https://www.codewars.com/kumite/62f9394ed203fd000f3b8256?sel=62f9394ed203fd000f3b8256
+* "Compute the Largest Sum of all Contiguous Subsequences" https://www.codewars.com/kumite/62fa42d3d7736b503a2d2c58?sel=62fa42d3d7736b503a2d2c58
 
