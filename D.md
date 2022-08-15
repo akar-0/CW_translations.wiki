@@ -147,5 +147,6 @@
 * "Isograms" https://www.codewars.com/kumite/62fa562850013c006418768e?sel=62fa562850013c006418768e
 * "Complementary DNA" https://www.codewars.com/kumite/62fa5da5f96973f41629b3aa?sel=62fa5da5f96973f41629b3aa
 * "Opposite number" https://www.codewars.com/kumite/62fa6311d7736b7fd12d2b6a?sel=62fa6311d7736b7fd12d2b6a
+* "How many pages in a book?" https://www.codewars.com/kumite/62fa65ec50013cdc0f185e9e?sel=62fa65ec50013cdc0f185e9e
 
 
