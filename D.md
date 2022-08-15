@@ -141,3 +141,6 @@
 * "The Lift" https://www.codewars.com/kumite/62fa1644eb6d08003068c9f9?sel=62fa1644eb6d08003068c9f9
 * "Compute the Largest Sum of all Contiguous Subsequences" https://www.codewars.com/kumite/62fa3c39eb6d08003b68cdeb?sel=62fa3c39eb6d08003b68cdeb
 * "Square Every Digit" https://www.codewars.com/kumite/62fa48aef96973003429d265?sel=62fa48aef96973003429d265
+* "Get the Middle Character" https://www.codewars.com/kumite/62fa4d3df969737e2c29c464?sel=62fa4d3df969737e2c29c464
+
+
