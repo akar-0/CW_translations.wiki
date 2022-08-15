@@ -186,4 +186,5 @@
 * "Array Mash" https://www.codewars.com/kumite/62f61a1fc2d2c214908d96dd?sel=62f61a1fc2d2c214908d96dd
 * "Sort My Textbooks" https://www.codewars.com/kumite/62f658a3c2d2c234c38d99b0?sel=62f658a3c2d2c234c38d99b0
 * "Binomial Expansion" https://www.codewars.com/kumite/62f91e72d203fd003d3b7ef2?sel=62f91e72d203fd003d3b7ef2
+* "Sum of a sequence" https://www.codewars.com/kumite/62faac0fd7736b80102d360e?sel=62faac0fd7736b80102d360e
 
