@@ -143,5 +143,6 @@
 * "Square Every Digit" https://www.codewars.com/kumite/62fa48aef96973003429d265?sel=62fa48aef96973003429d265
 * "Get the Middle Character" https://www.codewars.com/kumite/62fa4d3df969737e2c29c464?sel=62fa4d3df969737e2c29c464
 * "You're a square!" https://www.codewars.com/kumite/62fa4fd9f96973001b29d63e?sel=62fa4fd9f96973001b29d63e
+* "Sum of positive" https://www.codewars.com/kumite/62fa53bceb6d08001668d1ee?sel=62fa53bceb6d08001668d1ee
 
 
