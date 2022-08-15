@@ -138,3 +138,4 @@
 * "Ratio of Bouncy Numbers" https://www.codewars.com/kumite/62f7fdce72884885243b34b5?sel=62f7fdce72884885243b34b5
 * "Binomial Expansion" https://www.codewars.com/kumite/62f908b22b022600570cee6c?sel=62f908b22b022600570cee6c
 * "Is the King in check ?" https://www.codewars.com/kumite/62f95479f96973006429b422?sel=62f95479f96973006429b422
+* "The Lift" https://www.codewars.com/kumite/62fa1644eb6d08003068c9f9?sel=62fa1644eb6d08003068c9f9
