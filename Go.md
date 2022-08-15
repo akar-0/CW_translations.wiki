@@ -155,3 +155,4 @@
 * "Compute the Largest Sum of all Contiguous Subsequences" https://www.codewars.com/kumite/62fa42d3d7736b503a2d2c58?sel=62fa42d3d7736b503a2d2c58
 * "How many pages in a book?" https://www.codewars.com/kumite/62fa676d50013cdbd4185ed7?sel=62fa676d50013cdbd4185ed7
 * "Sum of a sequence" https://www.codewars.com/kumite/62faaf1df96973fafd29bf39?sel=62faaf1df96973fafd29bf39
+* "Contamination #1 -String-" https://www.codewars.com/kumite/62fabed250013cdbef186a6b?sel=62fabed250013cdbef186a6b
