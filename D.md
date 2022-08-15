@@ -150,5 +150,6 @@
 * "How many pages in a book?" https://www.codewars.com/kumite/62fa65ec50013cdc0f185e9e?sel=62fa65ec50013cdc0f185e9e
 * "Credit Card Mask" https://www.codewars.com/kumite/62fa693ff96973fcb429b4ea?sel=62fa693ff96973fcb429b4ea
 * "Remove First and Last Character" https://www.codewars.com/kumite/62fa6c987b8b3146b9a1c7f9?sel=62fa6c987b8b3146b9a1c7f9
+* "Convert a Number to a String!" https://www.codewars.com/kumite/62fa6f0d7b8b314620a1c886?sel=62fa6f0d7b8b314620a1c886
 
 
