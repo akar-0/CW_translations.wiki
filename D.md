@@ -140,19 +140,11 @@
 * "Is the King in check ?" https://www.codewars.com/kumite/62f95479f96973006429b422?sel=62f95479f96973006429b422
 * "The Lift" https://www.codewars.com/kumite/62fa1644eb6d08003068c9f9?sel=62fa1644eb6d08003068c9f9
 * "Compute the Largest Sum of all Contiguous Subsequences" https://www.codewars.com/kumite/62fa3c39eb6d08003b68cdeb?sel=62fa3c39eb6d08003b68cdeb
-* "Square Every Digit" https://www.codewars.com/kumite/62fa48aef96973003429d265?sel=62fa48aef96973003429d265
 * "Get the Middle Character" https://www.codewars.com/kumite/62fa4d3df969737e2c29c464?sel=62fa4d3df969737e2c29c464
-* "You're a square!" https://www.codewars.com/kumite/62fa4fd9f96973001b29d63e?sel=62fa4fd9f96973001b29d63e
 * "Sum of positive" https://www.codewars.com/kumite/62fa53bceb6d08001668d1ee?sel=62fa53bceb6d08001668d1ee
 * "Isograms" https://www.codewars.com/kumite/62fa562850013c006418768e?sel=62fa562850013c006418768e
-* "Complementary DNA" https://www.codewars.com/kumite/62fa5da5f96973f41629b3aa?sel=62fa5da5f96973f41629b3aa
-* "Opposite number" https://www.codewars.com/kumite/62fa6311d7736b7fd12d2b6a?sel=62fa6311d7736b7fd12d2b6a
 * "How many pages in a book?" https://www.codewars.com/kumite/62fa65ec50013cdc0f185e9e?sel=62fa65ec50013cdc0f185e9e
-* "Credit Card Mask" https://www.codewars.com/kumite/62fa693ff96973fcb429b4ea?sel=62fa693ff96973fcb429b4ea
-* "Remove First and Last Character" https://www.codewars.com/kumite/62fa6c987b8b3146b9a1c7f9?sel=62fa6c987b8b3146b9a1c7f9
-* "Convert a Number to a String!" https://www.codewars.com/kumite/62fa6f0d7b8b314620a1c886?sel=62fa6f0d7b8b314620a1c886
 * "Sum of two lowest positive integers" https://www.codewars.com/kumite/62fa7236fd487e0016d79f1b?sel=62fa7236fd487e0016d79f1b
-* "Sum of a sequence" https://www.codewars.com/kumite/62faadecd7736b80302d3507?sel=62faadecd7736b80302d3507
 * "Contamination #1 -String-" https://www.codewars.com/kumite/62fab87b7b8b314620a1d128?sel=62fab87b7b8b314620a1d128
 
 
