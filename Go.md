@@ -154,4 +154,4 @@
 * "Binomial Expansion" https://www.codewars.com/kumite/62f9394ed203fd000f3b8256?sel=62f9394ed203fd000f3b8256
 * "Compute the Largest Sum of all Contiguous Subsequences" https://www.codewars.com/kumite/62fa42d3d7736b503a2d2c58?sel=62fa42d3d7736b503a2d2c58
 * "How many pages in a book?" https://www.codewars.com/kumite/62fa676d50013cdbd4185ed7?sel=62fa676d50013cdbd4185ed7
-* "Convert a Number to a String!" https://www.codewars.com/kumite/62fb1e68d89b8c001765292f?sel=62fb1e68d89b8c001765292f
+
