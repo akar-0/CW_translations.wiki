@@ -148,3 +148,4 @@
 * "Contamination #1 -String-" https://www.codewars.com/kumite/62fab87b7b8b314620a1d128?sel=62fab87b7b8b314620a1d128
 * "Sum of numbers" https://www.codewars.com/kumite/62fb478526e44c0057970b5a?sel=62fb478526e44c0057970b5a
 * "Ones and Zeros" https://www.codewars.com/kumite/62fb995db4e54c004ab912ba?sel=62fb995db4e54c004ab912ba
+* "Abbreviate a Two Word Name" https://www.codewars.com/kumite/62fbaa94d89b8c0031653e21?sel=62fbaa94d89b8c0031653e21
