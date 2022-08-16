@@ -150,3 +150,4 @@
 * "Ones and Zeros" https://www.codewars.com/kumite/62fb995db4e54c004ab912ba?sel=62fb995db4e54c004ab912ba
 * "Abbreviate a Two Word Name" https://www.codewars.com/kumite/62fbaa94d89b8c0031653e21?sel=62fbaa94d89b8c0031653e21
 * "Number of People in the Bus" https://www.codewars.com/kumite/62fbb0bbb4e54c952eb90483?sel=62fbb0bbb4e54c952eb90483
+* "Beginner Series #2 Clock" https://www.codewars.com/kumite/62fbb70f241b3475162d80d8?sel=62fbb70f241b3475162d80d8
