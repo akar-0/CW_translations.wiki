@@ -143,13 +143,11 @@
 * "Get the Middle Character" https://www.codewars.com/kumite/62fa4d3df969737e2c29c464?sel=62fa4d3df969737e2c29c464
 * "Sum of positive" https://www.codewars.com/kumite/62fa53bceb6d08001668d1ee?sel=62fa53bceb6d08001668d1ee
 * "Isograms" https://www.codewars.com/kumite/62fa562850013c006418768e?sel=62fa562850013c006418768e
-* "How many pages in a book?" https://www.codewars.com/kumite/62fa65ec50013cdc0f185e9e?sel=62fa65ec50013cdc0f185e9e
 * "Sum of two lowest positive integers" https://www.codewars.com/kumite/62fa7236fd487e0016d79f1b?sel=62fa7236fd487e0016d79f1b
 * "Contamination #1 -String-" https://www.codewars.com/kumite/62fab87b7b8b314620a1d128?sel=62fab87b7b8b314620a1d128
 * "Sum of numbers" https://www.codewars.com/kumite/62fb478526e44c0057970b5a?sel=62fb478526e44c0057970b5a
-* "Ones and Zeros" https://www.codewars.com/kumite/62fb995db4e54c004ab912ba?sel=62fb995db4e54c004ab912ba
 * "Abbreviate a Two Word Name" https://www.codewars.com/kumite/62fbaa94d89b8c0031653e21?sel=62fbaa94d89b8c0031653e21
 * "Number of People in the Bus" https://www.codewars.com/kumite/62fbb0bbb4e54c952eb90483?sel=62fbb0bbb4e54c952eb90483
 * "Beginner Series #2 Clock" https://www.codewars.com/kumite/62fbb70f241b3475162d80d8?sel=62fbb70f241b3475162d80d8
 * "Invert values" https://www.codewars.com/kumite/62fbb8bc241b3475b42d813b?sel=62fbb8bc241b3475b42d813b
-* "" https://www.codewars.com/kumite/62fbbc6fb4a9670031dde597?sel=62fbbc6fb4a9670031dde597
+* "Reversed sequence " https://www.codewars.com/kumite/62fbbc6fb4a9670031dde597?sel=62fbbc6fb4a9670031dde597
