@@ -152,3 +152,4 @@
 * "Number of People in the Bus" https://www.codewars.com/kumite/62fbb0bbb4e54c952eb90483?sel=62fbb0bbb4e54c952eb90483
 * "Beginner Series #2 Clock" https://www.codewars.com/kumite/62fbb70f241b3475162d80d8?sel=62fbb70f241b3475162d80d8
 * "Invert values" https://www.codewars.com/kumite/62fbb8bc241b3475b42d813b?sel=62fbb8bc241b3475b42d813b
+* "" https://www.codewars.com/kumite/62fbbc6fb4a9670031dde597?sel=62fbbc6fb4a9670031dde597
