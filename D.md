@@ -154,3 +154,4 @@
 * "MakeUpperCase" https://www.codewars.com/kumite/62fbbe9eb4e54ca139b90676?sel=62fbbe9eb4e54ca139b90676
 * "Find the missed number" https://www.codewars.com/kumite/62fbc6c726e44c973c970cfb?sel=62fbc6c726e44c973c970cfb
 * "Reverse words" https://www.codewars.com/kumite/62fc734d26e44c978b97229b?sel=62fc734d26e44c978b97229b
+* "Is the string uppercase?" https://www.codewars.com/kumite/62fce0b58cc8c9006497ed94?sel=62fce0b58cc8c9006497ed94
