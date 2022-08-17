@@ -156,3 +156,4 @@
 * "Reverse words" https://www.codewars.com/kumite/62fc734d26e44c978b97229b?sel=62fc734d26e44c978b97229b
 * "Is the string uppercase?" https://www.codewars.com/kumite/62fce0b58cc8c9006497ed94?sel=62fce0b58cc8c9006497ed94
 * "Powers of 2" https://www.codewars.com/kumite/62fd179473fd4b572311809e?sel=62fd179473fd4b572311809e
+* "Subtract the Sum" https://www.codewars.com/kumite/62fd20aeb4e54c9ff9b90d81?sel=62fd20aeb4e54c9ff9b90d81
