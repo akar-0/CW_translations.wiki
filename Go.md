@@ -153,6 +153,4 @@
 * "Sort My Textbooks" https://www.codewars.com/kumite/62f65f4479439c4856a64581?sel=62f65f4479439c4856a64581
 * "Binomial Expansion" https://www.codewars.com/kumite/62f9394ed203fd000f3b8256?sel=62f9394ed203fd000f3b8256
 * "Compute the Largest Sum of all Contiguous Subsequences" https://www.codewars.com/kumite/62fa42d3d7736b503a2d2c58?sel=62fa42d3d7736b503a2d2c58
-* "How many pages in a book?" https://www.codewars.com/kumite/62fa676d50013cdbd4185ed7?sel=62fa676d50013cdbd4185ed7
-* "Find the missed number" https://www.codewars.com/kumite/62fbe1fd3fa4dc021c2f16de?sel=62fbe1fd3fa4dc021c2f16de
-
+* "Ones and Zeros" https://www.codewars.com/kumite/62fc6ecbb4e54ca16eb91d52?sel=62fc6ecbb4e54ca16eb91d52
