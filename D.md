@@ -153,3 +153,4 @@
 * "Reversed sequence " https://www.codewars.com/kumite/62fbbc6fb4a9670031dde597?sel=62fbbc6fb4a9670031dde597
 * "MakeUpperCase" https://www.codewars.com/kumite/62fbbe9eb4e54ca139b90676?sel=62fbbe9eb4e54ca139b90676
 * "Find the missed number" https://www.codewars.com/kumite/62fbc6c726e44c973c970cfb?sel=62fbc6c726e44c973c970cfb
+* "Reverse words" https://www.codewars.com/kumite/62fc734d26e44c978b97229b?sel=62fc734d26e44c978b97229b
