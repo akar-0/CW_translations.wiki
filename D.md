@@ -160,3 +160,4 @@
 * "Simplifying multilinear polynomials" https://www.codewars.com/kumite/62fd2e6bb4e54c9fdab90e72?sel=62fd2e6bb4e54c9fdab90e72
 * "Car Number Plate Calculator" https://www.codewars.com/kumite/62fe124d211df8015cb5e5a8?sel=62fe124d211df8015cb5e5a8
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/62fe2ba626e44c000e175236?sel=62fe2ba626e44c000e175236
+* "Name Shuffler" https://www.codewars.com/kumite/62fe34e8b4e54c000e80a130?sel=62fe34e8b4e54c000e80a130
