@@ -162,3 +162,4 @@
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/62fe2ba626e44c000e175236?sel=62fe2ba626e44c000e175236
 * "Name Shuffler" https://www.codewars.com/kumite/62fe34e8b4e54c000e80a130?sel=62fe34e8b4e54c000e80a130
 * "Sum of pairs" https://www.codewars.com/kumite/62fe47dc8cc8c90024344448?sel=62fe47dc8cc8c90024344448
+* "Binary multiple of 3" https://www.codewars.com/kumite/62fe589b26e44c36a0174f7a?sel=62fe589b26e44c36a0174f7a
