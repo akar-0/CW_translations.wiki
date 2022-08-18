@@ -159,3 +159,4 @@
 * "Subtract the Sum" https://www.codewars.com/kumite/62fd20aeb4e54c9ff9b90d81?sel=62fd20aeb4e54c9ff9b90d81
 * "Simplifying multilinear polynomials" https://www.codewars.com/kumite/62fd2e6bb4e54c9fdab90e72?sel=62fd2e6bb4e54c9fdab90e72
 * "Car Number Plate Calculator" https://www.codewars.com/kumite/62fe124d211df8015cb5e5a8?sel=62fe124d211df8015cb5e5a8
+* "" https://www.codewars.com/kumite/62fe2ba626e44c000e175236?sel=62fe2ba626e44c000e175236
