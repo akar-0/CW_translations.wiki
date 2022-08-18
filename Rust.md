@@ -188,4 +188,4 @@
 * "Binomial Expansion" https://www.codewars.com/kumite/62f91e72d203fd003d3b7ef2?sel=62f91e72d203fd003d3b7ef2
 * "Find the missed number" https://www.codewars.com/kumite/62fbd5dbb4e54ca18fb90a59?sel=62fbd5dbb4e54ca18fb90a59
 * "Add Length" https://www.codewars.com/kumite/62fd28a27d267a6c8046be5b?sel=62fd28a27d267a6c8046be5b
-
+*  "Car Number Plate Calculator" https://www.codewars.com/kumite/62fe0e1360fee400699aef61?sel=62fe0e1360fee400699aef61
