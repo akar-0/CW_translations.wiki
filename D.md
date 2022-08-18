@@ -165,3 +165,6 @@
 * "Binary multiple of 3" https://www.codewars.com/kumite/62fe589b26e44c36a0174f7a?sel=62fe589b26e44c36a0174f7a
 * "Infix to Postfix Converter" https://www.codewars.com/kumite/62fe6279e476d101c1dbc3c1?sel=62fe6279e476d101c1dbc3c1
 * "Double Char" https://www.codewars.com/kumite/62fe8b9cb4e54c323c80a3a2?sel=62fe8b9cb4e54c323c80a3a2
+* "Binary Addition" https://www.codewars.com/kumite/62fe90018cc8c9326134438e?sel=62fe90018cc8c9326134438e
+
+
