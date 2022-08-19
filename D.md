@@ -167,5 +167,6 @@
 * "Remove the minimum" https://www.codewars.com/kumite/62fe952716c2a900160fdf35?sel=62fe952716c2a900160fdf35
 * "Find the stray number" https://www.codewars.com/kumite/62fe9c34211df8425cb5efad?sel=62fe9c34211df8425cb5efad
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62ff2c32211df8427eb5fb5f?sel=62ff2c32211df8427eb5fb5f
+* "Mystery Function" https://www.codewars.com/kumite/62ff3435211df800fcb604e1?sel=62ff3435211df800fcb604e1
 
 
