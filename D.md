@@ -172,5 +172,6 @@
 * "Least Common Multiple" https://www.codewars.com/kumite/62ffb646b4e54c000e943fcb?sel=62ffb646b4e54c000e943fcb
 * "Tetris Series #1 — Scoring System" https://www.codewars.com/kumite/62ffbf178298f30065a86d93?sel=62ffbf178298f30065a86d93
 * "Tetris Series #2 — Primitive Gameplay" https://www.codewars.com/kumite/62ffd9048cc8c900234ed2ce?sel=62ffd9048cc8c900234ed2ce
+* "Alphabet war - airstrike - letters massacre" https://www.codewars.com/kumite/62ffe75d8298f3003fa871fa?sel=62ffe75d8298f3003fa871fa
 
 
