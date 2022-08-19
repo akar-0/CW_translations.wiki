@@ -169,5 +169,6 @@
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62ff2c32211df8427eb5fb5f?sel=62ff2c32211df8427eb5fb5f
 * "Mystery Function" https://www.codewars.com/kumite/62ff3435211df800fcb604e1?sel=62ff3435211df800fcb604e1
 * "RGB To Hex Conversion" https://www.codewars.com/kumite/62ffa4e38cc8c900164ecbcd?sel=62ffa4e38cc8c900164ecbcd
+* "Least Common Multiple" https://www.codewars.com/kumite/62ffb646b4e54c000e943fcb?sel=62ffb646b4e54c000e943fcb
 
 
