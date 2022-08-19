@@ -168,5 +168,6 @@
 * "Binary Addition" https://www.codewars.com/kumite/62fe90018cc8c9326134438e?sel=62fe90018cc8c9326134438e
 * "Remove the minimum" https://www.codewars.com/kumite/62fe952716c2a900160fdf35?sel=62fe952716c2a900160fdf35
 * "Find the stray number" https://www.codewars.com/kumite/62fe9c34211df8425cb5efad?sel=62fe9c34211df8425cb5efad
+* "To square(root) or not to square(root)" https://www.codewars.com/kumite/62ff2c32211df8427eb5fb5f?sel=62ff2c32211df8427eb5fb5f
 
 
