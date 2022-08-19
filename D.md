@@ -171,5 +171,6 @@
 * "RGB To Hex Conversion" https://www.codewars.com/kumite/62ffa4e38cc8c900164ecbcd?sel=62ffa4e38cc8c900164ecbcd
 * "Least Common Multiple" https://www.codewars.com/kumite/62ffb646b4e54c000e943fcb?sel=62ffb646b4e54c000e943fcb
 * "Tetris Series #1 — Scoring System" https://www.codewars.com/kumite/62ffbf178298f30065a86d93?sel=62ffbf178298f30065a86d93
+* "Tetris Series #2 — Primitive Gameplay" https://www.codewars.com/kumite/62ffd9048cc8c900234ed2ce?sel=62ffd9048cc8c900234ed2ce
 
 
