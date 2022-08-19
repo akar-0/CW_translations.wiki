@@ -191,3 +191,4 @@
 *  "Car Number Plate Calculator" https://www.codewars.com/kumite/62fe0e1360fee400699aef61?sel=62fe0e1360fee400699aef61
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/62fe245f26e44c004a17514c?sel=62fe245f26e44c004a17514c
 * "Binary multiple of 3" https://www.codewars.com/kumite/62fe52d0e476d101c1dbc1e0?sel=62fe52d0e476d101c1dbc1e0
+* "Pete, the baker" https://www.codewars.com/kumite/62ff9dbe035f8d0030985801?sel=62ff9dbe035f8d0030985801
