@@ -173,5 +173,6 @@
 * "Tetris Series #1 — Scoring System" https://www.codewars.com/kumite/62ffbf178298f30065a86d93?sel=62ffbf178298f30065a86d93
 * "Tetris Series #2 — Primitive Gameplay" https://www.codewars.com/kumite/62ffd9048cc8c900234ed2ce?sel=62ffd9048cc8c900234ed2ce
 * "Alphabet war - airstrike - letters massacre" https://www.codewars.com/kumite/62ffe75d8298f3003fa871fa?sel=62ffe75d8298f3003fa871fa
+* "Sort array by string length" https://www.codewars.com/kumite/630002beb4e54c005794494c?sel=630002beb4e54c005794494c
 
 
