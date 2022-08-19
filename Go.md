@@ -156,4 +156,5 @@
 * "Ones and Zeros" https://www.codewars.com/kumite/62fc6ecbb4e54ca16eb91d52?sel=62fc6ecbb4e54ca16eb91d52
 * "Car Number Plate Calculator" https://www.codewars.com/kumite/62fe16118cc8c9000f343b80?sel=62fe16118cc8c9000f343b80
 * "Infix to Postfix Converter" https://www.codewars.com/kumite/62fe6d89b4e54c323c809f0b?sel=62fe6d89b4e54c323c809f0b
+* "Tetris Series #1 — Scoring System" https://www.codewars.com/kumite/62ffc3cd8298f31ce7a8699e?sel=62ffc3cd8298f31ce7a8699e
 
