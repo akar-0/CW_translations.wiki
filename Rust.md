@@ -194,3 +194,4 @@
 * "Pete, the baker" https://www.codewars.com/kumite/62ff9dbe035f8d0030985801?sel=62ff9dbe035f8d0030985801
 * "Tetris Series #1 — Scoring System" https://www.codewars.com/kumite/62ffbc5a211df8006a4b860f?sel=62ffbc5a211df8006a4b860f
 * "Alphabet war - airstrike - letters massacre" https://www.codewars.com/kumite/62ffed698cc8c900634ed536?sel=62ffed698cc8c900634ed536
+* "Sort array by string length" https://www.codewars.com/kumite/62fffcb98298f3005da87594?sel=62fffcb98298f3005da87594
