@@ -195,3 +195,4 @@
 * "Tetris Series #1 — Scoring System" https://www.codewars.com/kumite/62ffbc5a211df8006a4b860f?sel=62ffbc5a211df8006a4b860f
 * "Alphabet war - airstrike - letters massacre" https://www.codewars.com/kumite/62ffed698cc8c900634ed536?sel=62ffed698cc8c900634ed536
 * "Sort array by string length" https://www.codewars.com/kumite/62fffcb98298f3005da87594?sel=62fffcb98298f3005da87594
+* "Land perimeter" https://www.codewars.com/kumite/630081e4b4e54c005999be6d?sel=630081e4b4e54c005999be6d
