@@ -160,4 +160,5 @@
 * "Tetris Series #2 — Primitive Gameplay" https://www.codewars.com/kumite/62ffdfa02aaef90057f5fe23?sel=62ffdfa02aaef90057f5fe23
 * "Sort array by string length" https://www.codewars.com/kumite/63000569211df8000f4b90a2?sel=63000569211df8000f4b90a2
 * "Land perimeter" https://www.codewars.com/kumite/630095b18cc8c9be384ecc02?sel=630095b18cc8c9be384ecc02
+* "Collatz Conjecture Length" https://www.codewars.com/kumite/6300a432b4e54c004499c279?sel=6300a432b4e54c004499c279
 
