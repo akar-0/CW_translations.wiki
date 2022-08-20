@@ -1,14 +1,11 @@
 
 * "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62dc12a5ed71430023c86df7?sel=62dc12a5ed71430023c86df7
 * "Fun with binary numbers" https://www.codewars.com/kumite/62dce9abaa60a6a7c8c88674?sel=62dce9abaa60a6a7c8c88674
-* "Euler Totient Function" https://www.codewars.com/kumite/62dd0521aa60a60047c8cc74?sel=62dd0521aa60a60047c8cc74
-* "Number of trailing zeros of N!" https://www.codewars.com/kumite/62dd0d51aa60a60050c8c82c?sel=62dd0d51aa60a60050c8c82c
 * [Count ones in a segment](https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87)
 * "Can you really count divisors?" https://www.codewars.com/kumite/62dd4709f4ac96001c0537dc?sel=62dd4709f4ac96001c0537dc
 * "Make a spiral" https://www.codewars.com/kumite/62dd6cd6f4ac960014053c5d?sel=62dd6cd6f4ac960014053c5d
 * "Count ones in a segment" https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62de1dcef4ac9600140551ac?sel=62de1dcef4ac9600140551ac
-* "Count the divisors of a number" https://www.codewars.com/kumite/62de3328a7e5690016d151ae?sel=62de3328a7e5690016d151ae
 * "Going to zero or to infinity?" https://www.codewars.com/kumite/62de442c7850d60059b1302a?sel=62de442c7850d60059b1302a
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de8fc7a7e5690044d15f42?sel=62de8fc7a7e5690044d15f42
 * "Snail" https://www.codewars.com/kumite/62deabdeb8dd31000eee569f?sel=62deabdeb8dd31000eee569f
@@ -62,7 +59,6 @@
 * "Your order, please" https://www.codewars.com/kumite/62e7a2da323f445648544f1d?sel=62e7a2da323f445648544f1d
 * "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/62e7ad5916d2d683717ade8c?sel=62e7ad5916d2d683717ade8c
 * "Sum of Digits / Digital Root" https://www.codewars.com/kumite/62e7bc769db63ba75ff3ee92?sel=62e7bc769db63ba75ff3ee92
-* "Least Larger" https://www.codewars.com/kumite/62e7c5239db63b6638f3d74c?sel=62e7c5239db63b6638f3d74c
 * "Are the numbers in order?" https://www.codewars.com/kumite/62e80dce16d2d6532d7ad330?sel=62e80dce16d2d6532d7ad330
 * "String incrementer" https://www.codewars.com/kumite/62e818828e990b005f613442?sel=62e818828e990b005f613442
 * "Least Larger" https://www.codewars.com/kumite/62e7c5239db63b6638f3d74c?sel=62e7c5239db63b6638f3d74c
@@ -99,15 +95,12 @@
 * "Bob's Short Forms" https://www.codewars.com/kumite/62f00822f47ee9d1ffa002de?sel=62f00822f47ee9d1ffa002de
 * "Persistent Bugger." https://www.codewars.com/kumite/62f0137bf47ee90023a042ce?sel=62f0137bf47ee90023a042ce
 * "String repeat" https://www.codewars.com/kumite/62f08c082fd1f80016afe65a?sel=62f08c082fd1f80016afe65a
-* "Numbers that are a power of their sum of digits" https://www.codewars.com/kumite/62f0d736f47ee9d1ffa01bac?sel=62f0d736f47ee9d1ffa01bac
 * "Get number from string" https://www.codewars.com/kumite/62f0f5b1729041003da0c311?sel=62f0f5b1729041003da0c311
 * "Add Length" https://www.codewars.com/kumite/62f0fb83f47ee90069a05ff5?sel=62f0fb83f47ee90069a05ff5
 * "All unique" https://www.codewars.com/kumite/62f108e07290410063a0c1f3?sel=62f108e07290410063a0c1f3
 * "Matrix Determinant" https://www.codewars.com/kumite/62f1d7f91b9bfe004054b0bc?sel=62f1d7f91b9bfe004054b0bc
 * "get character from ASCII Value" https://www.codewars.com/kumite/62f24eec43471f0042e2d3cd?sel=62f24eec43471f0042e2d3cd
 * "Who likes it?" https://www.codewars.com/kumite/62f26d44de5166005db5fcfb?sel=62f26d44de5166005db5fcfb
-* "Convert boolean values to strings 'Yes' or 'No'." https://www.codewars.com/kumite/62f283c5de5166004bb601a6?sel=62f283c5de5166004bb601a6
-* "Convert a Boolean to a String" https://www.codewars.com/kumite/62f2830fd3787e79d6f63d08?sel=62f2830fd3787e79d6f63d08
 * "Check if two words are isomorphic to each other" https://www.codewars.com/kumite/62f2a4ffde51660026c4d556?sel=62f2a4ffde51660026c4d556
 * "The observed PIN" https://www.codewars.com/kumite/62f2bbf03ae4d0005792f927?sel=62f2bbf03ae4d0005792f927
 * "count '9's from 1 to n" https://www.codewars.com/kumite/62f2c28ffdb8d800316751b0?sel=62f2c28ffdb8d800316751b0
@@ -141,26 +134,20 @@
 * "The Lift" https://www.codewars.com/kumite/62fa1644eb6d08003068c9f9?sel=62fa1644eb6d08003068c9f9
 * "Compute the Largest Sum of all Contiguous Subsequences" https://www.codewars.com/kumite/62fa3c39eb6d08003b68cdeb?sel=62fa3c39eb6d08003b68cdeb
 * "Get the Middle Character" https://www.codewars.com/kumite/62fa4d3df969737e2c29c464?sel=62fa4d3df969737e2c29c464
-* "Sum of positive" https://www.codewars.com/kumite/62fa53bceb6d08001668d1ee?sel=62fa53bceb6d08001668d1ee
 * "Isograms" https://www.codewars.com/kumite/62fa562850013c006418768e?sel=62fa562850013c006418768e
 * "Sum of two lowest positive integers" https://www.codewars.com/kumite/62fa7236fd487e0016d79f1b?sel=62fa7236fd487e0016d79f1b
-* "Contamination #1 -String-" https://www.codewars.com/kumite/62fab87b7b8b314620a1d128?sel=62fab87b7b8b314620a1d128
 * "Sum of numbers" https://www.codewars.com/kumite/62fb478526e44c0057970b5a?sel=62fb478526e44c0057970b5a
-* "Abbreviate a Two Word Name" https://www.codewars.com/kumite/62fbaa94d89b8c0031653e21?sel=62fbaa94d89b8c0031653e21
 * "Number of People in the Bus" https://www.codewars.com/kumite/62fbb0bbb4e54c952eb90483?sel=62fbb0bbb4e54c952eb90483
 * "Beginner Series #2 Clock" https://www.codewars.com/kumite/62fbb70f241b3475162d80d8?sel=62fbb70f241b3475162d80d8
 * "Invert values" https://www.codewars.com/kumite/62fbb8bc241b3475b42d813b?sel=62fbb8bc241b3475b42d813b
 * "Reversed sequence " https://www.codewars.com/kumite/62fbbc6fb4a9670031dde597?sel=62fbbc6fb4a9670031dde597
 * "MakeUpperCase" https://www.codewars.com/kumite/62fbbe9eb4e54ca139b90676?sel=62fbbe9eb4e54ca139b90676
-* "Find the missed number" https://www.codewars.com/kumite/62fbc6c726e44c973c970cfb?sel=62fbc6c726e44c973c970cfb
 * "Reverse words" https://www.codewars.com/kumite/62fc734d26e44c978b97229b?sel=62fc734d26e44c978b97229b
 * "Is the string uppercase?" https://www.codewars.com/kumite/62fce0b58cc8c9006497ed94?sel=62fce0b58cc8c9006497ed94
 * "Powers of 2" https://www.codewars.com/kumite/62fd179473fd4b572311809e?sel=62fd179473fd4b572311809e
 * "Subtract the Sum" https://www.codewars.com/kumite/62fd20aeb4e54c9ff9b90d81?sel=62fd20aeb4e54c9ff9b90d81
 * "Simplifying multilinear polynomials" https://www.codewars.com/kumite/62fd2e6bb4e54c9fdab90e72?sel=62fd2e6bb4e54c9fdab90e72
-* "Car Number Plate Calculator" https://www.codewars.com/kumite/62fe124d211df8015cb5e5a8?sel=62fe124d211df8015cb5e5a8
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/62fe2ba626e44c000e175236?sel=62fe2ba626e44c000e175236
-* "Name Shuffler" https://www.codewars.com/kumite/62fe34e8b4e54c000e80a130?sel=62fe34e8b4e54c000e80a130
 * "Sum of pairs" https://www.codewars.com/kumite/62fe47dc8cc8c90024344448?sel=62fe47dc8cc8c90024344448
 * "Binary multiple of 3" https://www.codewars.com/kumite/62fe589b26e44c36a0174f7a?sel=62fe589b26e44c36a0174f7a
 * "Infix to Postfix Converter" https://www.codewars.com/kumite/62fe6279e476d101c1dbc3c1?sel=62fe6279e476d101c1dbc3c1
@@ -176,7 +163,6 @@
 *"Round up to the next multiple of 5" https://www.codewars.com/kumite/63007e068cc8c98f1f4ecefe?sel=63007e068cc8c98f1f4ecefe
 * "Land perimeter" https://www.codewars.com/kumite/63008c128cc8c9003d4ee919?sel=63008c128cc8c9003d4ee919
 * "Barista problem" https://www.codewars.com/kumite/6300ad238cc8c900634eeb2e?sel=6300ad238cc8c900634eeb2e
-* "Barista Manager" https://www.codewars.com/kumite/6300b2996562e90024e140f2?sel=6300b2996562e90024e140f2
 * "String tops" https://www.codewars.com/kumite/6300bdda0069ee0674790dd2?sel=6300bdda0069ee0674790dd2
 * "Message from Aliens" https://www.codewars.com/kumite/6300c5e1acfb8d00285bb19a?sel=6300c5e1acfb8d00285bb19a
 
