@@ -197,3 +197,4 @@
 * "Sort array by string length" https://www.codewars.com/kumite/62fffcb98298f3005da87594?sel=62fffcb98298f3005da87594
 * "Land perimeter" https://www.codewars.com/kumite/630081e4b4e54c005999be6d?sel=630081e4b4e54c005999be6d
 * "Last digits of N^2 == N" https://www.codewars.com/kumite/62fe7ed716c2a900230fdbb1?sel=62fe7ed716c2a900230fdbb1
+* "String tops" https://www.codewars.com/kumite/6300b956b4e54c0065c3f340?sel=6300b956b4e54c0065c3f340
