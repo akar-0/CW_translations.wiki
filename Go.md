@@ -162,4 +162,5 @@
 * "Land perimeter" https://www.codewars.com/kumite/630095b18cc8c9be384ecc02?sel=630095b18cc8c9be384ecc02
 * "Collatz Conjecture Length" https://www.codewars.com/kumite/6300a432b4e54c004499c279?sel=6300a432b4e54c004499c279
 * "String tops" https://www.codewars.com/kumite/6300c1f9517b110800f24c4c?sel=6300c1f9517b110800f24c4c
+* "Simple Fun #176: Reverse Letter" https://www.codewars.com/kumite/630113098cc8c92d1deeaacf?sel=630113098cc8c92d1deeaacf
 
