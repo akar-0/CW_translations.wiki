@@ -170,4 +170,5 @@
 * "Sum of all the multiples of 3 or 5" https://www.codewars.com/kumite/63010a44acfb8d35b95bb46a?sel=63010a44acfb8d35b95bb46a
 * "Simple Fun #176: Reverse Letter" https://www.codewars.com/kumite/63011030517b113d00f24fa6?sel=63011030517b113d00f24fa6
 * "Flatten and sort an array" https://www.codewars.com/kumite/63011c24316cce0042043c0d?sel=63011c24316cce0042043c0d
+* "Maximum Product " https://www.codewars.com/kumite/630122cb0069ee3cb8791463?sel=630122cb0069ee3cb8791463
 
