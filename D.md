@@ -166,5 +166,6 @@
 * "String tops" https://www.codewars.com/kumite/6300bdda0069ee0674790dd2?sel=6300bdda0069ee0674790dd2
 * "Message from Aliens" https://www.codewars.com/kumite/6300c5e1acfb8d00285bb19a?sel=6300c5e1acfb8d00285bb19a
 * "Small enough? - Beginner" https://www.codewars.com/kumite/6300e800517b110873f25111?sel=6300e800517b110873f25111
+* "Maximum Multiple" https://www.codewars.com/kumite/6300ed5b8cc8c92dd7eea4cf?sel=6300ed5b8cc8c92dd7eea4cf
 
 
