@@ -176,4 +176,5 @@
 *"Round up to the next multiple of 5" https://www.codewars.com/kumite/63007e068cc8c98f1f4ecefe?sel=63007e068cc8c98f1f4ecefe
 * "Land perimeter" https://www.codewars.com/kumite/63008c128cc8c9003d4ee919?sel=63008c128cc8c9003d4ee919
 * "Barista problem" https://www.codewars.com/kumite/6300ad238cc8c900634eeb2e?sel=6300ad238cc8c900634eeb2e
+* "Barista Manager" https://www.codewars.com/kumite/6300b2996562e90024e140f2?sel=6300b2996562e90024e140f2
 
