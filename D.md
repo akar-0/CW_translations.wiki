@@ -177,4 +177,6 @@
 * "Land perimeter" https://www.codewars.com/kumite/63008c128cc8c9003d4ee919?sel=63008c128cc8c9003d4ee919
 * "Barista problem" https://www.codewars.com/kumite/6300ad238cc8c900634eeb2e?sel=6300ad238cc8c900634eeb2e
 * "Barista Manager" https://www.codewars.com/kumite/6300b2996562e90024e140f2?sel=6300b2996562e90024e140f2
+* "String tops" https://www.codewars.com/kumite/6300bdda0069ee0674790dd2?sel=6300bdda0069ee0674790dd2
+
 
