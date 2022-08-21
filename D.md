@@ -172,4 +172,5 @@
 * "Palindrome chain length" https://www.codewars.com/kumite/6301ed9bacfb8d36245bcd66?sel=6301ed9bacfb8d36245bcd66
 * "City Swim - 2D (TowerFlood And PlainFlood) (Python)" https://www.codewars.com/kumite/63022ad68cc8c90036f7337c?sel=63022ad68cc8c90036f7337c
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/6302359660364f02b598c50b?sel=6302359660364f02b598c50b
+* "Basic DeNico" https://www.codewars.com/kumite/63025ac0fedd54000e8da37e?sel=63025ac0fedd54000e8da37e
 
