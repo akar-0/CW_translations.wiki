@@ -171,4 +171,5 @@
 * "Simple Fun #176: Reverse Letter" https://www.codewars.com/kumite/63011030517b113d00f24fa6?sel=63011030517b113d00f24fa6
 * "Flatten and sort an array" https://www.codewars.com/kumite/63011c24316cce0042043c0d?sel=63011c24316cce0042043c0d
 * "Maximum Product " https://www.codewars.com/kumite/630122cb0069ee3cb8791463?sel=630122cb0069ee3cb8791463
+* "Mexican Wave" https://www.codewars.com/kumite/6301d94eacfb8d35c65bcae6?sel=6301d94eacfb8d35c65bcae6
 
