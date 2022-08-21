@@ -171,4 +171,5 @@
 * "Mexican Wave" https://www.codewars.com/kumite/6301d94eacfb8d35c65bcae6?sel=6301d94eacfb8d35c65bcae6
 * "Palindrome chain length" https://www.codewars.com/kumite/6301ed9bacfb8d36245bcd66?sel=6301ed9bacfb8d36245bcd66
 * "Bubblesort Once" https://www.codewars.com/kumite/630217d5fec38900177cc261?sel=630217d5fec38900177cc261
+* "City Swim - 2D (TowerFlood And PlainFlood) (Python)" https://www.codewars.com/kumite/63022ad68cc8c90036f7337c?sel=63022ad68cc8c90036f7337c
 
