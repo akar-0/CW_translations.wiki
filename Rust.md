@@ -75,7 +75,6 @@
 * "Largest Elements" https://www.codewars.com/kumite/62aea05968641900554627e5?sel=62aea05968641900554627e5
 * "Head, Tail, Init and Last" https://www.codewars.com/kumite/62aeaeec032cd20062e9799e?sel=62aeaeec032cd20062e9799e
 * "Building Spheres" https://www.codewars.com/kumite/62aeb432af04a7000fe57621?sel=62aeb432af04a7000fe57621
-* "Building blocks" https://www.codewars.com/kumite/62aec93e032cd2001fe97c45?sel=62aec93e032cd2001fe97c45
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62af0586032cd20016e9850e?sel=62af0586032cd20016e9850e
 * "Sort with a sorting array" https://www.codewars.com/kumite/62af162c032cd20062e985ee?sel=62af162c032cd20062e985ee
 * "Merge two sorted arrays into one" https://www.codewars.com/kumite/62af5db1032cd20058e99113?sel=62af5db1032cd20058e99113
@@ -200,3 +199,4 @@
 * "String tops" https://www.codewars.com/kumite/6300b956b4e54c0065c3f340?sel=6300b956b4e54c0065c3f340
 * "Palindrome chain length" https://www.codewars.com/kumite/6301e3afacfb8d00645bd177?sel=6301e3afacfb8d00645bd177
 * "Search The 0 Sums Combinations in an Array" https://www.codewars.com/kumite/6301fb93acfb8d36245bcfe0?sel=6301fb93acfb8d36245bcfe0
+* "Bubblesort Once" https://www.codewars.com/kumite/63021ac2acfb8d00285b4cec?sel=63021ac2acfb8d00285b4cec
