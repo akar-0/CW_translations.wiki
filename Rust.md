@@ -199,3 +199,4 @@
 * "Last digits of N^2 == N" https://www.codewars.com/kumite/62fe7ed716c2a900230fdbb1?sel=62fe7ed716c2a900230fdbb1
 * "String tops" https://www.codewars.com/kumite/6300b956b4e54c0065c3f340?sel=6300b956b4e54c0065c3f340
 * "Palindrome chain length" https://www.codewars.com/kumite/6301e3afacfb8d00645bd177?sel=6301e3afacfb8d00645bd177
+* "Search The 0 Sums Combinations in an Array" https://www.codewars.com/kumite/6301fb93acfb8d36245bcfe0?sel=6301fb93acfb8d36245bcfe0
