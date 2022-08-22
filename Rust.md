@@ -193,3 +193,4 @@
 * "Palindrome chain length" https://www.codewars.com/kumite/6301e3afacfb8d00645bd177?sel=6301e3afacfb8d00645bd177
 * "Hamster me" https://www.codewars.com/kumite/63035ab135735b05ab35974d?sel=63035ab135735b05ab35974d
 * "Basic Nico variation" https://www.codewars.com/kumite/63037697fedd5400303f7df8?sel=63037697fedd5400303f7df8
+* "Alphabet war - Wo lo loooooo priests join the war" https://www.codewars.com/kumite/630394f7986f62005c401033?sel=630394f7986f62005c401033
