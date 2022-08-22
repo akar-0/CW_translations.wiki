@@ -58,7 +58,6 @@
 * "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/62a966db62eb97000ee66f34?sel=62a966db62eb97000ee66f34
 * "Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? " https://www.codewars.com/kumite/62aaba1a89f157001662ab5e?sel=62aaba1a89f157001662ab5e
 * "Make A Window" https://www.codewars.com/kumite/62ad57a63809a40039982021?sel=62ad57a63809a40039982021
-* "The Hunger Games - Zoo Disaster!" https://www.codewars.com/kumite/62adf190cb69a449722ecbcb?sel=62adf190cb69a449722ecbcb
 * "Largest Elements" https://www.codewars.com/kumite/62aea05968641900554627e5?sel=62aea05968641900554627e5
 * "Head, Tail, Init and Last" https://www.codewars.com/kumite/62aeaeec032cd20062e9799e?sel=62aeaeec032cd20062e9799e
 * "Building Spheres" https://www.codewars.com/kumite/62aeb432af04a7000fe57621?sel=62aeb432af04a7000fe57621
