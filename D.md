@@ -171,4 +171,5 @@
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/6302359660364f02b598c50b?sel=6302359660364f02b598c50b
 * "Hamster me" https://www.codewars.com/kumite/6303643600013f206860b1a8?sel=6303643600013f206860b1a8
 * "Basic Nico variation" https://www.codewars.com/kumite/63037beb5e16e9003d321189?sel=63037beb5e16e9003d321189
+* "Alphabet war - Wo lo loooooo priests join the war" https://www.codewars.com/kumite/63039ad75e16e900163216c4?sel=63039ad75e16e900163216c4
 
