@@ -173,4 +173,5 @@
 * "Basic Nico variation" https://www.codewars.com/kumite/63037beb5e16e9003d321189?sel=63037beb5e16e9003d321189
 * "Alphabet war - Wo lo loooooo priests join the war" https://www.codewars.com/kumite/63039ad75e16e900163216c4?sel=63039ad75e16e900163216c4
 * "Simple Fun #127: Prime Operations" https://www.codewars.com/kumite/6303a7e6b0817b0a0b009f13?sel=6303a7e6b0817b0a0b009f13
+* "Simple Fun #166: Best Match" https://www.codewars.com/kumite/6303abe735735b059135a227?sel=6303abe735735b059135a227
 
