@@ -39,7 +39,6 @@
 * "Is this my tail?" https://www.codewars.com/kumite/629746cf8073fd005880c921?sel=629746cf8073fd005880c921
 * "Mystery Function" https://www.codewars.com/kumite/6297a7e2013f74001cfd0ae7?sel=6297a7e2013f74001cfd0ae7
 * "Burrows-Wheeler-Transformation" https://www.codewars.com/kumite/629799dc463fb7000fd30c3a?sel=629799dc463fb7000fd30c3a
-* "Count the divisors of a number" https://www.codewars.com/kumite/6298446c85a012001699c857?sel=6298446c85a012001699c857
 * "Differentiate a polynomial" https://www.codewars.com/kumite/6298512bd747b9002f4eb5dd?sel=6298512bd747b9002f4eb5dd
 * "Removing Elements" https://www.codewars.com/kata/5769b3802ae6f8e4890009d2/discuss/javascript
 * "You're a square!" https://www.codewars.com/kumite/6299e6a02d319002a8b52986?sel=6299e6a02d319002a8b52986
