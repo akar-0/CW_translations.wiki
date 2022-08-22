@@ -61,7 +61,6 @@
 * "Sum of Digits / Digital Root" https://www.codewars.com/kumite/62e7bc769db63ba75ff3ee92?sel=62e7bc769db63ba75ff3ee92
 * "Are the numbers in order?" https://www.codewars.com/kumite/62e80dce16d2d6532d7ad330?sel=62e80dce16d2d6532d7ad330
 * "String incrementer" https://www.codewars.com/kumite/62e818828e990b005f613442?sel=62e818828e990b005f613442
-* "Least Larger" https://www.codewars.com/kumite/62e7c5239db63b6638f3d74c?sel=62e7c5239db63b6638f3d74c
 * "Smallest possible sum " https://www.codewars.com/kumite/62e832959db63b49b3f3c420?sel=62e832959db63b49b3f3c420
 * "Prime Factors" https://www.codewars.com/kumite/62e8d9ad8c5e9a001209d982?sel=62e8d9ad8c5e9a001209d982
 * "Strings: starts with" https://www.codewars.com/kumite/62e8f2958c5e9a001209ddbd?sel=62e8f2958c5e9a001209ddbd
@@ -155,7 +154,6 @@
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62ff2c32211df8427eb5fb5f?sel=62ff2c32211df8427eb5fb5f
 * "Mystery Function" https://www.codewars.com/kumite/62ff3435211df800fcb604e1?sel=62ff3435211df800fcb604e1
 * "RGB To Hex Conversion" https://www.codewars.com/kumite/62ffa4e38cc8c900164ecbcd?sel=62ffa4e38cc8c900164ecbcd
-* "Least Common Multiple" https://www.codewars.com/kumite/62ffb646b4e54c000e943fcb?sel=62ffb646b4e54c000e943fcb
 * "Tetris Series #1 — Scoring System" https://www.codewars.com/kumite/62ffbf178298f30065a86d93?sel=62ffbf178298f30065a86d93
 * "Tetris Series #2 — Primitive Gameplay" https://www.codewars.com/kumite/62ffd9048cc8c900234ed2ce?sel=62ffd9048cc8c900234ed2ce
 * "Sort array by string length" https://www.codewars.com/kumite/630002beb4e54c005794494c?sel=630002beb4e54c005794494c
