@@ -25,14 +25,12 @@
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a151928c560014e335e1?sel=6294a151928c560014e335e1
 * "Handshake problem" https://www.codewars.com/kumite/6294e50b38050cc600fbafcf?sel=6294e50b38050cc600fbafcf
 * "Shortest Knight Path" https://www.codewars.com/kumite/6294f0b2fc848100356735cf?sel=6294f0b2fc848100356735cf
-* "Smallest possible sum " https://www.codewars.com/kumite/6294fe8e3102cd005889b785?sel=6294fe8e3102cd005889b785
 * "Exclamation marks series #7: Remove words from the sentence if it contains one exclamation mark " https://www.codewars.com/kumite/6295c0ba13690400315fe878?sel=6295c0ba13690400315fe878
 * "Is this my tail?" https://www.codewars.com/kumite/629746cf8073fd005880c921?sel=629746cf8073fd005880c921
 * "Mystery Function" https://www.codewars.com/kumite/6297a7e2013f74001cfd0ae7?sel=6297a7e2013f74001cfd0ae7
 * "Burrows-Wheeler-Transformation" https://www.codewars.com/kumite/629799dc463fb7000fd30c3a?sel=629799dc463fb7000fd30c3a
 * "Differentiate a polynomial" https://www.codewars.com/kumite/6298512bd747b9002f4eb5dd?sel=6298512bd747b9002f4eb5dd
 * "Removing Elements" https://www.codewars.com/kata/5769b3802ae6f8e4890009d2/discuss/javascript
-* "You're a square!" https://www.codewars.com/kumite/6299e6a02d319002a8b52986?sel=6299e6a02d319002a8b52986
 * "Simplifying multilinear polynomials" https://www.codewars.com/kumite/629a327dbd528d39da601a04?sel=629a327dbd528d39da601a04
 * "Path Finder #2: shortest path" https://www.codewars.com/kumite/629a943f10bc74005f731cf8?sel=629a943f10bc74005f731cf8
 * "Simple Fun #396: Find the Longest Substring Consisting of Unique Characters" https://www.codewars.com/kumite/629ac6f6787e8d0036f9528a?sel=629ac6f6787e8d0036f9528a
@@ -139,7 +137,6 @@
 * "Simple Fun #2: Circle of Numbers" https://www.codewars.com/kumite/62d9af6f1efcce12b785a600?sel=62d9af6f1efcce12b785a600
 * "String -> N iterations -> String" https://www.codewars.com/kumite/62da36a815350958156a13ed?sel=62da36a815350958156a13ed
 *  "Odd-Even String Sort" https://www.codewars.com/kumite/62da42859d945c20ee951c8b?sel=62da42859d945c20ee951c8b
-* "Is the King in check ?" https://www.codewars.com/kumite/62da4c6edba843004b6c4cf2?sel=62da4c6edba843004b6c4cf2
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62da8e1046c944000ff57c0c?sel=62da8e1046c944000ff57c0c
 * "Pawn Promotion" https://www.codewars.com/kumite/62daa3e2f4ac96005f04ea21?sel=62daa3e2f4ac96005f04ea21
 * "Frog jumping" https://www.codewars.com/kumite/62de0b90f4ac96001c0551a7?sel=62de0b90f4ac96001c0551a7
@@ -177,12 +174,7 @@
 * "Binary multiple of 3" https://www.codewars.com/kumite/62fe52d0e476d101c1dbc1e0?sel=62fe52d0e476d101c1dbc1e0
 * "Pete, the baker" https://www.codewars.com/kumite/62ff9dbe035f8d0030985801?sel=62ff9dbe035f8d0030985801
 * "Tetris Series #1 — Scoring System" https://www.codewars.com/kumite/62ffbc5a211df8006a4b860f?sel=62ffbc5a211df8006a4b860f
-* "Alphabet war - airstrike - letters massacre" https://www.codewars.com/kumite/62ffed698cc8c900634ed536?sel=62ffed698cc8c900634ed536
 * "Sort array by string length" https://www.codewars.com/kumite/62fffcb98298f3005da87594?sel=62fffcb98298f3005da87594
 * "Land perimeter" https://www.codewars.com/kumite/630081e4b4e54c005999be6d?sel=630081e4b4e54c005999be6d
 * "Last digits of N^2 == N" https://www.codewars.com/kumite/62fe7ed716c2a900230fdbb1?sel=62fe7ed716c2a900230fdbb1
 * "Palindrome chain length" https://www.codewars.com/kumite/6301e3afacfb8d00645bd177?sel=6301e3afacfb8d00645bd177
-* "Hamster me" https://www.codewars.com/kumite/63035ab135735b05ab35974d?sel=63035ab135735b05ab35974d
-* "Basic Nico variation" https://www.codewars.com/kumite/63037697fedd5400303f7df8?sel=63037697fedd5400303f7df8
-* "Alphabet war - Wo lo loooooo priests join the war" https://www.codewars.com/kumite/630394f7986f62005c401033?sel=630394f7986f62005c401033
-* "Next Prime" https://www.codewars.com/kumite/6303c4d900013f810860b0ff?sel=6303c4d900013f810860b0ff
