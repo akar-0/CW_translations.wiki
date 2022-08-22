@@ -165,4 +165,4 @@
 * "Simple Fun #176: Reverse Letter" https://www.codewars.com/kumite/630113098cc8c92d1deeaacf?sel=630113098cc8c92d1deeaacf
 * "Flatten and sort an array" https://www.codewars.com/kumite/63011d08acfb8d36e55bb62f?sel=63011d08acfb8d36e55bb62f
 * "Palindrome chain length" https://www.codewars.com/kumite/6301f3d1fec3890024bcbf33?sel=6301f3d1fec3890024bcbf33
-* "Take a Number And Sum Its Digits Raised To The Consecutive Powers And ....¡Eureka!!" https://www.codewars.com/kumite/63024ccbfec38917207cc5e0?sel=63024ccbfec38917207cc5e0
+* "Hamster me" https://www.codewars.com/kumite/63036ad8b0817b0a0b009705?sel=63036ad8b0817b0a0b009705
