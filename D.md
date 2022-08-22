@@ -173,4 +173,3 @@
 * "Basic Nico variation" https://www.codewars.com/kumite/63037beb5e16e9003d321189?sel=63037beb5e16e9003d321189
 * "Alphabet war - Wo lo loooooo priests join the war" https://www.codewars.com/kumite/63039ad75e16e900163216c4?sel=63039ad75e16e900163216c4
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/6303abe735735b059135a227?sel=6303abe735735b059135a227
-* "Wood Cut" https://www.codewars.com/kumite/6303afc935735b057e35a28f?sel=6303afc935735b057e35a28f
