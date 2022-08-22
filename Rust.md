@@ -1,5 +1,4 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
-* "Binary scORe" https://www.codewars.com/kumite/62832d370f20ad0057419f5e?sel=62832d370f20ad0057419f5e
 * "Count the divisible numbers" https://www.codewars.com/kumite/6283b77c515b50004bf8cb81?sel=6283b77c515b50004bf8cb81
 * "Incrementer" https://www.codewars.com/kumite/628491472f9a233fc8f29791?sel=628491472f9a233fc8f29791
 * "chmod calculator in octal." https://www.codewars.com/kumite/62849a6ad42f6536610675b5?sel=62849a6ad42f6536610675b5
