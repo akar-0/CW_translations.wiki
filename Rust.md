@@ -136,10 +136,8 @@
 * "Fun with binary numbers" https://www.codewars.com/kumite/62ce66ec5bba553201bac242?sel=62ce66ec5bba553201bac242
 *  "Big Factorial" https://www.codewars.com/kumite/62ce80bcbf218d000ebd1dae?sel=62ce80bcbf218d000ebd1dae
 * "longest_palindrome" https://www.codewars.com/kumite/62ceafc93497fb002464cd90?sel=62ceafc93497fb002464cd90
-* "Thinkful - Object Drills: Quarks" https://www.codewars.com/kumite/62d1826a5487c16cba99bb15?sel=62d1826a5487c16cba99bb15
 * "Number of Divisions" https://www.codewars.com/kumite/62d1d313b8aa7700512ab30f?sel=62d1d313b8aa7700512ab30f
 * "Coding 3min : Special factor" https://www.codewars.com/kumite/62d3cbdda93521003daf7281?sel=62d3cbdda93521003daf7281
-* "Line Safari : Point distance from a line" https://www.codewars.com/kumite/62d3cf9075e9480065c92b16?sel=62d3cf9075e9480065c92b16
 * "ROT 13" https://www.codewars.com/kumite/62d41b9fd32b8c005817ee33?sel=62d41b9fd32b8c005817ee33
 * "Bob's Short Forms" https://www.codewars.com/kumite/62d43b2fc346e300147e537a?sel=62d43b2fc346e300147e537a
 * "Tic-Tac-Toe Checker" https://www.codewars.com/kumite/62d7866fd32b8c048b17e892?sel=62d7866fd32b8c048b17e892
@@ -153,7 +151,6 @@
 * "Is the King in check ?" https://www.codewars.com/kumite/62da4c6edba843004b6c4cf2?sel=62da4c6edba843004b6c4cf2
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/62da8e1046c944000ff57c0c?sel=62da8e1046c944000ff57c0c
 * "Pawn Promotion" https://www.codewars.com/kumite/62daa3e2f4ac96005f04ea21?sel=62daa3e2f4ac96005f04ea21
-* "Interlocking Binary Pairs" https://www.codewars.com/kumite/62dbcf47f4ac96001c050fc7?sel=62dbcf47f4ac96001c050fc7
 * "Frog jumping" https://www.codewars.com/kumite/62de0b90f4ac96001c0551a7?sel=62de0b90f4ac96001c0551a7
 * "List Filtering" https://www.codewars.com/kumite/62de2ba7d80f150028492158?sel=62de2ba7d80f150028492158
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de86e6d6f8e60050d9441b?sel=62de86e6d6f8e60050d9441b
@@ -185,7 +182,6 @@
 * "Binomial Expansion" https://www.codewars.com/kumite/62f91e72d203fd003d3b7ef2?sel=62f91e72d203fd003d3b7ef2
 * "Find the missed number" https://www.codewars.com/kumite/62fbd5dbb4e54ca18fb90a59?sel=62fbd5dbb4e54ca18fb90a59
 * "Add Length" https://www.codewars.com/kumite/62fd28a27d267a6c8046be5b?sel=62fd28a27d267a6c8046be5b
-*  "Car Number Plate Calculator" https://www.codewars.com/kumite/62fe0e1360fee400699aef61?sel=62fe0e1360fee400699aef61
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/62fe245f26e44c004a17514c?sel=62fe245f26e44c004a17514c
 * "Binary multiple of 3" https://www.codewars.com/kumite/62fe52d0e476d101c1dbc1e0?sel=62fe52d0e476d101c1dbc1e0
 * "Pete, the baker" https://www.codewars.com/kumite/62ff9dbe035f8d0030985801?sel=62ff9dbe035f8d0030985801
@@ -195,4 +191,3 @@
 * "Land perimeter" https://www.codewars.com/kumite/630081e4b4e54c005999be6d?sel=630081e4b4e54c005999be6d
 * "Last digits of N^2 == N" https://www.codewars.com/kumite/62fe7ed716c2a900230fdbb1?sel=62fe7ed716c2a900230fdbb1
 * "Palindrome chain length" https://www.codewars.com/kumite/6301e3afacfb8d00645bd177?sel=6301e3afacfb8d00645bd177
-* "Basic DeNico" https://www.codewars.com/kumite/630252c9acfb8d00425b54b5?sel=630252c9acfb8d00425b54b5
