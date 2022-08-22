@@ -1,16 +1,9 @@
 * "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
 * "chmod calculator in octal." https://www.codewars.com/kumite/62849a6ad42f6536610675b5?sel=62849a6ad42f6536610675b5
-* "Coprimes up to N" https://www.codewars.com/kumite/6284ec46f46db62d1cdab92f?sel=6284ec46f46db62d1cdab92f
-* "Run-length encoding" https://www.codewars.com/kumite/6285388cbfcfe0000fb35e5e?sel=6285388cbfcfe0000fb35e5e
-* "Special Multiples" https://www.codewars.com/kumite/62855a20a6143c00177df856?sel=62855a20a6143c00177df856
 * "Decompose a number" https://www.codewars.com/kumite/6285d94c9daaca3ba9936b5b?sel=6285d94c9daaca3ba9936b5b
-* "Find the First Number in Having a Certain Number of Divisors I" https://www.codewars.com/kumite/6287c0d0ec2ea5440f423b2b?sel=6287c0d0ec2ea5440f423b2b
-* "What's a Perfect Power anyway?" https://www.codewars.com/kumite/6287cc890b56c3003276cf54?sel=6287cc890b56c3003276cf54
 * "Group Repeating Fractions" https://www.codewars.com/kumite/628806720687f700403f0a7b?sel=628806720687f700403f0a7b
-* "ISBN-10 Validation" https://www.codewars.com/kumite/62891f7eb7d0778ae2a88b48?sel=62891f7eb7d0778ae2a88b48
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/62892fdf6c67ece8bd6de038?sel=62892fdf6c67ece8bd6de038
 * "Formula 1 Race" https://www.codewars.com/kumite/62898d214a9bf86087db9f8d?sel=62898d214a9bf86087db9f8d
-* "Simple Fun #166: Best Match" https://www.codewars.com/kumite/628a5f924dda2f00177e475e?sel=628a5f924dda2f00177e475e
 * " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/628a750e361c7869edf46002?sel=628a750e361c7869edf46002
 * "Merged String Checker" https://www.codewars.com/kumite/628b70c2739c50004ad810fc?sel=628b70c2739c50004ad810fc
 * "Find the unique string" https://www.codewars.com/kumite/628bcf281306ee000fbbe660?sel=628bcf281306ee000fbbe660
