@@ -172,4 +172,5 @@
 * "Hamster me" https://www.codewars.com/kumite/6303643600013f206860b1a8?sel=6303643600013f206860b1a8
 * "Basic Nico variation" https://www.codewars.com/kumite/63037beb5e16e9003d321189?sel=63037beb5e16e9003d321189
 * "Alphabet war - Wo lo loooooo priests join the war" https://www.codewars.com/kumite/63039ad75e16e900163216c4?sel=63039ad75e16e900163216c4
+* "Simple Fun #127: Prime Operations" https://www.codewars.com/kumite/6303a7e6b0817b0a0b009f13?sel=6303a7e6b0817b0a0b009f13
 
