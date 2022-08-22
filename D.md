@@ -174,4 +174,4 @@
 * "Alphabet war - Wo lo loooooo priests join the war" https://www.codewars.com/kumite/63039ad75e16e900163216c4?sel=63039ad75e16e900163216c4
 * "Simple Fun #127: Prime Operations" https://www.codewars.com/kumite/6303a7e6b0817b0a0b009f13?sel=6303a7e6b0817b0a0b009f13
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/6303abe735735b059135a227?sel=6303abe735735b059135a227
-* "" https://www.codewars.com/kumite/6303afc935735b057e35a28f?sel=6303afc935735b057e35a28f
+* "Wood Cut" https://www.codewars.com/kumite/6303afc935735b057e35a28f?sel=6303afc935735b057e35a28f
