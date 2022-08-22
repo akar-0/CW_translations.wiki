@@ -174,4 +174,5 @@
 * "Alphabet war - Wo lo loooooo priests join the war" https://www.codewars.com/kumite/63039ad75e16e900163216c4?sel=63039ad75e16e900163216c4
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/6303abe735735b059135a227?sel=6303abe735735b059135a227
 * " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/6303babd35735b059135a45a?sel=6303babd35735b059135a45a
-* "Next Prime" https://www.codewars.com/kumite/6303cc5900013f352b60bdf9?sel=6303cc5900013f352b60bdf9
+* "ASCII Fun #2: Funny Dots" https://www.codewars.com/kumite/6303d113fedd5457423f7b9b?sel=6303d113fedd5457423f7b9b
+
