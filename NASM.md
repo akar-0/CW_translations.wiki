@@ -10,7 +10,6 @@
 * "BASIC: Making Six Toast." https://www.codewars.com/kumite/62cafbbcbca14d0053f3e7b4?sel=62cafbbcbca14d0053f3e7b4
 * "Faro Shuffle Count" https://www.codewars.com/kumite/62cd74564ffff635703698b2?sel=62cd74564ffff635703698b2
 * "Hero's root" https://www.codewars.com/kumite/62cdb6fcd32bd669a1d4f9f1?sel=62cdb6fcd32bd669a1d4f9f1
-* "Race Ceremony" https://www.codewars.com/kumite/62cfb32c5bba550016baf7f5?sel=62cfb32c5bba550016baf7f5
 * "Evil or Odious" https://www.codewars.com/kumite/62cff5795bba556502bac625?sel=62cff5795bba556502bac625
 * "Sum without highest and lowest number" https://www.codewars.com/kumite/62d049e75bba551ca1badaed?sel=62d049e75bba551ca1badaed
 * "N-th Power" https://www.codewars.com/kumite/62d1471c5487c19e4e996064?sel=62d1471c5487c19e4e996064
@@ -59,3 +58,4 @@
 * [Going to zero or to infinity?](https://www.codewars.com/kumite/62d5a5005fe2e1004b0e5e50?sel=62d5a5005fe2e1004b0e5e50)
 * "Product of consecutive Fib numbers" https://www.codewars.com/kumite/62d5ab49d7c85b00155cad5f?sel=62d5ab49d7c85b00155cad5f
 * "Most profit from stock quotes" https://www.codewars.com/kumite/62d79a89ab9db8f63c540eaf?sel=62d79a89ab9db8f63c540eaf
+* "Race Ceremony" https://www.codewars.com/kumite/62cfb32c5bba550016baf7f5?sel=62cfb32c5bba550016baf7f5
