@@ -107,8 +107,6 @@
 * "Simple Fun #335: Two Programmers And Gold" https://www.codewars.com/kumite/62f3948643471f003c656298?sel=62f3948643471f003c656298
 * "Even numbers in an array" https://www.codewars.com/kumite/62f3a836c1d8130024497e8e?sel=62f3a836c1d8130024497e8e
 * "Count of positives / sum of negatives" https://www.codewars.com/kumite/62f3aec9b355920016f87064?sel=62f3aec9b355920016f87064
-* "Find Multiples of a Number" https://www.codewars.com/kumite/62f3c68e144a4d0032f192c4?sel=62f3c68e144a4d0032f192c4
-* "Hex to Decimal" https://www.codewars.com/kumite/62f3f695cd23e50024bc2135?sel=62f3f695cd23e50024bc2135
 * "Polynomials II: Coefficients In a List" https://www.codewars.com/kumite/62f3fcc6d83a24003754bcb4?sel=62f3fcc6d83a24003754bcb4
 * "Smallest value of an array" https://www.codewars.com/kumite/62f41f6dcd23e51ab9bc24ba?sel=62f41f6dcd23e51ab9bc24ba
 * "Collatz Conjecture Length" https://www.codewars.com/kumite/62f4d2e0b85a8a0023463f0f?sel=62f4d2e0b85a8a0023463f0f
