@@ -158,7 +158,6 @@
 *"Round up to the next multiple of 5" https://www.codewars.com/kumite/63007e068cc8c98f1f4ecefe?sel=63007e068cc8c98f1f4ecefe
 * "Land perimeter" https://www.codewars.com/kumite/63008c128cc8c9003d4ee919?sel=63008c128cc8c9003d4ee919
 * "Barista problem" https://www.codewars.com/kumite/6300ad238cc8c900634eeb2e?sel=6300ad238cc8c900634eeb2e
-* "Small enough? - Beginner" https://www.codewars.com/kumite/6300e800517b110873f25111?sel=6300e800517b110873f25111
 * "Maximum Multiple" https://www.codewars.com/kumite/6300ed5b8cc8c92dd7eea4cf?sel=6300ed5b8cc8c92dd7eea4cf
 * "Sum of all the multiples of 3 or 5" https://www.codewars.com/kumite/63010a44acfb8d35b95bb46a?sel=63010a44acfb8d35b95bb46a
 * "Simple Fun #176: Reverse Letter" https://www.codewars.com/kumite/63011030517b113d00f24fa6?sel=63011030517b113d00f24fa6
