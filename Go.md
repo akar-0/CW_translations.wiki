@@ -163,6 +163,3 @@
 * "Simple Fun #176: Reverse Letter" https://www.codewars.com/kumite/630113098cc8c92d1deeaacf?sel=630113098cc8c92d1deeaacf
 * "Flatten and sort an array" https://www.codewars.com/kumite/63011d08acfb8d36e55bb62f?sel=63011d08acfb8d36e55bb62f
 * "Palindrome chain length" https://www.codewars.com/kumite/6301f3d1fec3890024bcbf33?sel=6301f3d1fec3890024bcbf33
-* "Hamster me" https://www.codewars.com/kumite/63036ad8b0817b0a0b009705?sel=63036ad8b0817b0a0b009705
-* "Basic Nico variation" https://www.codewars.com/kumite/6303886a986f620042400e7f?sel=6303886a986f620042400e7f
-* "Alphabet war - Wo lo loooooo priests join the war" https://www.codewars.com/kumite/63039ea600013f209d60ba01?sel=63039ea600013f209d60ba01
