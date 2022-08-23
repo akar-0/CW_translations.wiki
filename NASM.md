@@ -23,7 +23,6 @@
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62d2a11212c96300309244a7?sel=62d2a11212c96300309244a7
 * "You're a square!" https://www.codewars.com/kumite/62d2c65a1d55f3004e6b613e?sel=62d2c65a1d55f3004e6b613e
 * "Largest 5 digit number in a series" https://www.codewars.com/kumite/62d2d8d659f7fa006760b614?sel=62d2d8d659f7fa006760b614
-* [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4) 
 * "Speed Control" https://www.codewars.com/kumite/62d2fccced33f2003e17456e?sel=62d2fccced33f2003e17456e
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/62d3b8c1d32b8c003917e073?sel=62d3b8c1d32b8c003917e073
 * "Coding 3min: Father and Son" https://www.codewars.com/kumite/62d40ac1ab9db80049540e6e?sel=62d40ac1ab9db80049540e6e
@@ -59,3 +58,4 @@
 * "Product of consecutive Fib numbers" https://www.codewars.com/kumite/62d5ab49d7c85b00155cad5f?sel=62d5ab49d7c85b00155cad5f
 * "Most profit from stock quotes" https://www.codewars.com/kumite/62d79a89ab9db8f63c540eaf?sel=62d79a89ab9db8f63c540eaf
 * "Race Ceremony" https://www.codewars.com/kumite/62cfb32c5bba550016baf7f5?sel=62cfb32c5bba550016baf7f5
+* [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4) 
