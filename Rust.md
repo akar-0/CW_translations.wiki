@@ -97,7 +97,6 @@
 * "Square sums (simple)" https://www.codewars.com/kumite/62c5f8109192360056290ca5?sel=62c5f8109192360056290ca5
 * "Find Duplicates " https://www.codewars.com/kumite/62c6b9c4c52923003cee9975?sel=62c6b9c4c52923003cee9975
 * "Fixed-length integer partitions" https://www.codewars.com/kumite/62c750e020d291003e381429?sel=62c750e020d291003e381429
-* "Spacify" https://www.codewars.com/kumite/62c756b7fba78126c7e5fa43?sel=62c756b7fba78126c7e5fa43
 * "Friend or Foe?" https://www.codewars.com/kumite/62c7c4498db7de00641c43c3?sel=62c7c4498db7de00641c43c3
 * "Help Suzuki complete his chores!" https://www.codewars.com/kumite/62c7f0ed8984fe003cb06e4e?sel=62c7f0ed8984fe003cb06e4e
 * "The Shell Game" https://www.codewars.com/kumite/62c805ef821a6700472433fa?sel=62c805ef821a6700472433fa
