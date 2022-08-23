@@ -164,4 +164,5 @@
 * " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/6303babd35735b059135a45a?sel=6303babd35735b059135a45a
 * "ASCII Fun #2: Funny Dots" https://www.codewars.com/kumite/6303d113fedd5457423f7b9b?sel=6303d113fedd5457423f7b9b
 * "Handshake problem" https://www.codewars.com/kumite/6304841bd8324c00358ad328?sel=6304841bd8324c00358ad328
+* "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/63047ff74165bd0c3bd93e9d?sel=63047ff74165bd0c3bd93e9d
 
