@@ -146,7 +146,6 @@
 * "Array Mash" https://www.codewars.com/kumite/62f61a1fc2d2c214908d96dd?sel=62f61a1fc2d2c214908d96dd
 * "Sort My Textbooks" https://www.codewars.com/kumite/62f658a3c2d2c234c38d99b0?sel=62f658a3c2d2c234c38d99b0
 * "Binomial Expansion" https://www.codewars.com/kumite/62f91e72d203fd003d3b7ef2?sel=62f91e72d203fd003d3b7ef2
-* "Find the missed number" https://www.codewars.com/kumite/62fbd5dbb4e54ca18fb90a59?sel=62fbd5dbb4e54ca18fb90a59
 * "Add Length" https://www.codewars.com/kumite/62fd28a27d267a6c8046be5b?sel=62fd28a27d267a6c8046be5b
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/62fe245f26e44c004a17514c?sel=62fe245f26e44c004a17514c
 * "Binary multiple of 3" https://www.codewars.com/kumite/62fe52d0e476d101c1dbc1e0?sel=62fe52d0e476d101c1dbc1e0
