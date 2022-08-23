@@ -137,4 +137,5 @@
 * "Handshake problem" https://www.codewars.com/kumite/6304841bd8324c00358ad328?sel=6304841bd8324c00358ad328
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/63047ff74165bd0c3bd93e9d?sel=63047ff74165bd0c3bd93e9d
 * "Pete, the baker" https://www.codewars.com/kumite/62ff9dbe035f8d0030985801?sel=62ff9dbe035f8d0030985801
+* "Group in 10s" https://www.codewars.com/kumite/6304872159fa470017c4b869?sel=6304872159fa470017c4b869
 
