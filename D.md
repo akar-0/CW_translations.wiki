@@ -6,7 +6,6 @@
 * "Make a spiral" https://www.codewars.com/kumite/62dd6cd6f4ac960014053c5d?sel=62dd6cd6f4ac960014053c5d
 * "Count ones in a segment" https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62de1dcef4ac9600140551ac?sel=62de1dcef4ac9600140551ac
-* "Going to zero or to infinity?" https://www.codewars.com/kumite/62de442c7850d60059b1302a?sel=62de442c7850d60059b1302a
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de8fc7a7e5690044d15f42?sel=62de8fc7a7e5690044d15f42
 * "Snail" https://www.codewars.com/kumite/62deabdeb8dd31000eee569f?sel=62deabdeb8dd31000eee569f
 * "Frog jumping" https://www.codewars.com/kumite/62ded5eda7e5690028d1688e?sel=62ded5eda7e5690028d1688e
@@ -42,7 +41,6 @@
 * "Coloured Triangles" https://www.codewars.com/kumite/62e50ec39db63bca34f3dbef?sel=62e50ec39db63bca34f3dbef
 * "Insane Coloured Triangles" https://www.codewars.com/kumite/62e53356323f440065544cb4?sel=62e53356323f440065544cb4
 * "Find the unique string" https://www.codewars.com/kumite/62e553619db63bacf6f3ca95?sel=62e553619db63bacf6f3ca95
-* "Spinning Rings" https://www.codewars.com/kumite/62e5793a9db63bc13bf3cc82?sel=62e5793a9db63bc13bf3cc82
 * "ROT13" https://www.codewars.com/kumite/62e589ae9db63bc13bf3ce2d?sel=62e589ae9db63bc13bf3ce2d
 * "Bananas" https://www.codewars.com/kumite/62e63c77d93c5a00249d2d9f?sel=62e63c77d93c5a00249d2d9f
 * "Valid Braces" https://www.codewars.com/kumite/62e67d0e16d2d6d2a87b094b?sel=62e67d0e16d2d6d2a87b094b
@@ -61,7 +59,6 @@
 * "String incrementer" https://www.codewars.com/kumite/62e818828e990b005f613442?sel=62e818828e990b005f613442
 * "Smallest possible sum " https://www.codewars.com/kumite/62e832959db63b49b3f3c420?sel=62e832959db63b49b3f3c420
 * "Prime Factors" https://www.codewars.com/kumite/62e8d9ad8c5e9a001209d982?sel=62e8d9ad8c5e9a001209d982
-* "Strings: starts with" https://www.codewars.com/kumite/62e8f2958c5e9a001209ddbd?sel=62e8f2958c5e9a001209ddbd
 * "Love vs friendship" https://www.codewars.com/kumite/62e8fb41e9e5ef000fde5d36?sel=62e8fb41e9e5ef000fde5d36
 * "Rule 30" https://www.codewars.com/kumite/62e901e3c220900030ca5a35?sel=62e901e3c220900030ca5a35
 * "int32 to IPv4" https://www.codewars.com/kumite/62e937dec220907a7aca53f7?sel=62e937dec220907a7aca53f7
@@ -91,7 +88,6 @@
 * "Vowel Count" https://www.codewars.com/kumite/62efff8a729041e8f0a08688?sel=62efff8a729041e8f0a08688
 * "Bob's Short Forms" https://www.codewars.com/kumite/62f00822f47ee9d1ffa002de?sel=62f00822f47ee9d1ffa002de
 * "Persistent Bugger." https://www.codewars.com/kumite/62f0137bf47ee90023a042ce?sel=62f0137bf47ee90023a042ce
-* "String repeat" https://www.codewars.com/kumite/62f08c082fd1f80016afe65a?sel=62f08c082fd1f80016afe65a
 * "Get number from string" https://www.codewars.com/kumite/62f0f5b1729041003da0c311?sel=62f0f5b1729041003da0c311
 * "Add Length" https://www.codewars.com/kumite/62f0fb83f47ee90069a05ff5?sel=62f0fb83f47ee90069a05ff5
 * "All unique" https://www.codewars.com/kumite/62f108e07290410063a0c1f3?sel=62f108e07290410063a0c1f3
