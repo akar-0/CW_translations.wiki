@@ -18,9 +18,7 @@
 * "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/6290ba241203ad0cd98ce56e?sel=6290ba241203ad0cd98ce56e
 * "The Hashtag Generator" https://www.codewars.com/kumite/6290e8b8b951dd004ab33c8d?sel=6290e8b8b951dd004ab33c8d
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/6291fac2eb816eb9573b85f9?sel=6291fac2eb816eb9573b85f9
-* "Number of integer partitions with distinct parts" https://www.codewars.com/kumite/629203c6b5ee6a15449e4c47?sel=629203c6b5ee6a15449e4c47
 * "Detect Pangram" https://www.codewars.com/kumite/62922d9e38050cc07bfb8339?sel=62922d9e38050cc07bfb8339
-* "Sum of differences in array" https://www.codewars.com/kumite/62924489b5ee6a23c19e516b?sel=62924489b5ee6a23c19e516b
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/62938ac8eb816e0a113b91ae?sel=62938ac8eb816e0a113b91ae
 * "Fixed length palindromes" https://www.codewars.com/kumite/6294a151928c560014e335e1?sel=6294a151928c560014e335e1
 * "Handshake problem" https://www.codewars.com/kumite/6294e50b38050cc600fbafcf?sel=6294e50b38050cc600fbafcf
@@ -33,7 +31,6 @@
 * "Path Finder #2: shortest path" https://www.codewars.com/kumite/629a943f10bc74005f731cf8?sel=629a943f10bc74005f731cf8
 * "Simple Fun #396: Find the Longest Substring Consisting of Unique Characters" https://www.codewars.com/kumite/629ac6f6787e8d0036f9528a?sel=629ac6f6787e8d0036f9528a
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/629b1994448d0b044c683af3?sel=629b1994448d0b044c683af3
-* "Convert a string to an array" https://www.codewars.com/kumite/629b9f43b05f820452670936?sel=629b9f43b05f820452670936
 * "Is it a palindrome?" https://www.codewars.com/kumite/629bb249448d0baf1a683510?sel=629bb249448d0baf1a683510
 * "Number of Proper Fractions with Denominator d" https://www.codewars.com/kumite/629c40e2a9e69200304d84d4?sel=629c40e2a9e69200304d84d4
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/629c4be9a9e69200444d85d9?sel=629c4be9a9e69200444d85d9
@@ -47,7 +44,6 @@
 * "The Millionth Fibonacci Kata" https://www.codewars.com/kumite/62a3167155b9c433b2356327?sel=62a3167155b9c433b2356327
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a44fc53236970053cf78dc?sel=62a44fc53236970053cf78dc
 * "Pair of gloves" https://www.codewars.com/kumite/62a4834a3abc8d36be965a2b?sel=62a4834a3abc8d36be965a2b
-* "Penultimate" https://www.codewars.com/kumite/62a494de3abc8d375c965ca4?sel=62a494de3abc8d375c965ca4
 * "The Clockwise Spiral" https://www.codewars.com/kumite/62a88edf936a4a000e0b6217?sel=62a88edf936a4a000e0b6217
 * "Packing your backpack" https://www.codewars.com/kumite/62a899665fe972003877cc94?sel=62a899665fe972003877cc94
 * "Testing 1-2-3" https://www.codewars.com/kumite/62a8cc35d6deb7006293d3a8?sel=62a8cc35d6deb7006293d3a8
@@ -61,7 +57,6 @@
 * "Building Spheres" https://www.codewars.com/kumite/62aeb432af04a7000fe57621?sel=62aeb432af04a7000fe57621
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62af0586032cd20016e9850e?sel=62af0586032cd20016e9850e
 * "Sort with a sorting array" https://www.codewars.com/kumite/62af162c032cd20062e985ee?sel=62af162c032cd20062e985ee
-* "Merge two sorted arrays into one" https://www.codewars.com/kumite/62af5db1032cd20058e99113?sel=62af5db1032cd20058e99113
 * "SevenAte9" https://www.codewars.com/kumite/62b291ce5e0db200570e54c6?sel=62b291ce5e0db200570e54c6
 * "Basics 04: Rotate Matrix" https://www.codewars.com/kumite/62b3a851170dcf000f58c336?sel=62b3a851170dcf000f58c336
 * "What adds up" https://www.codewars.com/kumite/62b3bbebc9f2c8003d148fb9?sel=62b3bbebc9f2c8003d148fb9
@@ -99,9 +94,7 @@
 * "Min Factor Distance" https://www.codewars.com/kumite/62c5aa9968cb52000e5454a5?sel=62c5aa9968cb52000e5454a5
 * "Look and say numbers" https://www.codewars.com/kumite/62c5c41461f6840051b43d7f?sel=62c5c41461f6840051b43d7f
 * "Don't Drink the Water" https://www.codewars.com/kumite/62c5da0420d291001737e4cc?sel=62c5da0420d291001737e4cc
-* "Back and forth then Reverse!" https://www.codewars.com/kumite/62c5e82d20d291005837e62f?sel=62c5e82d20d291005837e62f
 * "Square sums (simple)" https://www.codewars.com/kumite/62c5f8109192360056290ca5?sel=62c5f8109192360056290ca5
-* "The Freeway Game" https://www.codewars.com/kumite/62c67d639012c30061debf73?sel=62c67d639012c30061debf73
 * "Merge in 2048" https://www.codewars.com/kumite/62c69ddcfba7811c36e5def1?sel=62c69ddcfba7811c36e5def1
 * "Find Duplicates " https://www.codewars.com/kumite/62c6b9c4c52923003cee9975?sel=62c6b9c4c52923003cee9975
 * "Fixed-length integer partitions" https://www.codewars.com/kumite/62c750e020d291003e381429?sel=62c750e020d291003e381429
@@ -112,12 +105,10 @@
 * "Finding length of the sequence" https://www.codewars.com/kumite/62c884b58984fe0014b084dc?sel=62c884b58984fe0014b084dc
 * "Binary Pyramid 101" https://www.codewars.com/kumite/62c92609edc75c002395e179?sel=62c92609edc75c002395e179
 * "Dragon's Curve" https://www.codewars.com/kumite/62c99ccccef6f1004adfb7e4?sel=62c99ccccef6f1004adfb7e4
-* "Calculate Pyramid Height" https://www.codewars.com/kumite/62caab53a868a8001b018602?sel=62caab53a868a8001b018602
 * "Union of Intervals" https://www.codewars.com/kumite/62cc256a1d1c52003da5157f?sel=62cc256a1d1c52003da5157f
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62cbdda9d32bd6183bd511c5?sel=62cbdda9d32bd6183bd511c5
 * "Faro Shuffle Count" https://www.codewars.com/kumite/62cd63ee075956004bb6b232?sel=62cd63ee075956004bb6b232
 * "Hero's root" https://www.codewars.com/kumite/62cd9f404ffff63668369e31?sel=62cd9f404ffff63668369e31
-* "Fun with binary numbers" https://www.codewars.com/kumite/62ce66ec5bba553201bac242?sel=62ce66ec5bba553201bac242
 *  "Big Factorial" https://www.codewars.com/kumite/62ce80bcbf218d000ebd1dae?sel=62ce80bcbf218d000ebd1dae
 * "longest_palindrome" https://www.codewars.com/kumite/62ceafc93497fb002464cd90?sel=62ceafc93497fb002464cd90
 * "Number of Divisions" https://www.codewars.com/kumite/62d1d313b8aa7700512ab30f?sel=62d1d313b8aa7700512ab30f
