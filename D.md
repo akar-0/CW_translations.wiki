@@ -11,10 +11,8 @@
 * "Frog jumping" https://www.codewars.com/kumite/62ded5eda7e5690028d1688e?sel=62ded5eda7e5690028d1688e
 * "The fusc function -- Part 2" https://www.codewars.com/kumite/62dfaf56c1e63391a2fae391?sel=62dfaf56c1e63391a2fae391
 * "Odd Magic Square" https://www.codewars.com/kumite/62dfcac04c75c190989a3521?sel=62dfcac04c75c190989a3521
-* "The Clockwise Spiral" https://www.codewars.com/kumite/62dff17fc1e633e215fae1e0?sel=62dff17fc1e633e215fae1e0
 * "Simple Fun #27: Rectangle Rotation" https://www.codewars.com/kumite/62e034a54129156a9d0def9f?sel=62e034a54129156a9d0def9f
 * "Number of integer partitions" https://www.codewars.com/kumite/62e0f63529618a0024bc02eb?sel=62e0f63529618a0024bc02eb
-* "Find the nth Reverse Number (Extreme)" https://www.codewars.com/kumite/62e105f72ae6b300179d0c8a?sel=62e105f72ae6b300179d0c8a
 * "Sum of Intervals" https://www.codewars.com/kumite/62e11b7ab3d2c518e6f59ee7?sel=62e11b7ab3d2c518e6f59ee7
 * "Human readable duration format" https://www.codewars.com/kumite/62e1279a29618a004bbc0b8a?sel=62e1279a29618a004bbc0b8a
 * "Lowest base system" https://www.codewars.com/kumite/62e13be319d25c003b5c3a20?sel=62e13be319d25c003b5c3a20
@@ -29,7 +27,6 @@
 * "Find Nearest square number" https://www.codewars.com/kumite/62e3004a9db63b005af3bbe8?sel=62e3004a9db63b005af3bbe8
 * "Sort the odd" https://www.codewars.com/kumite/62e30bd216d2d6000f7accb2?sel=62e30bd216d2d6000f7accb2
 * "Tribonacci Sequence" https://www.codewars.com/kumite/62e3231d8852220016cbf846?sel=62e3231d8852220016cbf846
-* "Interlocking Binary Pairs" https://www.codewars.com/kumite/62e389239db63b001bf3c7b8?sel=62e389239db63b001bf3c7b8
 * "Square(n) Sum" https://www.codewars.com/kumite/62e396397eea76005fdaa867?sel=62e396397eea76005fdaa867
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62e3ac0fa17536001f9a50ab?sel=62e3ac0fa17536001f9a50ab
 * "Collatz" https://www.codewars.com/kumite/62e3f14c9db63b0020f3d810?sel=62e3f14c9db63b0020f3d810
