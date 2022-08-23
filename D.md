@@ -61,7 +61,6 @@
 * "Prime Factors" https://www.codewars.com/kumite/62e8d9ad8c5e9a001209d982?sel=62e8d9ad8c5e9a001209d982
 * "Love vs friendship" https://www.codewars.com/kumite/62e8fb41e9e5ef000fde5d36?sel=62e8fb41e9e5ef000fde5d36
 * "Rule 30" https://www.codewars.com/kumite/62e901e3c220900030ca5a35?sel=62e901e3c220900030ca5a35
-* "int32 to IPv4" https://www.codewars.com/kumite/62e937dec220907a7aca53f7?sel=62e937dec220907a7aca53f7
 * "Pack Some Chocolates" https://www.codewars.com/kumite/62e946b8b60d0d003d8cc258?sel=62e946b8b60d0d003d8cc258
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e9678df5be69003eae214a?sel=62e9678df5be69003eae214a
 * "Array.diff" https://www.codewars.com/kumite/62e9792930e5dc005765f5ac?sel=62e9792930e5dc005765f5ac
