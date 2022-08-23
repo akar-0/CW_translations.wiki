@@ -23,7 +23,6 @@
 * "Consecutive Vowels in a String" https://www.codewars.com/kumite/62d2a11212c96300309244a7?sel=62d2a11212c96300309244a7
 * "You're a square!" https://www.codewars.com/kumite/62d2c65a1d55f3004e6b613e?sel=62d2c65a1d55f3004e6b613e
 * "Largest 5 digit number in a series" https://www.codewars.com/kumite/62d2d8d659f7fa006760b614?sel=62d2d8d659f7fa006760b614
-* "Speed Control" https://www.codewars.com/kumite/62d2fccced33f2003e17456e?sel=62d2fccced33f2003e17456e
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/62d3b8c1d32b8c003917e073?sel=62d3b8c1d32b8c003917e073
 * "Coding 3min: Father and Son" https://www.codewars.com/kumite/62d40ac1ab9db80049540e6e?sel=62d40ac1ab9db80049540e6e
 * [Smallest possible sum](https://www.codewars.com/kumite/62d44387c346e300557e541c?sel=62d44387c346e300557e541c)
@@ -42,7 +41,6 @@
 * "Simple Fun #10: Range Bit Counting" https://www.codewars.com/kumite/62debba9b8dd31002fee5888?sel=62debba9b8dd31002fee5888
 * "Area of an arrow" https://www.codewars.com/kumite/62df929d0371af0017868dd6?sel=62df929d0371af0017868dd6
 * "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e273b94d807d004801158f?sel=62e273b94d807d004801158f
-* "Hanoi record" https://www.codewars.com/kumite/62e4defe16d2d6005d7b029d?sel=62e4defe16d2d6005d7b029d
 * "Upper <body> Strength" https://www.codewars.com/kumite/62e6a881323f44f1ad546030?sel=62e6a881323f44f1ad546030   BSR / LZCNT (iLOG2)
 * "Number of Decimal Digits" https://www.codewars.com/kumite/62e6fa2c84f6a2003c6dbb73?sel=62e6fa2c84f6a2003c6dbb73
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e7da64474e950016679ded?sel=62e7da64474e950016679ded
@@ -59,3 +57,6 @@
 * "Most profit from stock quotes" https://www.codewars.com/kumite/62d79a89ab9db8f63c540eaf?sel=62d79a89ab9db8f63c540eaf
 * "Race Ceremony" https://www.codewars.com/kumite/62cfb32c5bba550016baf7f5?sel=62cfb32c5bba550016baf7f5
 * [Return the closest number multiple of 10](https://www.codewars.com/kata/58249d08b81f70a2fc0001a4) 
+* "Speed Control" https://www.codewars.com/kumite/62d2fccced33f2003e17456e?sel=62d2fccced33f2003e17456e
+* "Hanoi record" https://www.codewars.com/kumite/62e4defe16d2d6005d7b029d?sel=62e4defe16d2d6005d7b029d
+
