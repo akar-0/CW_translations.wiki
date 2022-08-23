@@ -149,7 +149,6 @@
 * "Add Length" https://www.codewars.com/kumite/62fd28a27d267a6c8046be5b?sel=62fd28a27d267a6c8046be5b
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/62fe245f26e44c004a17514c?sel=62fe245f26e44c004a17514c
 * "Binary multiple of 3" https://www.codewars.com/kumite/62fe52d0e476d101c1dbc1e0?sel=62fe52d0e476d101c1dbc1e0
-* "Pete, the baker" https://www.codewars.com/kumite/62ff9dbe035f8d0030985801?sel=62ff9dbe035f8d0030985801
 * "Tetris Series #1 — Scoring System" https://www.codewars.com/kumite/62ffbc5a211df8006a4b860f?sel=62ffbc5a211df8006a4b860f
 * "Sort array by string length" https://www.codewars.com/kumite/62fffcb98298f3005da87594?sel=62fffcb98298f3005da87594
 * "Land perimeter" https://www.codewars.com/kumite/630081e4b4e54c005999be6d?sel=630081e4b4e54c005999be6d
