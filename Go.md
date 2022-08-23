@@ -34,7 +34,6 @@
 * "Coprime Validator" https://www.codewars.com/kumite/629dd868a662fd0017594a2d?sel=629dd868a662fd0017594a2d
 * "CSV representation of array" https://www.codewars.com/kumite/629e6cbcca718c0b5d6750f3?sel=629e6cbcca718c0b5d6750f3
 * "Rotate Array" https://www.codewars.com/kumite/629e845a24b9810c4c3b34fd?sel=629e845a24b9810c4c3b34fd
-* "Longest Palindromic Substring (Linear)" https://www.codewars.com/kumite/62a168df0d57ba0017de37f2?sel=62a168df0d57ba0017de37f2
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/62a23e9db070a3001653b5cf?sel=62a23e9db070a3001653b5cf
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a4566a3abc8d003a965ce3?sel=62a4566a3abc8d003a965ce3
 * "Kids and candies" https://www.codewars.com/kumite/62a48f3e3abc8d377f965c1b?sel=62a48f3e3abc8d377f965c1b
