@@ -143,4 +143,5 @@
 * "Rotate Array" https://www.codewars.com/kumite/6305c75a494853005d9d569c?sel=6305c75a494853005d9d569c
 * "CSV representation of array" https://www.codewars.com/kumite/6305ca971641f60023a2d57f?sel=6305ca971641f60023a2d57f
 * "Scramblies" https://www.codewars.com/kumite/6305f573494853005d9d5e27?sel=6305f573494853005d9d5e27
+* "Sorting by bits" https://www.codewars.com/kumite/6306617b83b08631430cf94e?sel=6306617b83b08631430cf94e
 
