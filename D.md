@@ -142,4 +142,5 @@
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/6305164d4165bdb35bd93cd3?sel=6305164d4165bdb35bd93cd3
 * "Rotate Array" https://www.codewars.com/kumite/6305c75a494853005d9d569c?sel=6305c75a494853005d9d569c
 * "CSV representation of array" https://www.codewars.com/kumite/6305ca971641f60023a2d57f?sel=6305ca971641f60023a2d57f
+* "Scramblies" https://www.codewars.com/kumite/6305f573494853005d9d5e27?sel=6305f573494853005d9d5e27
 
