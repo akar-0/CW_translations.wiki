@@ -140,4 +140,5 @@
 * "Group in 10s" https://www.codewars.com/kumite/6304872159fa470017c4b869?sel=6304872159fa470017c4b869
 * "Look and say numbers" https://www.codewars.com/kumite/6304a0b7b2fd220015290d94?sel=6304a0b7b2fd220015290d94
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/6305164d4165bdb35bd93cd3?sel=6305164d4165bdb35bd93cd3
+* "Rotate Array" https://www.codewars.com/kumite/6305c75a494853005d9d569c?sel=6305c75a494853005d9d569c
 
