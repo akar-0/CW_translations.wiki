@@ -147,4 +147,5 @@
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/630669394fadcd3c9f7f62db?sel=630669394fadcd3c9f7f62db
 * "Integer depth" https://www.codewars.com/kumite/63066e9a4301b1003d8418af?sel=63066e9a4301b1003d8418af
 * "Typing series #1 --> the [backspace] function" https://www.codewars.com/kumite/630670984301b100308417b8?sel=630670984301b100308417b8
+* "Coding 3min : Remove screws I" https://www.codewars.com/kumite/63067a5537f67000363e0525?sel=63067a5537f67000363e0525
 
