@@ -146,4 +146,5 @@
 * "Sorting by bits" https://www.codewars.com/kumite/6306617b83b08631430cf94e?sel=6306617b83b08631430cf94e
 * "Calculate Pyramid Height" https://www.codewars.com/kumite/630669394fadcd3c9f7f62db?sel=630669394fadcd3c9f7f62db
 * "Integer depth" https://www.codewars.com/kumite/63066e9a4301b1003d8418af?sel=63066e9a4301b1003d8418af
+* "Typing series #1 --> the [backspace] function" https://www.codewars.com/kumite/630670984301b100308417b8?sel=630670984301b100308417b8
 
