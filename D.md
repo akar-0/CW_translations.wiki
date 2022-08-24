@@ -148,4 +148,5 @@
 * "Coding 3min : Remove screws I" https://www.codewars.com/kumite/63067a5537f67000363e0525?sel=63067a5537f67000363e0525
 * "Binary Pyramid 101" https://www.codewars.com/kumite/63067d726a30e8001601bb7c?sel=63067d726a30e8001601bb7c
 * "Number of Divisions" https://www.codewars.com/kumite/630681ce37f67006a13e0412?sel=630681ce37f67006a13e0412
+* "Finding length of the sequence" https://www.codewars.com/kumite/630686f21b65270064c3aca5?sel=630686f21b65270064c3aca5
 
