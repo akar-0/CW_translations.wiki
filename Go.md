@@ -123,3 +123,4 @@
 * "Flatten and sort an array" https://www.codewars.com/kumite/63011d08acfb8d36e55bb62f?sel=63011d08acfb8d36e55bb62f
 * "Palindrome chain length" https://www.codewars.com/kumite/6301f3d1fec3890024bcbf33?sel=6301f3d1fec3890024bcbf33
 * "Compare powers" https://www.codewars.com/kumite/630733e6c210ae003b020a4e?sel=630733e6c210ae003b020a4e
+* "Unique Strings" https://www.codewars.com/kumite/6307a7fec210ae3b58cdaf9b?sel=6307a7fec210ae3b58cdaf9b
