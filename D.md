@@ -157,6 +157,7 @@
 * "Make the Deadfish Swim" https://www.codewars.com/kumite/63077b19c33a3403537b782c?sel=63077b19c33a3403537b782c
 * "Binary Contiguous Array" https://www.codewars.com/kumite/6307ad694a8d8b441439dd56?sel=6307ad694a8d8b441439dd56
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/6307be10c33a3453be7b734b?sel=6307be10c33a3453be7b734b
+* "Kids and candies" https://www.codewars.com/kumite/6307d02988531e4258286316?sel=6307d02988531e4258286316
 
 
 
