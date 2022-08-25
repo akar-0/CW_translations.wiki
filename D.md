@@ -154,6 +154,7 @@
 * "Compare powers" https://www.codewars.com/kumite/6307326ec210ae000f02092c?sel=6307326ec210ae000f02092c
 * "What century is it?" https://www.codewars.com/kumite/630771e988531e038a285dfc?sel=630771e988531e038a285dfc
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/6307739bdd2313000e11bd93?sel=6307739bdd2313000e11bd93
+* "Make the Deadfish Swim" https://www.codewars.com/kumite/63077b19c33a3403537b782c?sel=63077b19c33a3403537b782c
 
 
 
