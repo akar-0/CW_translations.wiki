@@ -156,6 +156,7 @@
 * "Delete occurrences of an element if it occurs more than n times" https://www.codewars.com/kumite/6307739bdd2313000e11bd93?sel=6307739bdd2313000e11bd93
 * "Make the Deadfish Swim" https://www.codewars.com/kumite/63077b19c33a3403537b782c?sel=63077b19c33a3403537b782c
 * "Back and forth then Reverse!" https://www.codewars.com/kumite/630784b079fc2402542a9c4e?sel=630784b079fc2402542a9c4e
+* "Back and forth then Reverse!" https://www.codewars.com/kumite/630784b079fc2402542a9c4e?sel=630784b079fc2402542a9c4e
 
 
 
