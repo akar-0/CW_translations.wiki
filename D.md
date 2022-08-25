@@ -144,7 +144,6 @@
 * "CSV representation of array" https://www.codewars.com/kumite/6305ca971641f60023a2d57f?sel=6305ca971641f60023a2d57f
 * "Scramblies" https://www.codewars.com/kumite/6305f573494853005d9d5e27?sel=6305f573494853005d9d5e27
 * "Sorting by bits" https://www.codewars.com/kumite/6306617b83b08631430cf94e?sel=6306617b83b08631430cf94e
-* "Typing series #1 --> the [backspace] function" https://www.codewars.com/kumite/630670984301b100308417b8?sel=630670984301b100308417b8
 * "Coding 3min : Remove screws I" https://www.codewars.com/kumite/63067a5537f67000363e0525?sel=63067a5537f67000363e0525
 * "Binary Pyramid 101" https://www.codewars.com/kumite/63067d726a30e8001601bb7c?sel=63067d726a30e8001601bb7c
 * "Number of Divisions" https://www.codewars.com/kumite/630681ce37f67006a13e0412?sel=630681ce37f67006a13e0412
