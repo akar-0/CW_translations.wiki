@@ -8,7 +8,6 @@
 * "Merged String Checker" https://www.codewars.com/kumite/628b70c2739c50004ad810fc?sel=628b70c2739c50004ad810fc
 * "Find the unique string" https://www.codewars.com/kumite/628bcf281306ee000fbbe660?sel=628bcf281306ee000fbbe660
 * "Bijective Binary" https://www.codewars.com/kumite/628beae34da60d0031898eef?sel=628beae34da60d0031898eef
-* "Reach Me and Sum my Digits" https://www.codewars.com/kumite/628c78524554220064546f27?sel=628c78524554220064546f27
 * "A Simple Music Encoder" https://www.codewars.com/kumite/628c8270fcbd190015d9dffd?sel=628c8270fcbd190015d9dffd
 * "Rank Vector" https://www.codewars.com/kumite/628d3261b091df003c1f0f8c?sel=628d3261b091df003c1f0f8c
 * "String incrementer" https://www.codewars.com/kumite/628dcc0645fef38508c663b7?sel=628dcc0645fef38508c663b7
