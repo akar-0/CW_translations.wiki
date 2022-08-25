@@ -152,3 +152,4 @@
 * "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/63069a3c79fc2410bdac6a53?sel=63069a3c79fc2410bdac6a53
 * "Rot13" https://www.codewars.com/kumite/6306fc1579fc240016ac7867?sel=6306fc1579fc240016ac7867
 * "Compare powers" https://www.codewars.com/kumite/6307326ec210ae000f02092c?sel=6307326ec210ae000f02092c
+* "What century is it?" https://www.codewars.com/kumite/630771e988531e038a285dfc?sel=630771e988531e038a285dfc
