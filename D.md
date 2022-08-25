@@ -152,3 +152,4 @@
 * "Odd-Even String Sort" https://www.codewars.com/kumite/63069725c210ae002901f72b?sel=63069725c210ae002901f72b
 * "The maximum sum value of ranges -- Challenge version" https://www.codewars.com/kumite/63069a3c79fc2410bdac6a53?sel=63069a3c79fc2410bdac6a53
 * "Rot13" https://www.codewars.com/kumite/6306fc1579fc240016ac7867?sel=6306fc1579fc240016ac7867
+* "Compare powers" https://www.codewars.com/kumite/6307326ec210ae000f02092c?sel=6307326ec210ae000f02092c
