@@ -162,9 +162,9 @@
 * "Binary Representation of an Integer" https://www.codewars.com/kumite/63085d6f70f3ac000f29062c?sel=63085d6f70f3ac000f29062c
 * "Detect Pangram" https://www.codewars.com/kumite/6308634a2eb591003d420668?sel=6308634a2eb591003d420668
 * "Convert a string to an array" https://www.codewars.com/kumite/63086b97f227540029a5a37a?sel=63086b97f227540029a5a37a
-* "Coprime Validator" https://www.codewars.com/kumite/63087144f22754005da5a487?sel=63087144f22754005da5a487
 * "Bin to Decimal" https://www.codewars.com/kumite/630872e0f227540029a5a483?sel=630872e0f227540029a5a483
 * "What is between?" https://www.codewars.com/kumite/6308779bf227540050a5a5a0?sel=6308779bf227540050a5a5a0
+* "Mastermind Hint Pegs" https://www.codewars.com/kumite/63087b30f227540029a5a5f0?sel=63087b30f227540029a5a5f0
 
 
 
