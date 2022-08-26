@@ -166,6 +166,7 @@
 * "What is between?" https://www.codewars.com/kumite/6308779bf227540050a5a5a0?sel=6308779bf227540050a5a5a0
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/63087b30f227540029a5a5f0?sel=63087b30f227540029a5a5f0
 * "Replace With Alphabet Position" https://www.codewars.com/kumite/63087f7ff22754005da5a6e5?sel=63087f7ff22754005da5a6e5
+* "Valid Chess Moves" https://www.codewars.com/kumite/63088abf966bf5003d4acd61?sel=63088abf966bf5003d4acd61
 
 
 
