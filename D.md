@@ -158,6 +158,7 @@
 * "Binary Contiguous Array" https://www.codewars.com/kumite/6307ad694a8d8b441439dd56?sel=6307ad694a8d8b441439dd56
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/6307be10c33a3453be7b734b?sel=6307be10c33a3453be7b734b
 * "Kids and candies" https://www.codewars.com/kumite/6307d02988531e4258286316?sel=6307d02988531e4258286316
+* "Replace With Alphabet Position" https://www.codewars.com/kumite/6308539bc210ae3b58cdc158?sel=6308539bc210ae3b58cdc158
 
 
 
