@@ -159,6 +159,7 @@
 * "Simple Fun #26: Weak Numbers" https://www.codewars.com/kumite/6307be10c33a3453be7b734b?sel=6307be10c33a3453be7b734b
 * "Kids and candies" https://www.codewars.com/kumite/6307d02988531e4258286316?sel=6307d02988531e4258286316
 * "Replace With Alphabet Position" https://www.codewars.com/kumite/6308539bc210ae3b58cdc158?sel=6308539bc210ae3b58cdc158
+* "Binary Representation of an Integer" https://www.codewars.com/kumite/63085d6f70f3ac000f29062c?sel=63085d6f70f3ac000f29062c
 
 
 
