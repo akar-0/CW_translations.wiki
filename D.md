@@ -168,6 +168,7 @@
 * "Replace With Alphabet Position" https://www.codewars.com/kumite/63087f7ff22754005da5a6e5?sel=63087f7ff22754005da5a6e5
 * "Valid Chess Moves" https://www.codewars.com/kumite/63088abf966bf5003d4acd61?sel=63088abf966bf5003d4acd61
 * "Base -2" https://www.codewars.com/kumite/6308930d966bf500304aceba?sel=6308930d966bf500304aceba
+*"Knapsack Part 1 - The Greedy Solution" https://www.codewars.com/kumite/6308a000966bf52d374ac7a0?sel=6308a000966bf52d374ac7a0
 
 
 
