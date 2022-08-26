@@ -132,7 +132,6 @@
 * "Missing number in Unordered Arithmetic Progression" https://www.codewars.com/kumite/6302359660364f02b598c50b?sel=6302359660364f02b598c50b
 * "Simple Fun #166: Best Match" https://www.codewars.com/kumite/6303abe735735b059135a227?sel=6303abe735735b059135a227
 * " Calculate Fibonacci return count of digit occurrences" https://www.codewars.com/kumite/6303babd35735b059135a45a?sel=6303babd35735b059135a45a
-* "ASCII Fun #2: Funny Dots" https://www.codewars.com/kumite/6303d113fedd5457423f7b9b?sel=6303d113fedd5457423f7b9b
 * "Handshake problem" https://www.codewars.com/kumite/6304841bd8324c00358ad328?sel=6304841bd8324c00358ad328
 * "Simple Fun #159: Middle Permutation" https://www.codewars.com/kumite/63047ff74165bd0c3bd93e9d?sel=63047ff74165bd0c3bd93e9d
 * "Pete, the baker" https://www.codewars.com/kumite/62ff9dbe035f8d0030985801?sel=62ff9dbe035f8d0030985801
@@ -165,7 +164,7 @@
 * "Bin to Decimal" https://www.codewars.com/kumite/630872e0f227540029a5a483?sel=630872e0f227540029a5a483
 * "What is between?" https://www.codewars.com/kumite/6308779bf227540050a5a5a0?sel=6308779bf227540050a5a5a0
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/63087b30f227540029a5a5f0?sel=63087b30f227540029a5a5f0
-* "Replace With Alphabet Position" https://www.codewars.com/kumite/63087f7ff22754005da5a6e5?sel=63087f7ff22754005da5a6e5
+* "Basics 09: Shifting Bits, right...?" https://www.codewars.com/kumite/63087f7ff22754005da5a6e5?sel=63087f7ff22754005da5a6e5
 * "Valid Chess Moves" https://www.codewars.com/kumite/63088abf966bf5003d4acd61?sel=63088abf966bf5003d4acd61
 * "Base -2" https://www.codewars.com/kumite/6308930d966bf500304aceba?sel=6308930d966bf500304aceba
 *"Knapsack Part 1 - The Greedy Solution" https://www.codewars.com/kumite/6308a000966bf52d374ac7a0?sel=6308a000966bf52d374ac7a0
