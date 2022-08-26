@@ -26,7 +26,6 @@
 * "Sums of Perfect Squares" https://www.codewars.com/kumite/62d3b8c1d32b8c003917e073?sel=62d3b8c1d32b8c003917e073
 * "Coding 3min: Father and Son" https://www.codewars.com/kumite/62d40ac1ab9db80049540e6e?sel=62d40ac1ab9db80049540e6e
 * [Smallest possible sum](https://www.codewars.com/kumite/62d44387c346e300557e541c?sel=62d44387c346e300557e541c)
-* "Wilson primes" https://www.codewars.com/kumite/62d52c609769c5004209957c?sel=62d52c609769c5004209957c
 * "SpeedCode #2 - Array Madness" https://www.codewars.com/kumite/62d54a09755819003dffc9fe?sel=62d54a09755819003dffc9fe
 * "Three sticks" https://www.codewars.com/kumite/62d5cd437558193f3affd437?sel=62d5cd437558193f3affd437
 * "Back and forth then Reverse!" https://www.codewars.com/kumite/62d6fab3ab9db8f67353fe3f?sel=62d6fab3ab9db8f67353fe3f
