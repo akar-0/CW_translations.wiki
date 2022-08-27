@@ -166,6 +166,5 @@
 * "Base -2" https://www.codewars.com/kumite/6308930d966bf500304aceba?sel=6308930d966bf500304aceba
 *"Knapsack Part 1 - The Greedy Solution" https://www.codewars.com/kumite/6308a000966bf52d374ac7a0?sel=6308a000966bf52d374ac7a0
 * "Longest Strict Bouncy Subarray" https://www.codewars.com/kumite/6308c33d966bf52c5e4acd0f?sel=6308c33d966bf52c5e4acd0f
-* "Error correction #1 - Hamming Code" https://www.codewars.com/kumite/6308d157966bf52c5e4acf88?sel=6308d157966bf52c5e4acf88
 
 
