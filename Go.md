@@ -22,7 +22,6 @@
 * "Differentiate a polynomial" https://www.codewars.com/kumite/62989548870df10cc179c821?sel=62989548870df10cc179c821
 * "Convert a string to an array" https://www.codewars.com/kumite/629ba582b05f821b256708df?sel=629ba582b05f821b256708df
 * "Who likes it?" https://www.codewars.com/kumite/629dc4c66a0bc0a7cf28fc3f?sel=629dc4c66a0bc0a7cf28fc3f
-* "CSV representation of array" https://www.codewars.com/kumite/629e6cbcca718c0b5d6750f3?sel=629e6cbcca718c0b5d6750f3
 * "Rotate Array" https://www.codewars.com/kumite/629e845a24b9810c4c3b34fd?sel=629e845a24b9810c4c3b34fd
 * "Alphabetic Anagrams" https://www.codewars.com/kumite/62a23e9db070a3001653b5cf?sel=62a23e9db070a3001653b5cf
 * "Sum a list but ignore any duplicates" https://www.codewars.com/kumite/62a4566a3abc8d003a965ce3?sel=62a4566a3abc8d003a965ce3
