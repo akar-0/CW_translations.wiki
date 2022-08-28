@@ -167,5 +167,6 @@
 *"Knapsack Part 1 - The Greedy Solution" https://www.codewars.com/kumite/6308a000966bf52d374ac7a0?sel=6308a000966bf52d374ac7a0
 * "Gravity Flip" https://www.codewars.com/kumite/630a68a7c281100043ad8723?sel=630a68a7c281100043ad8723
 * "Gravity Flip (3D version)" https://www.codewars.com/kumite/630b78ecf8f0bf000f682ae8?sel=630b78ecf8f0bf000f682ae8
+* "String -> N iterations -> String" https://www.codewars.com/kumite/630b88e4f5800de60f80c5ed?sel=630b88e4f5800de60f80c5ed
 
 
