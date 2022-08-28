@@ -150,3 +150,4 @@
 * "Land perimeter" https://www.codewars.com/kumite/630081e4b4e54c005999be6d?sel=630081e4b4e54c005999be6d
 * "Last digits of N^2 == N" https://www.codewars.com/kumite/62fe7ed716c2a900230fdbb1?sel=62fe7ed716c2a900230fdbb1
 * "Palindrome chain length" https://www.codewars.com/kumite/6301e3afacfb8d00645bd177?sel=6301e3afacfb8d00645bd177
+* "By the Power Set of Castle Grayskull" https://www.codewars.com/kumite/630ba3e7966bf5e74adc6ec9?sel=630ba3e7966bf5e74adc6ec9
