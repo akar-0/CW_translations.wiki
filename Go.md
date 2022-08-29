@@ -122,3 +122,4 @@
 * "Flatten and sort an array" https://www.codewars.com/kumite/63011d08acfb8d36e55bb62f?sel=63011d08acfb8d36e55bb62f
 * "Palindrome chain length" https://www.codewars.com/kumite/6301f3d1fec3890024bcbf33?sel=6301f3d1fec3890024bcbf33
 * "Compare powers" https://www.codewars.com/kumite/630733e6c210ae003b020a4e?sel=630733e6c210ae003b020a4e
+* "Don't give me five! Really!" https://www.codewars.com/kumite/630ca11fe3c3a3625815bdc6?sel=630ca11fe3c3a3625815bdc6
