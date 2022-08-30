@@ -171,5 +171,6 @@
 * "Don't give me five! Really!" https://www.codewars.com/kumite/630c8f3a9b25f4b49cca4100?sel=630c8f3a9b25f4b49cca4100
 * "Pell Numbers" https://www.codewars.com/kumite/630dd056b53e7e00171271cd?sel=630dd056b53e7e00171271cd
 * "Sum of Cubes" https://www.codewars.com/kumite/630ddffec8e17800241b9edc?sel=630ddffec8e17800241b9edc
+* "Filling an array (part 1)" https://www.codewars.com/kumite/630e28ec0289bf13d5db125e?sel=630e28ec0289bf13d5db125e
 
 
