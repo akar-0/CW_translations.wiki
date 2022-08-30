@@ -171,5 +171,6 @@
 * "By the Power Set of Castle Grayskull" https://www.codewars.com/kumite/630baeb7966bf5dfc5dc70be?sel=630baeb7966bf5dfc5dc70be
 * "Don't give me five! Really!" https://www.codewars.com/kumite/630c8f3a9b25f4b49cca4100?sel=630c8f3a9b25f4b49cca4100
 * "Pell Numbers" https://www.codewars.com/kumite/630dd056b53e7e00171271cd?sel=630dd056b53e7e00171271cd
+* "Sum of Cubes" https://www.codewars.com/kumite/630ddffec8e17800241b9edc?sel=630ddffec8e17800241b9edc
 
 
