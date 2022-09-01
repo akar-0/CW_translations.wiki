@@ -164,13 +164,10 @@
 * "Valid Chess Moves" https://www.codewars.com/kumite/63088abf966bf5003d4acd61?sel=63088abf966bf5003d4acd61
 * "Base -2" https://www.codewars.com/kumite/6308930d966bf500304aceba?sel=6308930d966bf500304aceba
 *"Knapsack Part 1 - The Greedy Solution" https://www.codewars.com/kumite/6308a000966bf52d374ac7a0?sel=6308a000966bf52d374ac7a0
-* "Gravity Flip" https://www.codewars.com/kumite/630a68a7c281100043ad8723?sel=630a68a7c281100043ad8723
-* "Gravity Flip (3D version)" https://www.codewars.com/kumite/630b78ecf8f0bf000f682ae8?sel=630b78ecf8f0bf000f682ae8
 * "String -> N iterations -> String" https://www.codewars.com/kumite/630b88e4f5800de60f80c5ed?sel=630b88e4f5800de60f80c5ed
 * "By the Power Set of Castle Grayskull" https://www.codewars.com/kumite/630baeb7966bf5dfc5dc70be?sel=630baeb7966bf5dfc5dc70be
 * "Don't give me five! Really!" https://www.codewars.com/kumite/630c8f3a9b25f4b49cca4100?sel=630c8f3a9b25f4b49cca4100
 * "Pell Numbers" https://www.codewars.com/kumite/630dd056b53e7e00171271cd?sel=630dd056b53e7e00171271cd
 * "Sum of Cubes" https://www.codewars.com/kumite/630ddffec8e17800241b9edc?sel=630ddffec8e17800241b9edc
-* "Filling an array (part 1)" https://www.codewars.com/kumite/630e28ec0289bf13d5db125e?sel=630e28ec0289bf13d5db125e
 
 
