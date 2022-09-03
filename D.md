@@ -169,5 +169,6 @@
 * "Don't give me five! Really!" https://www.codewars.com/kumite/630c8f3a9b25f4b49cca4100?sel=630c8f3a9b25f4b49cca4100
 * "Pell Numbers" https://www.codewars.com/kumite/630dd056b53e7e00171271cd?sel=630dd056b53e7e00171271cd
 * "Sum of Cubes" https://www.codewars.com/kumite/630ddffec8e17800241b9edc?sel=630ddffec8e17800241b9edc
+* "Distinct contiguous elements in every window of size k" https://www.codewars.com/kumite/631327c9d69f2b0023a1d1af?sel=631327c9d69f2b0023a1d1af
 
 
