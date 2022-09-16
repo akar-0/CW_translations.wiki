@@ -160,6 +160,7 @@
 * "Insane Coloured Triangles" https://www.codewars.com/kumite/620aac4d57240a000e312e3f?sel=620aac4d57240a000e312e3f
 * "Square and Cube of a Number Become Prime When Reversed" https://www.codewars.com/kumite/62ee0c307290410016a06652?sel=62ee0c307290410016a06652
 * "Permute a Palindrome" https://www.codewars.com/kumite/6309209110d40d001cf08fdb?sel=6309209110d40d001cf08fdb
+* "Ordered Count of Characters" https://www.codewars.com/kumite/6323e2eba4c0cf0058eef956?sel=6323e2eba4c0cf0058eef956
 
 
 > forks
