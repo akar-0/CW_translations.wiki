@@ -1,2 +1,1 @@
-* "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e2647f5d64d40057b38fbd?sel=62e2647f5d64d40057b38fbd
 * "Upper <body> Strength" https://www.codewars.com/kumite/62e6a62a323f44ce8b546057?sel=62e6a62a323f44ce8b546057
