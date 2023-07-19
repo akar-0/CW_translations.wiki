@@ -1,6 +1,6 @@
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926 [Approved]
-* "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7
+* "Simple Fun #101: Regular Months" https://www.codewars.com/kumite/6222a1cc213533000ec689e7?sel=6222a1cc213533000ec689e7 [Approved]
 * "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0
 * "Simple Fun #266: K Bits Digits" https://www.codewars.com/kumite/6226fc602bd7a21a60cdaff2?sel=6226fc602bd7a21a60cdaff2
 * "Alphabet symmetry" https://www.codewars.com/kumite/62285717d207f6006587fee0?sel=62285717d207f6006587fee0
