@@ -5,7 +5,7 @@
 * "Simple Fun #266: K Bits Digits" https://www.codewars.com/kumite/6226fc602bd7a21a60cdaff2?sel=6226fc602bd7a21a60cdaff2 [Approved]
 * "Alphabet symmetry" https://www.codewars.com/kumite/62285717d207f6006587fee0?sel=62285717d207f6006587fee0
 * "Binomial Expansion" https://www.codewars.com/kumite/6228937566b26a0064b9e9fb?sel=6228937566b26a0064b9e9fb
-* "Arabian String" https://www.codewars.com/kumite/62293921d207f60065882396?sel=62293921d207f60065882396
+* "Arabian String" https://www.codewars.com/kumite/62293921d207f60065882396?sel=62293921d207f60065882396 [Approved]
 * "Sum of the first nth term of Series" https://www.codewars.com/kumite/62295e8fede713000fed804a?sel=62295e8fede713000fed804a
 * "What century is it?" https://www.codewars.com/kumite/622980e6ede7130058ed8242?sel=622980e6ede7130058ed8242
 * "Grouped by commas" https://www.codewars.com/kumite/622acf092494ab00582c73c1?sel=622acf092494ab00582c73c1
