@@ -1,6 +1,5 @@
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "Binomial Expansion" https://www.codewars.com/kumite/6228937566b26a0064b9e9fb?sel=6228937566b26a0064b9e9fb
-* "Sum of the first nth term of Series" https://www.codewars.com/kumite/62295e8fede713000fed804a?sel=62295e8fede713000fed804a
 * "Grouped by commas" https://www.codewars.com/kumite/622acf092494ab00582c73c1?sel=622acf092494ab00582c73c1
 * "Find the divisors! " https://www.codewars.com/kumite/622b3cd6db3671000f48e778?sel=622b3cd6db3671000f48e778
 * "IP Address to Number" https://www.codewars.com/kumite/622bd192db3671001b48fe1b?sel=622bd192db3671001b48fe1b
