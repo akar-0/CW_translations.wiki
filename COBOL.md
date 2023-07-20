@@ -1,25 +1,15 @@
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
-* "Validate Credit Card Number" https://www.codewars.com/kumite/622292b4213533004ac68926?sel=622292b4213533004ac68926 [Approved]
-* "Sorting by bits" https://www.codewars.com/kumite/6223a7711366ee34575edfa0?sel=6223a7711366ee34575edfa0 [Approved]
-* "Simple Fun #266: K Bits Digits" https://www.codewars.com/kumite/6226fc602bd7a21a60cdaff2?sel=6226fc602bd7a21a60cdaff2 [Approved]
-* "Alphabet symmetry" https://www.codewars.com/kumite/62285717d207f6006587fee0?sel=62285717d207f6006587fee0
 * "Binomial Expansion" https://www.codewars.com/kumite/6228937566b26a0064b9e9fb?sel=6228937566b26a0064b9e9fb
-* "Arabian String" https://www.codewars.com/kumite/62293921d207f60065882396?sel=62293921d207f60065882396 [Approved]
 * "Sum of the first nth term of Series" https://www.codewars.com/kumite/62295e8fede713000fed804a?sel=62295e8fede713000fed804a
-* "What century is it?" https://www.codewars.com/kumite/622980e6ede7130058ed8242?sel=622980e6ede7130058ed8242
 * "Grouped by commas" https://www.codewars.com/kumite/622acf092494ab00582c73c1?sel=622acf092494ab00582c73c1
-* "Roman Numerals Encoder" https://www.codewars.com/kumite/622af0bfdb3671005348da2a?sel=622af0bfdb3671005348da2a
 * "Find the divisors! " https://www.codewars.com/kumite/622b3cd6db3671000f48e778?sel=622b3cd6db3671000f48e778
-* "Count Odd Numbers below n" https://www.codewars.com/kumite/622b8cc1d85eb90017ae6685?sel=622b8cc1d85eb90017ae6685
 * "IP Address to Number" https://www.codewars.com/kumite/622bd192db3671001b48fe1b?sel=622bd192db3671001b48fe1b
-* "Pull your words together, man!" https://www.codewars.com/kumite/622c8015848dbd0017b81667?sel=622c8015848dbd0017b81667
 * "Simple Pig Latin" https://www.codewars.com/kumite/622cb5ec143254002de8f81c?sel=622cb5ec143254002de8f81c
 * "Differentiate a polynomial" https://www.codewars.com/kumite/622d31e2ebb16a005776cb85?sel=622d31e2ebb16a005776cb85
 * "Matrix Trace" https://www.codewars.com/kumite/61b88d062331210008e7700d?sel=61b88d062331210008e7700d
 * "Remove duplicates from list" https://www.codewars.com/kumite/621e8ed2291990003824bf96?sel=621e8ed2291990003824bf96
 * "'x' marks the spot." https://www.codewars.com/kumite/622dc9a728bf330065cd67bb?sel=622dc9a728bf330065cd67bb
 * "Sum of Multiples" https://www.codewars.com/kumite/622dfd90d81e86003dfd67b1?sel=622dfd90d81e86003dfd67b1
-* "Simple Fun #1: Seats in Theater" https://www.codewars.com/kumite/622f2d9785b48900165b914a?sel=622f2d9785b48900165b914a
 * "Suzuki needs help lining up his students!" https://www.codewars.com/kumite/622fc2cc630a4300439f99dc?sel=622fc2cc630a4300439f99dc
 * "Help Suzuki count his vegetables...." https://www.codewars.com/kumite/62304b680954eb000e17edb3?sel=62304b680954eb000e17edb3
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/6230c5b6d190c40016be9520?sel=6230c5b6d190c40016be9520
@@ -71,7 +61,6 @@
 * "Stringy strings" https://www.codewars.com/kumite/624deb503e1d7b0024587f64?sel=624deb503e1d7b0024587f64
 * "Find the nth Digit of a Number" https://www.codewars.com/kumite/624df1897ee0d2001e7ad583?sel=624df1897ee0d2001e7ad583
 * "ASCII Shift Encryption/Decryption" https://www.codewars.com/kumite/624ec5bd48a8be003eec4b34?sel=624ec5bd48a8be003eec4b34
-* "Number-Star ladder" https://www.codewars.com/kumite/624f18f048a8be0065ec5378?sel=624f18f048a8be0065ec5378
 * "Fun with lists: indexOf" https://www.codewars.com/kumite/624f0506881dac004a73dc35?sel=624f0506881dac004a73dc35
 * "Fun with lists: LastIndexOf" https://www.codewars.com/kumite/6250107d06823f00317c2ab6?sel=6250107d06823f00317c2ab6
 * "Playing with passphrases" https://www.codewars.com/kumite/6251451d983b3500238fd7d5?sel=6251451d983b3500238fd7d5
@@ -117,7 +106,6 @@
 * "Circle area inside square" https://www.codewars.com/kumite/62782ba72c288147d7505536?sel=62782ba72c288147d7505536
 * "Simple Fun #217: Sort By Guide" https://www.codewars.com/kumite/6278993a4ecc2cc6a32eab2a?sel=6278993a4ecc2cc6a32eab2a
 * "From..To..Series #1: from m to n. Find the maximum range" https://www.codewars.com/kumite/6278f19d2c2881e3f9503eb1?sel=6278f19d2c2881e3f9503eb1
-* "Land perimeter" https://www.codewars.com/kumite/62794da7c16c9a47af937abd?sel=62794da7c16c9a47af937abd
 * "Hanging the curtains" https://www.codewars.com/kumite/627963e471359ac3a44517a4?sel=627963e471359ac3a44517a4
 * "Count letters in string" https://www.codewars.com/kumite/62796e17ad2ea6004b6d498f?sel=62796e17ad2ea6004b6d498f
 * "Infix to Postfix Converter" https://www.codewars.com/kata/52e864d1ffb6ac25db00017f/discuss/python
@@ -146,20 +134,10 @@
 * "Formula 1 Race" https://www.codewars.com/kumite/628978bf4a9bf860d1db9e1f?sel=628978bf4a9bf860d1db9e1f
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62a4d15466ef4400502a7256?sel=62a4d15466ef4400502a7256
 * "Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? " https://www.codewars.com/kumite/62aabca1ee7850003ee39d72?sel=62aabca1ee7850003ee39d72
-* "Consecutive Vowels in a String" https://www.codewars.com/kumite/62af6a7faf04a7006ae58b28?sel=62af6a7faf04a7006ae58b28
-* "Fibonacci, Tribonacci and friends" https://www.codewars.com/kumite/62b58643816b2c2309d796fa?sel=62b58643816b2c2309d796fa
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62b778da211432636c05d238?sel=62b778da211432636c05d238
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62ba11fd7a7e7e005c461480?sel=62ba11fd7a7e7e005c461480
-* "Simple Fun #170: Sum Groups" https://www.codewars.com/kumite/62ba919951eb601fa63cd9c8?sel=62ba919951eb601fa63cd9c8
 * "Replace every nth" https://www.codewars.com/kumite/62bf6b263e03cc000ff8ec03?sel=62bf6b263e03cc000ff8ec03
-* "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62ccd8ebedc75c88fb964633?sel=62ccd8ebedc75c88fb964633
-* "Hero's root" https://www.codewars.com/kumite/62cda60cfcfb1a000e1fa505?sel=62cda60cfcfb1a000e1fa505
-* "Race Ceremony" https://www.codewars.com/kumite/62ceedb9bf218d8f23bd1648?sel=62ceedb9bf218d8f23bd1648
-* "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62dac3bace85211c20121f88?sel=62dac3bace85211c20121f88
 * "Insane Coloured Triangles" https://www.codewars.com/kumite/620aac4d57240a000e312e3f?sel=620aac4d57240a000e312e3f
-* "Square and Cube of a Number Become Prime When Reversed" https://www.codewars.com/kumite/62ee0c307290410016a06652?sel=62ee0c307290410016a06652
-* "Permute a Palindrome" https://www.codewars.com/kumite/6309209110d40d001cf08fdb?sel=6309209110d40d001cf08fdb
-* "Ordered Count of Characters" https://www.codewars.com/kumite/6323e2eba4c0cf0058eef956?sel=6323e2eba4c0cf0058eef956
 
 
 > forks
