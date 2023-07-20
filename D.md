@@ -1,14 +1,11 @@
 
-* "Minimum Perimeter of a Rectangle" https://www.codewars.com/kumite/62dc12a5ed71430023c86df7?sel=62dc12a5ed71430023c86df7
 * "Fun with binary numbers" https://www.codewars.com/kumite/62dce9abaa60a6a7c8c88674?sel=62dce9abaa60a6a7c8c88674
 * [Count ones in a segment](https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87)
 * "Can you really count divisors?" https://www.codewars.com/kumite/62dd4709f4ac96001c0537dc?sel=62dd4709f4ac96001c0537dc
-* "Make a spiral" https://www.codewars.com/kumite/62dd6cd6f4ac960014053c5d?sel=62dd6cd6f4ac960014053c5d
 * "Count ones in a segment" https://www.codewars.com/kumite/62dd3ab224970c004b375e87?sel=62dd3ab224970c004b375e87
 * "Rotate a square matrix like a vortex" https://www.codewars.com/kumite/62de1dcef4ac9600140551ac?sel=62de1dcef4ac9600140551ac
 * "Simple Fun #8: Kill K-th Bit" https://www.codewars.com/kumite/62de8fc7a7e5690044d15f42?sel=62de8fc7a7e5690044d15f42
 * "Snail" https://www.codewars.com/kumite/62deabdeb8dd31000eee569f?sel=62deabdeb8dd31000eee569f
-* "Frog jumping" https://www.codewars.com/kumite/62ded5eda7e5690028d1688e?sel=62ded5eda7e5690028d1688e
 * "The fusc function -- Part 2" https://www.codewars.com/kumite/62dfaf56c1e63391a2fae391?sel=62dfaf56c1e63391a2fae391
 * "Odd Magic Square" https://www.codewars.com/kumite/62dfcac04c75c190989a3521?sel=62dfcac04c75c190989a3521
 * "Simple Fun #27: Rectangle Rotation" https://www.codewars.com/kumite/62e034a54129156a9d0def9f?sel=62e034a54129156a9d0def9f
@@ -19,7 +16,6 @@
 * "Shortest Knight Path" https://www.codewars.com/kumite/62e17b077c4a53000eacb48c?sel=62e17b077c4a53000eacb48c
 * "Next bigger number with the same digits" https://www.codewars.com/kumite/62e19bc419d25c00435c4593?sel=62e19bc419d25c00435c4593
 * ["Last digit of a huge number"](https://www.codewars.com/kumite/62e252c744134600415fd2fc?sel=62e252c744134600415fd2fc)
-* "Total increasing or decreasing numbers up to a power of 10" https://www.codewars.com/kumite/62e25c6329618ae658bc1005?sel=62e25c6329618ae658bc1005
 * "Range Extraction" https://www.codewars.com/kumite/62e2962ac0d7a04c84687a94?sel=62e2962ac0d7a04c84687a94
 * "Count a Spiral" https://www.codewars.com/kumite/62e2a5ec29618a0017bc3b3c?sel=62e2a5ec29618a0017bc3b3c
 * "Ascend, Descend, Repeat?" https://www.codewars.com/kumite/62e2bbec29618ae658bc1dfd?sel=62e2bbec29618ae658bc1dfd
@@ -167,8 +163,4 @@
 * "String -> N iterations -> String" https://www.codewars.com/kumite/630b88e4f5800de60f80c5ed?sel=630b88e4f5800de60f80c5ed
 * "By the Power Set of Castle Grayskull" https://www.codewars.com/kumite/630baeb7966bf5dfc5dc70be?sel=630baeb7966bf5dfc5dc70be
 * "Don't give me five! Really!" https://www.codewars.com/kumite/630c8f3a9b25f4b49cca4100?sel=630c8f3a9b25f4b49cca4100
-* "Pell Numbers" https://www.codewars.com/kumite/630dd056b53e7e00171271cd?sel=630dd056b53e7e00171271cd
-* "Sum of Cubes" https://www.codewars.com/kumite/630ddffec8e17800241b9edc?sel=630ddffec8e17800241b9edc
-* "Distinct contiguous elements in every window of size k" https://www.codewars.com/kumite/631327c9d69f2b0023a1d1af?sel=631327c9d69f2b0023a1d1af
-
 
