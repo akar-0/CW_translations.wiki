@@ -45,7 +45,6 @@
 * "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/62e7ad5916d2d683717ade8c?sel=62e7ad5916d2d683717ade8c
 * "Are the numbers in order?" https://www.codewars.com/kumite/62e80dce16d2d6532d7ad330?sel=62e80dce16d2d6532d7ad330
 * "String incrementer" https://www.codewars.com/kumite/62e818828e990b005f613442?sel=62e818828e990b005f613442
-* "Prime Factors" https://www.codewars.com/kumite/62e8d9ad8c5e9a001209d982?sel=62e8d9ad8c5e9a001209d982
 * "Rule 30" https://www.codewars.com/kumite/62e901e3c220900030ca5a35?sel=62e901e3c220900030ca5a35
 * "Pack Some Chocolates" https://www.codewars.com/kumite/62e946b8b60d0d003d8cc258?sel=62e946b8b60d0d003d8cc258
 * "Arrh, grabscrab!" https://www.codewars.com/kumite/62e9678df5be69003eae214a?sel=62e9678df5be69003eae214a
