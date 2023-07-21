@@ -3,7 +3,6 @@
 * "Simple Pig Latin" https://www.codewars.com/kumite/622cb5ec143254002de8f81c?sel=622cb5ec143254002de8f81c
 * "Differentiate a polynomial" https://www.codewars.com/kumite/622d31e2ebb16a005776cb85?sel=622d31e2ebb16a005776cb85
 * "Matrix Trace" https://www.codewars.com/kumite/61b88d062331210008e7700d?sel=61b88d062331210008e7700d
-* "Remove duplicates from list" https://www.codewars.com/kumite/621e8ed2291990003824bf96?sel=621e8ed2291990003824bf96
 * "'x' marks the spot." https://www.codewars.com/kumite/622dc9a728bf330065cd67bb?sel=622dc9a728bf330065cd67bb
 * "Sum of Multiples" https://www.codewars.com/kumite/622dfd90d81e86003dfd67b1?sel=622dfd90d81e86003dfd67b1
 * "Suzuki needs help lining up his students!" https://www.codewars.com/kumite/622fc2cc630a4300439f99dc?sel=622fc2cc630a4300439f99dc
