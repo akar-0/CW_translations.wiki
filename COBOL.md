@@ -1,6 +1,5 @@
 * "Molecule to atom" https://www.codewars.com/kumite/62213ddf54f441002eb5e3d7?sel=62213ddf54f441002eb5e3d7
 * "Binomial Expansion" https://www.codewars.com/kumite/6228937566b26a0064b9e9fb?sel=6228937566b26a0064b9e9fb
-* "IP Address to Number" https://www.codewars.com/kumite/622bd192db3671001b48fe1b?sel=622bd192db3671001b48fe1b
 * "Simple Pig Latin" https://www.codewars.com/kumite/622cb5ec143254002de8f81c?sel=622cb5ec143254002de8f81c
 * "Differentiate a polynomial" https://www.codewars.com/kumite/622d31e2ebb16a005776cb85?sel=622d31e2ebb16a005776cb85
 * "Matrix Trace" https://www.codewars.com/kumite/61b88d062331210008e7700d?sel=61b88d062331210008e7700d
