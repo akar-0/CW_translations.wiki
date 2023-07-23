@@ -3,7 +3,6 @@
 * "Differentiate a polynomial" https://www.codewars.com/kumite/622d31e2ebb16a005776cb85?sel=622d31e2ebb16a005776cb85
 * "Matrix Trace" https://www.codewars.com/kumite/61b88d062331210008e7700d?sel=61b88d062331210008e7700d
 * "'x' marks the spot." https://www.codewars.com/kumite/622dc9a728bf330065cd67bb?sel=622dc9a728bf330065cd67bb
-* "Help Suzuki count his vegetables...." https://www.codewars.com/kumite/62304b680954eb000e17edb3?sel=62304b680954eb000e17edb3
 * "Help Suzuki rake his garden!" https://www.codewars.com/kumite/6230c5b6d190c40016be9520?sel=6230c5b6d190c40016be9520
 * "Help Suzuki pack his coal basket!" https://www.codewars.com/kumite/6230e5da36d9be00484e6d94?sel=6230e5da36d9be00484e6d94
 * "Valid Braces" https://www.codewars.com/kumite/6231870b0954eb00231815b4?sel=6231870b0954eb00231815b4
