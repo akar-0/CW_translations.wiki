@@ -6,7 +6,6 @@
 * "Help Suzuki pack his coal basket!" https://www.codewars.com/kumite/6230e5da36d9be00484e6d94?sel=6230e5da36d9be00484e6d94
 * "String Integer Greater-than" https://www.codewars.com/kumite/6231d896be554b0031dfe4e9?sel=6231d896be554b0031dfe4e9
 * "Sum of pairs" https://www.codewars.com/kumite/6232f916f079cd004acc405f?sel=6232f916f079cd004acc405f
-* "Not very secure" https://www.codewars.com/kumite/62355014be76bc005f078b48?sel=62355014be76bc005f078b48
 * "Convert PascalCase string into snake_case" https://www.codewars.com/kumite/62363813be76bc004607a716?sel=62363813be76bc004607a716
 * "Convert string to camel case" https://www.codewars.com/kumite/6236425af2a8d20013abe08c?sel=6236425af2a8d20013abe08c
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/62364b23f2a8d2003dabe29d?sel=62364b23f2a8d2003dabe29d
