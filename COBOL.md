@@ -7,7 +7,6 @@
 * "String Integer Greater-than" https://www.codewars.com/kumite/6231d896be554b0031dfe4e9?sel=6231d896be554b0031dfe4e9
 * "Sum of pairs" https://www.codewars.com/kumite/6232f916f079cd004acc405f?sel=6232f916f079cd004acc405f
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/62364b23f2a8d2003dabe29d?sel=62364b23f2a8d2003dabe29d
-* "Simple Fun #74: Growing Plant" https://www.codewars.com/kumite/62370ad9e78fea000e8ff4cc?sel=62370ad9e78fea000e8ff4cc
 * "Maximum subarray sum" https://www.codewars.com/kumite/623727adf2a8d2003dabfa2f?sel=623727adf2a8d2003dabfa2f
 * "The Poet And The Pendulum" https://www.codewars.com/kumite/62377adbbe76bc001707c805?sel=62377adbbe76bc001707c805
 * "Jaden Casing Strings" https://www.codewars.com/kumite/62381a64e78fea00649015e2?sel=62381a64e78fea00649015e2
