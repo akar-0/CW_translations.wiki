@@ -70,7 +70,6 @@
 * "Binary sXORe" https://www.codewars.com/kumite/625d288c2f6c2c00640d9933?sel=625d288c2f6c2c00640d9933
 * "Binary scORe" https://www.codewars.com/kumite/625d47efc7eedf00288a8824?sel=625d47efc7eedf00288a8824
 * "Simple string characters" https://www.codewars.com/kumite/625d80d286a2d50063f86f8d?sel=625d80d286a2d50063f86f8d
-* "ROT13" https://www.codewars.com/kumite/625fe89d528c24005a38146e?sel=625fe89d528c24005a38146e
 * "chmod calculator in octal." https://www.codewars.com/kumite/626240ccd13ea6569b066055?sel=626240ccd13ea6569b066055
 * "Sort binary tree by levels" https://www.codewars.com/kumite/62639731d13ea6788f0665d8?sel=62639731d13ea6788f0665d8
 * "Dbftbs Djqifs" https://www.codewars.com/kumite/6263ded9d13ea63262065f12?sel=6263ded9d13ea63262065f12
