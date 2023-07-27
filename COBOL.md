@@ -64,7 +64,6 @@
 * "Simple string characters" https://www.codewars.com/kumite/625d80d286a2d50063f86f8d?sel=625d80d286a2d50063f86f8d
 * "chmod calculator in octal." https://www.codewars.com/kumite/626240ccd13ea6569b066055?sel=626240ccd13ea6569b066055
 * "Sort binary tree by levels" https://www.codewars.com/kumite/62639731d13ea6788f0665d8?sel=62639731d13ea6788f0665d8
-* "Dbftbs Djqifs" https://www.codewars.com/kumite/6263ded9d13ea63262065f12?sel=6263ded9d13ea63262065f12
 * "Simple Fun #154: Zero And One" https://www.codewars.com/kumite/62641fd295a38a36991945a3?sel=62641fd295a38a36991945a3
 * "Time Math" https://www.codewars.com/kumite/6267001d11cd44a0dea75272?sel=6267001d11cd44a0dea75272
 * "Last man standing" https://www.codewars.com/kumite/6267300f0fe6dbf9a9a67d1b?sel=6267300f0fe6dbf9a9a67d1b
