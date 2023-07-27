@@ -25,7 +25,6 @@
 * "Pete, the baker" https://www.codewars.com/kumite/62453fb6a8fca9005746fe08?sel=62453fb6a8fca9005746fe08
 * "Frank's Sticky Calculator " https://www.codewars.com/kumite/6247213d40005b003d0f0e44?sel=6247213d40005b003d0f0e44
 * "ISBN-10 Validation" https://www.codewars.com/kumite/624b1d6722c35400570faa05?sel=624b1d6722c35400570faa05
-* "Return the closest number multiple of 10" https://www.codewars.com/kumite/624bf5dc66c149004b4fa984?sel=624bf5dc66c149004b4fa984
 * "Find the capitals" https://www.codewars.com/kumite/624c271020938b0024326bbd?sel=624c271020938b0024326bbd
 * "Removing Elements" https://www.codewars.com/kumite/624c662d529f2a0045ef1164?sel=624c662d529f2a0045ef1164
 * "ASCII letters from Number" https://www.codewars.com/kumite/624c709866c14900584fc51b?sel=624c709866c14900584fc51b
