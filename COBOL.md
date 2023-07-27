@@ -9,7 +9,6 @@
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/62364b23f2a8d2003dabe29d?sel=62364b23f2a8d2003dabe29d
 * "Maximum subarray sum" https://www.codewars.com/kumite/623727adf2a8d2003dabfa2f?sel=623727adf2a8d2003dabfa2f
 * "The Poet And The Pendulum" https://www.codewars.com/kumite/62377adbbe76bc001707c805?sel=62377adbbe76bc001707c805
-* "New Cashier Does Not Know About Space or Shift " https://www.codewars.com/kumite/6238dc9c7a20b20017ea3fe4?sel=6238dc9c7a20b20017ea3fe4
 * "Battleship field validator" https://www.codewars.com/kata/571ec81d7e8954ce1400014f
 * "The Hashtag Generator" https://www.codewars.com/kumite/623a23d38b8365004aa68f6d?sel=623a23d38b8365004aa68f6d
 * "Gambling Game Joker" https://www.codewars.com/kumite/623a332272df87000e0e1f66?sel=623a332272df87000e0e1f66
