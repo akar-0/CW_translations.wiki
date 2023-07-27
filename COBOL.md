@@ -7,8 +7,6 @@
 * "String Integer Greater-than" https://www.codewars.com/kumite/6231d896be554b0031dfe4e9?sel=6231d896be554b0031dfe4e9
 * "Sum of pairs" https://www.codewars.com/kumite/6232f916f079cd004acc405f?sel=6232f916f079cd004acc405f
 * "Base64 Numeric Translator" https://www.codewars.com/kumite/62364b23f2a8d2003dabe29d?sel=62364b23f2a8d2003dabe29d
-* "Maximum subarray sum" https://www.codewars.com/kumite/623727adf2a8d2003dabfa2f?sel=623727adf2a8d2003dabfa2f
-* "The Poet And The Pendulum" https://www.codewars.com/kumite/62377adbbe76bc001707c805?sel=62377adbbe76bc001707c805
 * "Battleship field validator" https://www.codewars.com/kata/571ec81d7e8954ce1400014f
 * "Gambling Game Joker" https://www.codewars.com/kumite/623a332272df87000e0e1f66?sel=623a332272df87000e0e1f66
 * "Reverse every other word in the string" https://www.codewars.com/kumite/623b7cf3e8d3bf0049b07bf1?sel=623b7cf3e8d3bf0049b07bf1
