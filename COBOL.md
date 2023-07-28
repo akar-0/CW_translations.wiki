@@ -59,7 +59,6 @@
 * "Linked Lists - Sorted Merge" https://www.codewars.com/kumite/625a037643cbf60057048f5b?sel=625a037643cbf60057048f5b
 * "You Got Change?" https://www.codewars.com/kumite/625ab8a143cbf6003904a157?sel=625ab8a143cbf6003904a157
 * "String Suffixes" https://www.codewars.com/kumite/625c2ed5a071210020c8dddb?sel=625c2ed5a071210020c8dddb
-* "Binary sXORe" https://www.codewars.com/kumite/625d288c2f6c2c00640d9933?sel=625d288c2f6c2c00640d9933
 * "Binary scORe" https://www.codewars.com/kumite/625d47efc7eedf00288a8824?sel=625d47efc7eedf00288a8824
 * "Simple string characters" https://www.codewars.com/kumite/625d80d286a2d50063f86f8d?sel=625d80d286a2d50063f86f8d
 * "chmod calculator in octal." https://www.codewars.com/kumite/626240ccd13ea6569b066055?sel=626240ccd13ea6569b066055
