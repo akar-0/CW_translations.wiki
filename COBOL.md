@@ -14,7 +14,6 @@
 * "The observed PIN" https://www.codewars.com/kumite/62386f94f2a8d2000eac23e2?sel=62386f94f2a8d2000eac23e2
 * "Large Factorials" https://www.codewars.com/kumite/623f360b45722700105bcc0d?sel=623f360b45722700105bcc0d
 * "Chess Fun #9: Bishops And Rooks" https://www.codewars.com/kumite/623f7ad8faee90003d282eff?sel=623f7ad8faee90003d282eff
-* "Ping Pong" https://www.codewars.com/kumite/62405ab96c8469003281d8de?sel=62405ab96c8469003281d8de
 * "Merged String Checker" https://www.codewars.com/kumite/62407e4a45722700255bf4fc?sel=62407e4a45722700255bf4fc
 * "Cross Product of Vectors" https://www.codewars.com/kumite/6243295da8fca9003d46b576?sel=6243295da8fca9003d46b576
 * "Conways game of life on a toroidal array" https://www.codewars.com/kumite/6245277f58ad06001864b4ba?sel=6245277f58ad06001864b4ba
