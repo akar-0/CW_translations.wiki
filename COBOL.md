@@ -53,7 +53,6 @@
 * "Linked Lists - Remove Duplicates" https://www.codewars.com/kumite/6258fa9643cbf6004a04637d?sel=6258fa9643cbf6004a04637d
 * "Linked Lists - Sorted Merge" https://www.codewars.com/kumite/625a037643cbf60057048f5b?sel=625a037643cbf60057048f5b
 * "You Got Change?" https://www.codewars.com/kumite/625ab8a143cbf6003904a157?sel=625ab8a143cbf6003904a157
-* "String Suffixes" https://www.codewars.com/kumite/625c2ed5a071210020c8dddb?sel=625c2ed5a071210020c8dddb
 * "Simple string characters" https://www.codewars.com/kumite/625d80d286a2d50063f86f8d?sel=625d80d286a2d50063f86f8d
 * "chmod calculator in octal." https://www.codewars.com/kumite/626240ccd13ea6569b066055?sel=626240ccd13ea6569b066055
 * "Sort binary tree by levels" https://www.codewars.com/kumite/62639731d13ea6788f0665d8?sel=62639731d13ea6788f0665d8
