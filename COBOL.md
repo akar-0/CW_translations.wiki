@@ -70,7 +70,6 @@
 * "Hanging the curtains" https://www.codewars.com/kumite/627963e471359ac3a44517a4?sel=627963e471359ac3a44517a4
 * "Count letters in string" https://www.codewars.com/kumite/62796e17ad2ea6004b6d498f?sel=62796e17ad2ea6004b6d498f
 * "Infix to Postfix Converter" https://www.codewars.com/kata/52e864d1ffb6ac25db00017f/discuss/python
-* "Is the string uppercase?" https://www.codewars.com/kumite/627b49ec23750b001f501e72?sel=627b49ec23750b001f501e72
 * "Enumerable Magic #18 - All Items Except the First..." https://www.codewars.com/kumite/627b5a6cf28c62000e3e513c?sel=627b5a6cf28c62000e3e513c
 * "Add All" https://www.codewars.com/kumite/627b933e23750b0069502b7b?sel=627b933e23750b0069502b7b
 * "Keith Numbers" https://www.codewars.com/kumite/627ba12823750b30885027f4?sel=627ba12823750b30885027f4
