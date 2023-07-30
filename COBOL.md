@@ -80,7 +80,6 @@
 * "Pythagorean Triplets" https://www.codewars.com/kumite/627c033123750b0050313ed1?sel=627c033123750b0050313ed1
 * "Blocks in an Irregular Pyramid" https://www.codewars.com/kumite/627c145923750b00293140ed?sel=627c145923750b00293140ed
 * "Mastermind Hint Pegs" https://www.codewars.com/kumite/627c953d549cae00577cee93?sel=627c953d549cae00577cee93
-* "Ordinal Numbers" https://www.codewars.com/kumite/627ca9bb7fa6260064335126?sel=627ca9bb7fa6260064335126
 * "Counting power sets" https://www.codewars.com/kata/54381f0b6f032f933c000108/discuss/java
 * "Remove the parentheses" https://www.codewars.com/kumite/627cc5bf549cae00237cf4a6?sel=627cc5bf549cae00237cf4a6
 * "Knight vs King" https://www.codewars.com/kumite/627ddb7e86d37f0017bb972f?sel=627ddb7e86d37f0017bb972f
