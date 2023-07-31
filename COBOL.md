@@ -70,7 +70,6 @@
 * "Count letters in string" https://www.codewars.com/kumite/62796e17ad2ea6004b6d498f?sel=62796e17ad2ea6004b6d498f
 * "Infix to Postfix Converter" https://www.codewars.com/kata/52e864d1ffb6ac25db00017f/discuss/python
 * "Enumerable Magic #18 - All Items Except the First..." https://www.codewars.com/kumite/627b5a6cf28c62000e3e513c?sel=627b5a6cf28c62000e3e513c
-* "Add All" https://www.codewars.com/kumite/627b933e23750b0069502b7b?sel=627b933e23750b0069502b7b
 * "Keith Numbers" https://www.codewars.com/kumite/627ba12823750b30885027f4?sel=627ba12823750b30885027f4
 * "Simple Fun #219: Light Bulbs" https://www.codewars.com/kumite/627bbef7b1e37b0017d6aa42?sel=627bbef7b1e37b0017d6aa42
 * "Simple Fun #347: Bulb Maze I" https://www.codewars.com/kumite/627be0b310a76e3a6063dc01?sel=627be0b310a76e3a6063dc01
