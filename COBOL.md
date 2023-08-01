@@ -47,7 +47,6 @@
 * "Find Max Tree Node" https://www.codewars.com/kumite/62572fdd6a427a0061f14e01?sel=62572fdd6a427a0061f14e01
 * "Find amplitude of a binary tree" https://www.codewars.com/kumite/6257f93fc7eedf006989e634?sel=6257f93fc7eedf006989e634
 * "Binary Tree Compare" https://www.codewars.com/kumite/6258d40da07121003ec865eb?sel=6258d40da07121003ec865eb
-* "Linked Lists - Remove Duplicates" https://www.codewars.com/kumite/6258fa9643cbf6004a04637d?sel=6258fa9643cbf6004a04637d
 * "Linked Lists - Sorted Merge" https://www.codewars.com/kumite/625a037643cbf60057048f5b?sel=625a037643cbf60057048f5b
 * "You Got Change?" https://www.codewars.com/kumite/625ab8a143cbf6003904a157?sel=625ab8a143cbf6003904a157
 * "Simple string characters" https://www.codewars.com/kumite/625d80d286a2d50063f86f8d?sel=625d80d286a2d50063f86f8d
