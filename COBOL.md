@@ -49,7 +49,6 @@
 * "Binary Tree Compare" https://www.codewars.com/kumite/6258d40da07121003ec865eb?sel=6258d40da07121003ec865eb
 * "Linked Lists - Sorted Merge" https://www.codewars.com/kumite/625a037643cbf60057048f5b?sel=625a037643cbf60057048f5b
 * "You Got Change?" https://www.codewars.com/kumite/625ab8a143cbf6003904a157?sel=625ab8a143cbf6003904a157
-* "Simple string characters" https://www.codewars.com/kumite/625d80d286a2d50063f86f8d?sel=625d80d286a2d50063f86f8d
 * "chmod calculator in octal." https://www.codewars.com/kumite/626240ccd13ea6569b066055?sel=626240ccd13ea6569b066055
 * "Sort binary tree by levels" https://www.codewars.com/kumite/62639731d13ea6788f0665d8?sel=62639731d13ea6788f0665d8
 * "Time Math" https://www.codewars.com/kumite/6267001d11cd44a0dea75272?sel=6267001d11cd44a0dea75272
