@@ -73,7 +73,6 @@
 * "Remove the parentheses" https://www.codewars.com/kumite/627cc5bf549cae00237cf4a6?sel=627cc5bf549cae00237cf4a6
 * "Knight vs King" https://www.codewars.com/kumite/627ddb7e86d37f0017bb972f?sel=627ddb7e86d37f0017bb972f
 * "Strip Comments" https://www.codewars.com/kumite/627de33f3bd57300649f7312?sel=627de33f3bd57300649f7312
-* "+1 Array" https://www.codewars.com/kumite/627e39dc3bd573004be77fc0?sel=627e39dc3bd573004be77fc0
 * "Who Took The Car Key?" https://www.codewars.com/kumite/627eaa7986d37f9379f5b72f?sel=627eaa7986d37f9379f5b72f
 * "Cancer cells" https://www.codewars.com/kumite/627f4d2f86d37fd881f5bd68?sel=627f4d2f86d37fd881f5bd68
 * "Consecutive items" https://www.codewars.com/kumite/627f59213bd5736e6ce778e9?sel=627f59213bd5736e6ce778e9
