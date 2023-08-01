@@ -56,7 +56,6 @@
 * "Numbers with this digit inside" https://www.codewars.com/kumite/6269891b8a33fe2cb5adacdd?sel=6269891b8a33fe2cb5adacdd
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/626ba64049cb3c358c63519a?sel=626ba64049cb3c358c63519a
 * "Number abbreviation" https://www.codewars.com/kumite/626d145c56f97e4c0302db90?sel=626d145c56f97e4c0302db90
-* "Bingo ( Or Not )" https://www.codewars.com/kumite/6277e3082c2881b018504456?sel=6277e3082c2881b018504456
 * "Remove First and Last Character Part Two" https://www.codewars.com/kumite/6277ec6113844d003000052a?sel=6277ec6113844d003000052a
 * "Circle area inside square" https://www.codewars.com/kumite/62782ba72c288147d7505536?sel=62782ba72c288147d7505536
 * "Simple Fun #217: Sort By Guide" https://www.codewars.com/kumite/6278993a4ecc2cc6a32eab2a?sel=6278993a4ecc2cc6a32eab2a
