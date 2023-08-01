@@ -43,7 +43,6 @@
 * "Write out numbers" https://www.codewars.com/kumite/6256d143ea4e7f00577a046f?sel=6256d143ea4e7f00577a046f
 * "Two fighters, one winner." https://www.codewars.com/kumite/6256c821c548fa00249b75fe?sel=6256c821c548fa00249b75fe
 * "max diff - easy" https://www.codewars.com/kumite/6256f9ac3ee51a004646a386?sel=6256f9ac3ee51a004646a386
-* "CamelCase Method" https://www.codewars.com/kumite/625705143ee51a002446a4de?sel=625705143ee51a002446a4de
 * "Find Max Tree Node" https://www.codewars.com/kumite/62572fdd6a427a0061f14e01?sel=62572fdd6a427a0061f14e01
 * "Find amplitude of a binary tree" https://www.codewars.com/kumite/6257f93fc7eedf006989e634?sel=6257f93fc7eedf006989e634
 * "Binary Tree Compare" https://www.codewars.com/kumite/6258d40da07121003ec865eb?sel=6258d40da07121003ec865eb
