@@ -23,7 +23,6 @@
 * "Binary Representation of an Integer" https://www.codewars.com/kumite/624cff19c0da4c003e4b3892?sel=624cff19c0da4c003e4b3892
 * "Float Precision" https://www.codewars.com/kumite/624d09ce48a8be0050ec058f?sel=624d09ce48a8be0050ec058f
 * "Find Multiples of a Number" https://www.codewars.com/kumite/624d10d53e1d7b0024585b6e?sel=624d10d53e1d7b0024585b6e
-* "Stringy strings" https://www.codewars.com/kumite/624deb503e1d7b0024587f64?sel=624deb503e1d7b0024587f64
 * "Find the nth Digit of a Number" https://www.codewars.com/kumite/624df1897ee0d2001e7ad583?sel=624df1897ee0d2001e7ad583
 * "ASCII Shift Encryption/Decryption" https://www.codewars.com/kumite/624ec5bd48a8be003eec4b34?sel=624ec5bd48a8be003eec4b34
 * "Fun with lists: indexOf" https://www.codewars.com/kumite/624f0506881dac004a73dc35?sel=624f0506881dac004a73dc35
