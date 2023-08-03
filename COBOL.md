@@ -54,7 +54,6 @@
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/626ba64049cb3c358c63519a?sel=626ba64049cb3c358c63519a
 * "Number abbreviation" https://www.codewars.com/kumite/626d145c56f97e4c0302db90?sel=626d145c56f97e4c0302db90
 * "Remove First and Last Character Part Two" https://www.codewars.com/kumite/6277ec6113844d003000052a?sel=6277ec6113844d003000052a
-* "Circle area inside square" https://www.codewars.com/kumite/62782ba72c288147d7505536?sel=62782ba72c288147d7505536
 * "Simple Fun #217: Sort By Guide" https://www.codewars.com/kumite/6278993a4ecc2cc6a32eab2a?sel=6278993a4ecc2cc6a32eab2a
 * "From..To..Series #1: from m to n. Find the maximum range" https://www.codewars.com/kumite/6278f19d2c2881e3f9503eb1?sel=6278f19d2c2881e3f9503eb1
 * "Hanging the curtains" https://www.codewars.com/kumite/627963e471359ac3a44517a4?sel=627963e471359ac3a44517a4
