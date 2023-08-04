@@ -38,7 +38,6 @@
 * "To square(root) or not to square(root)" https://www.codewars.com/kumite/62566ff5db61150063617fba?sel=62566ff5db61150063617fba
 * "Write out numbers" https://www.codewars.com/kumite/6256d143ea4e7f00577a046f?sel=6256d143ea4e7f00577a046f
 * "Two fighters, one winner." https://www.codewars.com/kumite/6256c821c548fa00249b75fe?sel=6256c821c548fa00249b75fe
-* "max diff - easy" https://www.codewars.com/kumite/6256f9ac3ee51a004646a386?sel=6256f9ac3ee51a004646a386
 * "Find Max Tree Node" https://www.codewars.com/kumite/62572fdd6a427a0061f14e01?sel=62572fdd6a427a0061f14e01
 * "Find amplitude of a binary tree" https://www.codewars.com/kumite/6257f93fc7eedf006989e634?sel=6257f93fc7eedf006989e634
 * "Binary Tree Compare" https://www.codewars.com/kumite/6258d40da07121003ec865eb?sel=6258d40da07121003ec865eb
