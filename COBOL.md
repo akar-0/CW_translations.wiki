@@ -59,7 +59,6 @@
 * "Simple Fun #219: Light Bulbs" https://www.codewars.com/kumite/627bbef7b1e37b0017d6aa42?sel=627bbef7b1e37b0017d6aa42
 * "Simple Fun #347: Bulb Maze I" https://www.codewars.com/kumite/627be0b310a76e3a6063dc01?sel=627be0b310a76e3a6063dc01
 * "Pythagorean Triplets" https://www.codewars.com/kumite/627c033123750b0050313ed1?sel=627c033123750b0050313ed1
-* "Mastermind Hint Pegs" https://www.codewars.com/kumite/627c953d549cae00577cee93?sel=627c953d549cae00577cee93
 * "Counting power sets" https://www.codewars.com/kata/54381f0b6f032f933c000108/discuss/java
 * "Remove the parentheses" https://www.codewars.com/kumite/627cc5bf549cae00237cf4a6?sel=627cc5bf549cae00237cf4a6
 * "Knight vs King" https://www.codewars.com/kumite/627ddb7e86d37f0017bb972f?sel=627ddb7e86d37f0017bb972f
