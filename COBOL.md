@@ -33,7 +33,6 @@
 * "String Merge!" https://www.codewars.com/kumite/6252d87b82160a000f7dbbf5?sel=6252d87b82160a000f7dbbf5
 * "Sum up the random string" https://www.codewars.com/kumite/6252f142629507b675043bc2?sel=6252f142629507b675043bc2
 * "Short Long Short" https://www.codewars.com/kumite/625664c5ea4e7f003079f909?sel=625664c5ea4e7f003079f909
-* "To square(root) or not to square(root)" https://www.codewars.com/kumite/62566ff5db61150063617fba?sel=62566ff5db61150063617fba
 * "Write out numbers" https://www.codewars.com/kumite/6256d143ea4e7f00577a046f?sel=6256d143ea4e7f00577a046f
 * "Two fighters, one winner." https://www.codewars.com/kumite/6256c821c548fa00249b75fe?sel=6256c821c548fa00249b75fe
 * "Find Max Tree Node" https://www.codewars.com/kumite/62572fdd6a427a0061f14e01?sel=62572fdd6a427a0061f14e01
