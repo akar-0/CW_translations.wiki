@@ -20,7 +20,6 @@
 * "ISBN-10 Validation" https://www.codewars.com/kumite/624b1d6722c35400570faa05?sel=624b1d6722c35400570faa05
 * "Find the capitals" https://www.codewars.com/kumite/624c271020938b0024326bbd?sel=624c271020938b0024326bbd
 * "Removing Elements" https://www.codewars.com/kumite/624c662d529f2a0045ef1164?sel=624c662d529f2a0045ef1164
-* "Binary Representation of an Integer" https://www.codewars.com/kumite/624cff19c0da4c003e4b3892?sel=624cff19c0da4c003e4b3892
 * "Find Multiples of a Number" https://www.codewars.com/kumite/624d10d53e1d7b0024585b6e?sel=624d10d53e1d7b0024585b6e
 * "Find the nth Digit of a Number" https://www.codewars.com/kumite/624df1897ee0d2001e7ad583?sel=624df1897ee0d2001e7ad583
 * "Fun with lists: indexOf" https://www.codewars.com/kumite/624f0506881dac004a73dc35?sel=624f0506881dac004a73dc35
