@@ -57,7 +57,6 @@
 * "Knight vs King" https://www.codewars.com/kumite/627ddb7e86d37f0017bb972f?sel=627ddb7e86d37f0017bb972f
 * "Strip Comments" https://www.codewars.com/kumite/627de33f3bd57300649f7312?sel=627de33f3bd57300649f7312
 * "Who Took The Car Key?" https://www.codewars.com/kumite/627eaa7986d37f9379f5b72f?sel=627eaa7986d37f9379f5b72f
-* "Consecutive items" https://www.codewars.com/kumite/627f59213bd5736e6ce778e9?sel=627f59213bd5736e6ce778e9
 * "Coprimes up to N" https://www.codewars.com/kumite/6284f59c0cc3a80064ad9d5a?sel=6284f59c0cc3a80064ad9d5a
 * "Decompose a number" https://www.codewars.com/kumite/6285dbd96b05250037625754?sel=6285dbd96b05250037625754
 * "Formula 1 Race" https://www.codewars.com/kumite/628978bf4a9bf860d1db9e1f?sel=628978bf4a9bf860d1db9e1f
