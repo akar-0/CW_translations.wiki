@@ -44,7 +44,6 @@
 * "Remove First and Last Character Part Two" https://www.codewars.com/kumite/6277ec6113844d003000052a?sel=6277ec6113844d003000052a
 * "Simple Fun #217: Sort By Guide" https://www.codewars.com/kumite/6278993a4ecc2cc6a32eab2a?sel=6278993a4ecc2cc6a32eab2a
 * "From..To..Series #1: from m to n. Find the maximum range" https://www.codewars.com/kumite/6278f19d2c2881e3f9503eb1?sel=6278f19d2c2881e3f9503eb1
-* "Hanging the curtains" https://www.codewars.com/kumite/627963e471359ac3a44517a4?sel=627963e471359ac3a44517a4
 * "Count letters in string" https://www.codewars.com/kumite/62796e17ad2ea6004b6d498f?sel=62796e17ad2ea6004b6d498f
 * "Infix to Postfix Converter" https://www.codewars.com/kata/52e864d1ffb6ac25db00017f/discuss/python
 * "Enumerable Magic #18 - All Items Except the First..." https://www.codewars.com/kumite/627b5a6cf28c62000e3e513c?sel=627b5a6cf28c62000e3e513c
