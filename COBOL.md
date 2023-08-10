@@ -55,7 +55,6 @@
 * "Strip Comments" https://www.codewars.com/kumite/627de33f3bd57300649f7312?sel=627de33f3bd57300649f7312
 * "Formula 1 Race" https://www.codewars.com/kumite/628978bf4a9bf860d1db9e1f?sel=628978bf4a9bf860d1db9e1f
 * "Decimal to any Rational or Irrational Base Converter" https://www.codewars.com/kumite/62a4d15466ef4400502a7256?sel=62a4d15466ef4400502a7256
-* "Jungerstein's Math Training Room: 1. How many zeros are at the end of n!! ? " https://www.codewars.com/kumite/62aabca1ee7850003ee39d72?sel=62aabca1ee7850003ee39d72
 * "Convert Improper Fraction to Mixed Numeral" https://www.codewars.com/kumite/62b778da211432636c05d238?sel=62b778da211432636c05d238
 * "Write Number in Expanded Form - Part 2" https://www.codewars.com/kumite/62ba11fd7a7e7e005c461480?sel=62ba11fd7a7e7e005c461480
 * "Insane Coloured Triangles" https://www.codewars.com/kumite/620aac4d57240a000e312e3f?sel=620aac4d57240a000e312e3f
