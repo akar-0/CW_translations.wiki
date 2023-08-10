@@ -48,7 +48,6 @@
 * "Infix to Postfix Converter" https://www.codewars.com/kata/52e864d1ffb6ac25db00017f/discuss/python
 * "Enumerable Magic #18 - All Items Except the First..." https://www.codewars.com/kumite/627b5a6cf28c62000e3e513c?sel=627b5a6cf28c62000e3e513c
 * "Keith Numbers" https://www.codewars.com/kumite/627ba12823750b30885027f4?sel=627ba12823750b30885027f4
-* "Simple Fun #219: Light Bulbs" https://www.codewars.com/kumite/627bbef7b1e37b0017d6aa42?sel=627bbef7b1e37b0017d6aa42
 * "Simple Fun #347: Bulb Maze I" https://www.codewars.com/kumite/627be0b310a76e3a6063dc01?sel=627be0b310a76e3a6063dc01
 * "Pythagorean Triplets" https://www.codewars.com/kumite/627c033123750b0050313ed1?sel=627c033123750b0050313ed1
 * "Counting power sets" https://www.codewars.com/kata/54381f0b6f032f933c000108/discuss/java
