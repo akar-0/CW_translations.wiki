@@ -39,7 +39,6 @@
 * "Numbers with this digit inside" https://www.codewars.com/kumite/6269891b8a33fe2cb5adacdd?sel=6269891b8a33fe2cb5adacdd
 * "The Pyramid of Cubes" https://www.codewars.com/kumite/626ba64049cb3c358c63519a?sel=626ba64049cb3c358c63519a
 * "Number abbreviation" https://www.codewars.com/kumite/626d145c56f97e4c0302db90?sel=626d145c56f97e4c0302db90
-* "Remove First and Last Character Part Two" https://www.codewars.com/kumite/6277ec6113844d003000052a?sel=6277ec6113844d003000052a
 * "Simple Fun #217: Sort By Guide" https://www.codewars.com/kumite/6278993a4ecc2cc6a32eab2a?sel=6278993a4ecc2cc6a32eab2a
 * "From..To..Series #1: from m to n. Find the maximum range" https://www.codewars.com/kumite/6278f19d2c2881e3f9503eb1?sel=6278f19d2c2881e3f9503eb1
 * "Count letters in string" https://www.codewars.com/kumite/62796e17ad2ea6004b6d498f?sel=62796e17ad2ea6004b6d498f
