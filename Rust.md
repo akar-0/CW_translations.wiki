@@ -1,6 +1,4 @@
-* "Power tower modulo m" https://www.codewars.com/kumite/627f75f086d37f0040cc69bf?sel=627f75f086d37f0040cc69bf
 * "chmod calculator in octal." https://www.codewars.com/kumite/62849a6ad42f6536610675b5?sel=62849a6ad42f6536610675b5
-* "Decompose a number" https://www.codewars.com/kumite/6285d94c9daaca3ba9936b5b?sel=6285d94c9daaca3ba9936b5b
 * "Group Repeating Fractions" https://www.codewars.com/kumite/628806720687f700403f0a7b?sel=628806720687f700403f0a7b
 * "Simple Fun #333: Incomplete Virus" https://www.codewars.com/kumite/62892fdf6c67ece8bd6de038?sel=62892fdf6c67ece8bd6de038
 * "Formula 1 Race" https://www.codewars.com/kumite/62898d214a9bf86087db9f8d?sel=62898d214a9bf86087db9f8d
@@ -9,8 +7,6 @@
 * "Find the unique string" https://www.codewars.com/kumite/628bcf281306ee000fbbe660?sel=628bcf281306ee000fbbe660
 * "Bijective Binary" https://www.codewars.com/kumite/628beae34da60d0031898eef?sel=628beae34da60d0031898eef
 * "A Simple Music Encoder" https://www.codewars.com/kumite/628c8270fcbd190015d9dffd?sel=628c8270fcbd190015d9dffd
-* "Rank Vector" https://www.codewars.com/kumite/628d3261b091df003c1f0f8c?sel=628d3261b091df003c1f0f8c
-* "String incrementer" https://www.codewars.com/kumite/628dcc0645fef38508c663b7?sel=628dcc0645fef38508c663b7
 * "Base -2" https://www.codewars.com/kumite/628e15fcfba11f004b2f9214?sel=628e15fcfba11f004b2f9214
 * "Valid Chess Moves" https://www.codewars.com/kumite/628e945c513d4f002be6c030?sel=628e945c513d4f002be6c030
 * "Fabergé Easter Eggs crush test" https://www.codewars.com/kumite/628e9a4f513d4f6f18e6b0f6?sel=628e9a4f513d4f6f18e6b0f6
