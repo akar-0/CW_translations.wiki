@@ -97,7 +97,6 @@
 * "Isograms" https://www.codewars.com/kumite/62fa562850013c006418768e?sel=62fa562850013c006418768e
 * "Sum of two lowest positive integers" https://www.codewars.com/kumite/62fa7236fd487e0016d79f1b?sel=62fa7236fd487e0016d79f1b
 * "Sum of numbers" https://www.codewars.com/kumite/62fb478526e44c0057970b5a?sel=62fb478526e44c0057970b5a
-* "Number of People in the Bus" https://www.codewars.com/kumite/62fbb0bbb4e54c952eb90483?sel=62fbb0bbb4e54c952eb90483
 * "Reverse words" https://www.codewars.com/kumite/62fc734d26e44c978b97229b?sel=62fc734d26e44c978b97229b
 * "Is the string uppercase?" https://www.codewars.com/kumite/62fce0b58cc8c9006497ed94?sel=62fce0b58cc8c9006497ed94
 * "Powers of 2" https://www.codewars.com/kumite/62fd179473fd4b572311809e?sel=62fd179473fd4b572311809e
