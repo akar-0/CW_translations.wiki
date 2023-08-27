@@ -150,4 +150,4 @@
 * "Don't give me five! Really!" https://www.codewars.com/kumite/630c84c61a8a7f004aa6e607?sel=630c84c61a8a7f004aa6e607
 * "Pell Numbers" https://www.codewars.com/kumite/630dcb0bc8e178a2c91b7bff?sel=630dcb0bc8e178a2c91b7bff
 * "Distinct contiguous elements in every window of size k" https://www.codewars.com/kumite/6313154173f6480018781bb9?sel=6313154173f6480018781bb9
-* [Stringy Strings](https://www.codewars.com/kata/563b74ddd19a3ad462000054)
+* "Simple Fun #154: Zero And One (7 kyu)" https://www.codewars.com/kumite/64ebc5cecabf39be0f116ff3?sel=64ebc5cecabf39be0f116ff3
