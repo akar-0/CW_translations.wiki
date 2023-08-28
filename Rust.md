@@ -151,4 +151,3 @@
 * "Pell Numbers" https://www.codewars.com/kumite/630dcb0bc8e178a2c91b7bff?sel=630dcb0bc8e178a2c91b7bff
 * "Distinct contiguous elements in every window of size k" https://www.codewars.com/kumite/6313154173f6480018781bb9?sel=6313154173f6480018781bb9
 * "Simple Fun #154: Zero And One (7 kyu)" https://www.codewars.com/kumite/64ebc5cecabf39be0f116ff3?sel=64ebc5cecabf39be0f116ff3
-* "Zonk" https://www.codewars.com/kumite/64ec8553b1d21d000f47ce9b?sel=64ec8553b1d21d000f47ce9b
