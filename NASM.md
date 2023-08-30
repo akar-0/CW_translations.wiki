@@ -44,6 +44,7 @@
 * "Number of Decimal Digits" https://www.codewars.com/kumite/62e6fa2c84f6a2003c6dbb73?sel=62e6fa2c84f6a2003c6dbb73
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e7da64474e950016679ded?sel=62e7da64474e950016679ded
 * "Love vs friendship" https://www.codewars.com/kumite/62e911960b7f2c65ed235401?sel=62e911960b7f2c65ed235401
+*"swap adjacent bits" https://www.codewars.com/kumite/64eef7392b610b38d5067af3?sel=64eef7392b610b38d5067af3
 
 
 ## Approved
