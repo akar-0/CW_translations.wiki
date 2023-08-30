@@ -152,3 +152,4 @@
 * "Distinct contiguous elements in every window of size k" https://www.codewars.com/kumite/6313154173f6480018781bb9?sel=6313154173f6480018781bb9
 * "Simple Fun #154: Zero And One (7 kyu)" https://www.codewars.com/kumite/64ebc5cecabf39be0f116ff3?sel=64ebc5cecabf39be0f116ff3
 * "The 'spiraling' box" https://www.codewars.com/kumite/64ee2d57ae49f109bcd958ff?sel=64ee2d57ae49f109bcd958ff
+* "switch gravity" https://www.codewars.com/kumite/64eec681cb89750065ddc077?sel=64eec681cb89750065ddc077
