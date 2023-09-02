@@ -154,3 +154,4 @@
 * "The 'spiraling' box" https://www.codewars.com/kumite/64ee2d57ae49f109bcd958ff?sel=64ee2d57ae49f109bcd958ff
 * "Simple Fun #11: Swap Adjacent Bits" https://www.codewars.com/kumite/64ef25d7fa88ae496818529c?sel=64ef25d7fa88ae496818529c
 * "(a+b)^n " https://www.codewars.com/kumite/64f2fb82541384003e5f2968?sel=64f2fb82541384003e5f2968
+* "Anagram difference" https://www.codewars.com/kumite/64f3186ffa88ae20cd184f80?sel=64f3186ffa88ae20cd184f80
