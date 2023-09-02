@@ -5,3 +5,4 @@
 * "Mirror object - tcejbo rorriM" https://www.codewars.com/kumite/62cd93cd4ffff63612369cb5?sel=62cd93cd4ffff63612369cb5
 * "Simple Fun #213: Is Function?" https://www.codewars.com/kumite/62d42b1eab9db80049541363?sel=62d42b1eab9db80049541363
 * "Lowest base system" https://www.codewars.com/kumite/62e13d1f2c7c7800427c629a?sel=62e13d1f2c7c7800427c629a
+* "Fun with trees: array to tree" https://www.codewars.com/kumite/64f30a5c866479000f201883?sel=64f30a5c866479000f201883
