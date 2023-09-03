@@ -157,3 +157,4 @@
 * "Anagram difference" https://www.codewars.com/kumite/64f3186ffa88ae20cd184f80?sel=64f3186ffa88ae20cd184f80
 * "Hardcore anagram difference " https://www.codewars.com/kumite/64f32252866479246520117d?sel=64f32252866479246520117d
 * "Divisible Ints" https://www.codewars.com/kumite/64f4653b6ac578558d6ac6f6?sel=64f4653b6ac578558d6ac6f6
+* "Data compression using run-length encoding" https://www.codewars.com/kumite/64f470076cc382004b00c628?sel=64f470076cc382004b00c628
