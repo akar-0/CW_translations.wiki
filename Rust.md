@@ -156,3 +156,4 @@
 * "(a+b)^n " https://www.codewars.com/kumite/64f2fb82541384003e5f2968?sel=64f2fb82541384003e5f2968
 * "Anagram difference" https://www.codewars.com/kumite/64f3186ffa88ae20cd184f80?sel=64f3186ffa88ae20cd184f80
 * "Hardcore anagram difference " https://www.codewars.com/kumite/64f32252866479246520117d?sel=64f32252866479246520117d
+* "Divisible Ints" https://www.codewars.com/kumite/64f4653b6ac578558d6ac6f6?sel=64f4653b6ac578558d6ac6f6
