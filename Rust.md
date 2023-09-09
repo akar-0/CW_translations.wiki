@@ -160,3 +160,4 @@
 * "Number to Bytes" https://www.codewars.com/kumite/64f4a48f2b610b81a606761b?sel=64f4a48f2b610b81a606761b
 * "Delta Bits" https://www.codewars.com/kumite/64f4b81fafc88900174566c0?sel=64f4b81fafc88900174566c0
 * "Reverse a number in any base" https://www.codewars.com/kumite/64f4bdca2b610b7e2006795b?sel=64f4bdca2b610b7e2006795b
+* "Insane Increasing or Decreasing Numbers" https://www.codewars.com/kumite/64fcc22afa88ae5415f15139?sel=64fcc22afa88ae5415f15139
