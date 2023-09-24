@@ -161,4 +161,4 @@
 * "Delta Bits" https://www.codewars.com/kumite/64f4b81fafc88900174566c0?sel=64f4b81fafc88900174566c0
 * "Insane Increasing or Decreasing Numbers" https://www.codewars.com/kumite/64fcc22afa88ae5415f15139?sel=64fcc22afa88ae5415f15139
 * "The Hunger Games - Foxes and Chickens (Poison)" https://www.codewars.com/kumite/650905fda5de2b4e47408d6c?sel=650905fda5de2b4e47408d6c
-
+* "Reverse the bits in an integer" https://www.codewars.com/kumite/65100c1d484014006a2342c7?sel=65100c1d484014006a2342c7
