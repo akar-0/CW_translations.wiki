@@ -45,7 +45,7 @@
 * "Alphabetically ordered " https://www.codewars.com/kumite/62e7da64474e950016679ded?sel=62e7da64474e950016679ded
 * "Love vs friendship" https://www.codewars.com/kumite/62e911960b7f2c65ed235401?sel=62e911960b7f2c65ed235401
 *"swap adjacent bits" https://www.codewars.com/kumite/64eef7392b610b38d5067af3?sel=64eef7392b610b38d5067af3
-
+* "[Multiples of 3 and 5 redux (6 kyu)](https://www.codewars.com/kata/54bb6ee72c4715684d0008f9)" https://www.codewars.com/kumite/6520d715e6509094def19c26?sel=6520d715e6509094def19c26
 
 
 ## Approved
