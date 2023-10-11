@@ -46,6 +46,8 @@
 * "Love vs friendship" https://www.codewars.com/kumite/62e911960b7f2c65ed235401?sel=62e911960b7f2c65ed235401
 *"swap adjacent bits" https://www.codewars.com/kumite/64eef7392b610b38d5067af3?sel=64eef7392b610b38d5067af3
 * "Simple Fun #200: Luxurious House" https://www.codewars.com/kumite/65218d8fefd0b692996a64ae?sel=65218d8fefd0b692996a64ae
+* "Find the next perfect square!" https://www.codewars.com/kumite/65261768e65090b568f19ba6?sel=65261768e65090b568f19ba6
+
 
 
 ## Approved
