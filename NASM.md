@@ -47,7 +47,7 @@
 *"swap adjacent bits" https://www.codewars.com/kumite/64eef7392b610b38d5067af3?sel=64eef7392b610b38d5067af3
 * "Simple Fun #200: Luxurious House" https://www.codewars.com/kumite/65218d8fefd0b692996a64ae?sel=65218d8fefd0b692996a64ae
 * "Find the next perfect square!" https://www.codewars.com/kumite/65261768e65090b568f19ba6?sel=65261768e65090b568f19ba6
-
+* "[Collatz Conjecture (3n+1)" https://www.codewars.com/kumite/6528c9298462b22adaa0632a?sel=6528c9298462b22adaa0632a
 
 
 ## Approved
