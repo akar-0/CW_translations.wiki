@@ -164,5 +164,5 @@
 * "Reverse the bits in an integer" https://www.codewars.com/kumite/65100c1d484014006a2342c7?sel=65100c1d484014006a2342c7
 * "Simple Fun #337: The Original Number" https://www.codewars.com/kumite/6515b7c8d2c7d1001292e0d7?sel=6515b7c8d2c7d1001292e0d7
 * "Biggest Sum" https://www.codewars.com/kumite/6520fdb3e65090889ff1a1a3?sel=6520fdb3e65090889ff1a1a3
-
+* "Tim's Fruit Shop Challenge" https://www.codewars.com/kumite/652a3bee7e92f3718e37cbd3?sel=652a3bee7e92f3718e37cbd3
 
