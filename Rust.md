@@ -165,4 +165,5 @@
 * "Simple Fun #337: The Original Number" https://www.codewars.com/kumite/6515b7c8d2c7d1001292e0d7?sel=6515b7c8d2c7d1001292e0d7
 * "Biggest Sum" https://www.codewars.com/kumite/6520fdb3e65090889ff1a1a3?sel=6520fdb3e65090889ff1a1a3
 * "Tim's Fruit Shop Challenge" https://www.codewars.com/kumite/652a3bee7e92f3718e37cbd3?sel=652a3bee7e92f3718e37cbd3
+* "Simple Fun #120: Range Collapse Representation" https://www.codewars.com/kumite/652d1d74553dfe097465bf8f?sel=652d1d74553dfe097465bf8f
 
