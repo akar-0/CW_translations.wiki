@@ -167,4 +167,5 @@
 * "Tim's Fruit Shop Challenge" https://www.codewars.com/kumite/652a3bee7e92f3718e37cbd3?sel=652a3bee7e92f3718e37cbd3
 * "Simple Fun #120: Range Collapse Representation" https://www.codewars.com/kumite/652d1d74553dfe097465bf8f?sel=652d1d74553dfe097465bf8f
 * "Squarefree Part of a Number" https://www.codewars.com/kumite/652ffda77e92f3aa2f37c980?sel=652ffda77e92f3aa2f37c980
+* "Almost Even" https://www.codewars.com/kumite/653b6a30da59f64fe5e55683?sel=653b6a30da59f64fe5e55683
 
